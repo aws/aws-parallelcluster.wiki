@@ -1,5 +1,3 @@
-# Stack Creation Failures
-
 If you see:
 
 ```bash
