@@ -45,3 +45,27 @@ botocore.exceptions.ClientError: An error occurred (InvalidParameterValue) when 
 This is a known bug in `pcluster-2.1.1` that effects NVME based instances type, such as c5, m5, z1d. See [#823](https://github.com/aws/aws-parallelcluster/issues/823) for more info. 
 
 Upgrade to a version > 2.1.1 to fix.
+
+## Valid Fully-Formed Launch Template
+
+### Error 
+
+If you see:
+
+```
+$ pcluster create mycluster
+Beginning cluster creation for cluster: mycluster
+Creating stack named: parallelcluster-mycluster
+Status: parallelcluster-mycluster - CREATE_FAILED                               
+Cluster creation failed.  Failed events:
+  - AWS::CloudFormation::Stack parallelcluster-mycluster The following resource(s) failed to create: [ComputeFleet]. 
+  - AWS::AutoScaling::AutoScalingGroup ComputeFleet You must use a valid fully-formed launch template. The requested configuration is currently not supported. Please check the documentation for supported configurations. (Service: AmazonAutoScaling; Status Code: 400; Error Code: ValidationError; Request ID: 1737665d-2b08-11e9-9141-df273bd3069e)
+```
+
+#### Fix
+
+This issue means the requested instance type isn't available in the region you requested. This can either be due to insufficient capacity in that region / availability zone, or it's unable to get the instances you need in the placement group you requested (see 3).
+
+1. Change placement group by changing the `compute_subnet_id` or, if you only use one subnet, `master_subnet_id`.
+2. Try a different region by changing the `aws_region_name = ` in your `~/.parallelcluster/config`
+3. If you're using a placement group, change `placement = compute` in your config. It defaults to this as of `2.2.0`. By requesting a placement group with different master and compute instances types, it becomes less likely that those instances are co-located, and hence the instance launch will fail to find the instances it needs to launch the cluster. Setting `placement = compute` changes this, by only putting the compute instances in the placement group.
