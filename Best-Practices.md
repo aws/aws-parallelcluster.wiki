@@ -19,4 +19,4 @@ More configuration info can be found [here](https://cfncluster.readthedocs.io/en
 
 * **Enhanced Networking**: consider to choose an instance type that supports Enhanced Networking. For more information about Enhanced Networking see [here](https://docs.aws.amazon.com/en_us/AWSEC2/latest/UserGuide/enhanced-networking.html).
 
-* **Instance bandwidth**: the bandwidth scales with instance size, please consider to choose the instance type which better suits your needs, see [here](https://aws.amazon.com/it/blogs/aws/now-available-compute-intensive-c5-instances-for-amazon-ec2/).
+* **Instance bandwidth**: the bandwidth scales with instance size, please consider to choose the instance type which better suits your needs, see [here](https://docs.aws.amazon.com/en_us/AWSEC2/latest/UserGuide/EBSOptimized.html) and [here](https://docs.aws.amazon.com/en_us/AWSEC2/latest/UserGuide/EBSVolumeTypes.html).
