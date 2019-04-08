@@ -13,7 +13,7 @@ This adds these logs to CloudWatch, which are accessible even after the cluster 
 
 ### Steps
 
-1. Add to the [Cloudwatch Template #L1674](https://github.com/aws/aws-parallelcluster/blob/develop/cloudformation/aws-parallelcluster.cfn.json#L1674) the following additional permissions:
+1. Add to the [CloudFormation Template #L1674](https://github.com/aws/aws-parallelcluster/blob/develop/cloudformation/aws-parallelcluster.cfn.json#L1674) the following additional permissions:
 
 ```json
 {
@@ -51,9 +51,9 @@ $ aws s3 cp aws-parallelcluster.cfn.json s3://[your_bucket]
 # Setup the SSH authentication
 ID=$(curl -s http://169.254.169.254/latest/meta-data/instance-id)
 AZ=$(curl -s http://169.254.169.254/latest/meta-data/placement/availability-zone)
-REGION="`echo \"$AZ\" | sed 's/[a-z]$//'`"
+REGION=$(echo "${AZ}" | sed 's/[a-z]$//')
 
-export AWS_DEFAULT_REGION=$REGION
+export AWS_DEFAULT_REGION=${REGION}
 
 # install and setup cloudwatch to push in logs in the local region
 sudo yum install awslogs -y
@@ -61,19 +61,19 @@ cat > /etc/awslogs/awscli.conf << EOF
 [plugins]
 cwlogs = cwlogs
 [default]
-region = $REGION
+region = ${REGION}
 EOF
 
 # check if this is the master instance
 MASTER=false
 if [[ $(aws ec2 describe-instances \
-            --instance-id $ID \
+            --instance-id ${ID} \
             --query 'Reservations[].Instances[].Tags[?Key==`Name`].Value[]' \
             --output text) = "Master" ]]; then
     MASTER=true
 fi
 
-if $MASTER; then
+if ${MASTER}; then
 
 # Setup cloudwatch logs for master
 cat >>/etc/awslogs/awslogs.conf << EOF
@@ -140,7 +140,7 @@ template_url = https://s3.amazonaws.com/[your_bucket]/template/aws-parallelclust
 
 Create the cluster
 
-```
+```bash
 $ pcluster create mycluster
 Status: CREATE_COMPLETE
 MasterServer: RUNNING
@@ -153,7 +153,7 @@ MasterPrivateIP: 172.31.18.7
 
 You'll see your log files there:
 
-```
+```bash
 pcluster-compute-node-watcher        # is /var/log/nodewatcher
 pcluster-master-job-watcher          # is /var/log/jobwatcher
 pcluster-master-sge-qmaster-messages # is /opt/sge/default/spool/qmaster/messages
