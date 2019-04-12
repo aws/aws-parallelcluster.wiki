@@ -124,13 +124,13 @@ sudo service awslogs start
 sudo chkconfig awslogs on
 ```
 
-3. Upload this file to S3
+4. Upload this file to S3
 
 ```bash
 $ aws s3 cp --acl public-read post_install.sh s3://[your_cluster]
 ```
 
-4. Create a cluster with your custom template and your post_install file:
+5. Create a cluster with your custom template and your post_install file:
 ```ini
 [cluster default]
 ...
@@ -138,7 +138,7 @@ post_install = s3://[your_bucket]/post_install.sh
 template_url = https://s3.amazonaws.com/[your_bucket]/template/aws-parallelcluster.cfn.json
 ```
 
-Create the cluster
+6. Create the cluster
 
 ```bash
 $ pcluster create mycluster
@@ -149,7 +149,7 @@ ClusterUser: ec2-user
 MasterPrivateIP: 172.31.18.7
 ```
 
-5. Now go to the [CloudWatch Console](https://console.aws.amazon.com/cloudwatch/home) > **Logs** section
+7. Now go to the [CloudWatch Console](https://console.aws.amazon.com/cloudwatch/home) > **Logs** section
 
 You'll see your log files there:
 
