@@ -8,11 +8,11 @@ In order to create a user for the cluster, that user needs to exist on all the c
 $ sudo useradd newuser
 ```
 
-2. Create a file $HOME/userlistfile with the user's username and UID like so:
+2. Create a file in the shared directory (assuming /shared) with the user's username and UID like so:
 
 ```bash
-$ echo "newuser,`id -u newuser`" >> $HOME/userlistfile
-$ echo "newuser2,`id -u newuser2`" >> $HOME/userlistfile
+$ echo "newuser,`id -u newuser`" >> /shared/userlistfile
+$ echo "newuser2,`id -u newuser2`" >> /shared/userlistfile
 ```
 
 3. Create a script `create_users.sh` that contains:
@@ -32,7 +32,7 @@ if [ "${cfn_node_type}" = "ComputeFleet" ]; then
 	  if ! [ `id -u $USERNAME 2>/dev/null || echo -1` -ge 0 ]; then
 		     useradd -M -u $USERID $USERNAME
 	  fi
-  done < "$HOME/userlistfile"
+  done < "/shared/userlistfile"
 fi
 ```
 
