@@ -44,7 +44,8 @@ $ aws s3 cp create_users.sh s3://[your_bucket]/
 # Update your config with:
 
 [cluster clustername]
-post_install = https://s3.[region].amazonaws.com/[your_bucket]/create_users.sh
+s3_read_resource = arn:aws:s3:::[your_bucket]/*
+post_install = s3://[your_bucket]/create_users.sh
 ```
 
 5. Stop and update the running cluster:
