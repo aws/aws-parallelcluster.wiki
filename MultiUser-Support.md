@@ -1,0 +1,55 @@
+In order to create a user for the cluster, that user needs to exist on all the compute nodes. This can be done easily by using a post_install script. For example:
+
+1. Create users on the master node:
+
+```bash
+$ sudo useradd newuser
+```
+
+2. Create a file $HOME/userlistfile with the user's username and UID like so:
+
+```bash
+$ echo "newuser,`id -u newuser`" >> $HOME/userlistfile
+$ echo "newuser2,`id -u newuser2`" >> $HOME/userlistfile
+```
+
+3. Create a script `create_users.sh` that contains:
+
+```bash
+#!/bin/bash
+
+. "/etc/parallelcluster/cfnconfig"
+
+IFS=","
+
+if [ "${cfn_node_type}" = "ComputeFleet" ]
+  while read USERNAME USERID
+  do
+    # -M do not create home since Master node is exporting /homes via NFS
+    # -u to set UID to match what is set on the Master node
+	  if ! [ `id -u $USERNAME 2>/dev/null || echo -1` -ge 0 ]; then
+		     useradd -M -u $USERID $USERNAME
+	  fi
+  done < "$HOME/userlistfile"
+fi
+```
+
+4. Upload it to s3 and add to your config:
+
+```ini
+$ aws s3 cp create_users.sh s3://[your_bucket]/
+...
+# Update your config with:
+
+[cluster clustername]
+post_install = https://s3.[region].amazonaws.com/[your_bucket]/create_users.sh
+```
+
+5. Stop and update the running cluster:
+
+```
+$ pcluster stop [clustername]
+# no need to wait 
+$ pcluster update [clustername]
+$ pcluster start [clustername]
+```
