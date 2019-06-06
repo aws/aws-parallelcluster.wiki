@@ -1,10 +1,10 @@
 1. Clone the repo:
 
 ```bash
-git clone https://github.com/aws/aws-parallelcluster.git
-cd aws-parallelcluster/
+$ git clone https://github.com/aws/aws-parallelcluster.git
+$ cd aws-parallelcluster/
 ```
-2. Modify the template to include a parameter:
+2. Modify the template `cloudformation/aws-parallelcluster.cfn.json` to include a parameter:
 
 ```json
 "ElasticIpId": {
