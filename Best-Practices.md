@@ -36,3 +36,17 @@ Run in a placement group:
 [cluster yourcluster]
 placement_group = DYNAMIC
 ```
+
+# Limits
+
+There are three limits that effect AWS ParallelCluster. You can check them by going to the [EC2 Console](https://console.aws.amazon.com/ec2/v2/home) > `Limits`
+
+
+
+### On demand
+
+![Screen Shot 2019-06-24 at 1 08 46 PM](https://user-images.githubusercontent.com/5545980/60014482-7175bd80-9681-11e9-8b5c-4ce3c1b71439.png)
+
+1. `Running On-Demand EC2 instances`, make sure this is at least + 1 greater than the biggest cluster you want to launch. 
+2. `Host Limits`
+3. `EC2-VPC Elastic IPs`
