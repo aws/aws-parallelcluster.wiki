@@ -45,7 +45,7 @@ There are three limits that effect AWS ParallelCluster. You can check them by go
 
 ### On demand
 
-![Screen Shot 2019-06-24 at 1 08 46 PM](https://user-images.githubusercontent.com/5545980/60014482-7175bd80-9681-11e9-8b5c-4ce3c1b71439.png)
+<img width="1160" alt="Screen Shot 2019-06-25 at 4 19 52 PM" src="https://user-images.githubusercontent.com/5545980/60107936-0c48c780-9768-11e9-86e5-d690be8e625d.png">
 
 1. `Running On-Demand EC2 instances`, make sure this is at least + 1 greater than the biggest cluster you want to launch. 
 2. `Running On-Demand [instace_type] instances`
