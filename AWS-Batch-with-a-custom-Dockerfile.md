@@ -9,7 +9,7 @@ Take a look at the [Dockerfile](https://github.com/aws/aws-parallelcluster/blob/
 
 # Implementation
 
-1. [Create a AWS Batch Cluster](https://aws-parallelcluster.readthedocs.io/en/latest/tutorials/03_batch_mpi.html)
+1. [Create a AWS Batch Cluster](https://docs.aws.amazon.com/parallelcluster/latest/ug/tutorials_03_batch_mpi.html)
 
 2. Go to the [ECR Console](https://console.aws.amazon.com/ecr/repositories) and find an image with a name similar to `paral-docke-t6ayh0ia49nm`
 
