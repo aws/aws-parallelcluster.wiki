@@ -6,7 +6,9 @@
 
 Since `qrsh` and `qlogin` behave largely the same in AWS ParallelCluster, I'm only going to discuss `qlogin` but you can substitute `qrsh` for `qlogin` in the following explanation:
 
-If you have available running hosts you are able to submit a `qlogin` request and open an interactive session in the running compute node:
+### How to submit Interactive Jobs
+
+If you have available running hosts you can submit a `qlogin` request and open an interactive session on a running compute node:
 ```bash
 # qhost --> I have 1 running host
 [ec2-user@ip-10-0-0-51 ~]$ qhost
@@ -32,7 +34,7 @@ job-ID  prior   name       user         state submit/start at     queue         
 -----------------------------------------------------------------------------------------------------------------
       2 0.55500 QLOGIN     ec2-user     r     06/06/2019 10:22:54 all.q@ip-10-0-2-196.eu-west-1.     1
 ```
-Instead, if you have no compute nodes, you are not able to use qlogin to connect to the host
+Instead, if you have no compute nodes, you are not able to use `qlogin` to connect to the host
 ```bash
 # qstat --> I have 2 running jobs and 1 in pending --> no free compute nodes
 [ec2-user@ip-10-0-0-51 ~]$ qstat
@@ -47,14 +49,14 @@ job-ID  prior   name       user         state submit/start at     queue         
 Your job 7 ("QLOGIN") has been submitted
 waiting for interactive job to be scheduled ...Your "qlogin" request could not be scheduled, try again later.
 ```
-You can check your configuration for the following parameters:
+Check your configuration for the following parameters:
 
 ```ini
 [cluster ...]
 initial_queue_size = ...
 maintain_initial_size = ...
 ```
-* **initial_queue_size** --> set the initial number of EC2 instances to launch as compute nodes in the cluster.
+* **initial_queue_size** --> sets the initial number of EC2 instances to launch as compute nodes in the cluster.
 * **maintain_initial_size** --> Boolean flag to maintain initial size of the Auto Scaling group for traditional schedulers.
 
   * If set to true, the Auto Scaling group will never have fewer members than the value of `initial_queue_size`. The cluster can still scale up to the value of `max_queue_size`.
