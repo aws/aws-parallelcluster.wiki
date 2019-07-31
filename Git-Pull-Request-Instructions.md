@@ -43,11 +43,11 @@ Then change `pick` to `squash` for all but 1 commit, for example:
 
 #### Magical Tox
 
-Next run `tox -e cfn-autoformat` to make travis happy:
+Next run `tox -e autoformat` to make travis happy:
 
 ```bash
 pip install tox
-cd cli && tox -e cfn-autoformat
+cd cli && tox -e autoformat
 ```
 
 Test your changes with `tox`
