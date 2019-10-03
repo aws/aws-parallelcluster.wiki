@@ -1,8 +1,10 @@
-### Interactive Sessions with AWS ParallelCluster
+### Interactive Jobs/Sessions with AWS ParallelCluster
 
 **qlogin** is a [standard SGE command](http://manpages.org/qlogin), that starts an interactive session on one of the compute nodes. 
 
 **qrsh** is a [standard SGE command](http://manpages.org/qrsh) that submits an interactive job, this jobs runs immediately and logs output to stdout.
+
+**srun** is a [standard SLURM command](http://manpages.org/srun) that run a parallel job. If necessary, srun will first create a resource allocation in which to run the parallel job.
 
 Since `qrsh` and `qlogin` behave largely the same in AWS ParallelCluster, I'm only going to discuss `qlogin` but you can substitute `qrsh` for `qlogin` in the following explanation:
 
