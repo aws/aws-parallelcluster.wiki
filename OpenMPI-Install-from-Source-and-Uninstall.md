@@ -18,7 +18,12 @@ In AWS ParallelCluster `2.4.0` we started including openmpi 3.1.4 by default. Th
 
 You can uninstall it (maybe to install from source or from package repositories) like so:
 
+**Ubuntu**
 ```bash
-cd /opt/parallelcluster/sources/aws-efa-installer
-sudo ./efa_installer.sh --uninstall
+sudo apt-get remove openmpi
+```
+
+**Centos / Amazon Linux**
+```
+sudo yum remove openmpi
 ```
