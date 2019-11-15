@@ -13,37 +13,38 @@ Please note the following requirements to successfully run this batch script:
 * The tar command
 
 ```
-!/bin/bash
+#!/bin/bash
 set -e
+
 usage()
 {
-echo "usage: script-name.sh -r region -c cluster-name"
+    echo "usage: script-name.sh -r region -c cluster-name"
 }
+
 
 CLUSTER_NAME=
 REGION=
 
 while [ "$1" != "" ]; do
-case $1 in
--r | --region ) shift
-REGION=$1
-;;
--c | --cluster-name ) shift
-CLUSTER_NAME=$1
-;;
--h | --help ) usage
-exit
-;;
-
-    * )                     usage
-                            exit 1
-esac
-shift
+    case $1 in
+        -r | --region )         shift
+                                REGION=$1
+                                ;;
+        -c | --cluster-name )   shift
+                                CLUSTER_NAME=$1
+                                ;;
+        -h | --help )           usage
+                                exit
+                                ;;
+        * )                     usage
+                                exit 1
+    esac
+    shift
 done
 
 if [ -z "${CLUSTER_NAME}" ] || [ -z "${REGION}" ]; then
-usage
-exit
+    usage
+    exit
 fi
 
 STACK_NAME="parallelcluster-${CLUSTER_NAME}"
@@ -64,10 +65,10 @@ BUILD_ID=$(aws codebuild start-build --project-name ${CODEBUILD_PROJECT} --query
 echo "Applying patch to docker image..."
 BUILD_STATUS=
 while [ "${BUILD_STATUS}" != "SUCCEEDED" ] && [ "${BUILD_STATUS}" != "FAILED" ]; do
-sleep 20
-BUILD_STATUS=$(aws codebuild batch-get-builds --ids ${BUILD_ID} --query "builds[0].buildStatus" --output text --region ${REGION})
-echo "Build status is ${BUILD_STATUS}"
-done
+    sleep 20
+    BUILD_STATUS=$(aws codebuild batch-get-builds --ids ${BUILD_ID} --query "builds[0].buildStatus" --output text --region ${REGION})
+    echo "Build status is ${BUILD_STATUS}"
+done 
 
 echo "Patch applied successfully!"
 ```
