@@ -1,4 +1,6 @@
-A small number of users have been affected by an issue in submitting multi-node parallel jobs with AWS Batch as the job scheduler. This issue is fixable through self-patching by applying the script below that has been authored by the AWS ParallelCluster team.
+A small number of users have been affected by an issue in submitting multi-node parallel jobs with AWS Batch as the job scheduler. This issue is fixable in one of two ways. 
+
+The default recommended course of action is to upgrade to AWS ParallelCluster 2.5.0 or later by running the standard command for updating the software: `pip3 install aws-parallelcluster --upgrade --user`. In the event that a software upgrade is not feasible, then this issue can also be resolved through self-patching by applying the script below that has been authored by the AWS ParallelCluster team.
 
 The recommended course of action if you are affected by this issue is to copy the script below and paste it into a new .sh file of your choosing on your local machine. The script can then be run for each combination of cluster and region that are affected by this issue as follows:
 `<filename>.sh -r <affected region> -c <affected cluster name>`
