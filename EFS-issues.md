@@ -1,3 +1,5 @@
+## Stack Fails creation when using EFS with master and compute subnets in different availability zones
+
 ### Error
 
 Affecting pcluster versions <= 2.5.1
