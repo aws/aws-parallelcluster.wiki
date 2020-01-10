@@ -2,7 +2,7 @@
 
 ### Error
 
-Affecting pcluster versions <= 2.5.1.
+_Affecting pcluster versions <= 2.5.1_
 
 If in your config you have enabled EFS and are using master and compute subnets that are in different availability zones:
 
