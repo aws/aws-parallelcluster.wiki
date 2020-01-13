@@ -22,9 +22,11 @@ From there, there's three log files that will tell you what error occurred:
 * `/var/log/cloud-init.log` if you don't see anything telling in `cfn-init.log` this a good resource
 * `/var/log/cloud-init-output.log` you can view the stdout of the cfn-init command. Usually not needed.
 
-## Attach Volume Failure (valid for version <= 2.1.1)
+## Attach Volume Failure
 
 ### Error 
+
+_Affecting pcluster versions <= 2.1.1_
 
 If in the `/var/log/cfn-init.log` file you see this, 
 
