@@ -35,7 +35,7 @@ Create a `connection.dcv` file with the following content:
 
 ## 2. Skip ParallelCluster integration
 
-Is it possible to skip ParallelCluster integration and use NICE DCV with a custom authentication.
+It is possible to skip ParallelCluster integration and use NICE DCV with a custom authentication.
 To change the NICE DCV server's authentication method, you must configure the `authentication` parameter in the `dcv.conf` file and comment the `auth-token-verifier` one.
 
 1. Connect to the master instance with the `pcluster ssh clustername` command.
