@@ -1,7 +1,7 @@
 # How to use a native NICE DCV client
 
 [NICE DCV](https://docs.aws.amazon.com/dcv/index.html) is integrated within ParallelCluster to work only with a [Web Browser client](https://docs.aws.amazon.com/dcv/latest/userguide/client.html).
-To use a native client you have some alternatives listed below.
+To use a native client there are some alternatives listed below.
 
 ## 1. Use native client with the session created by ParallelCluster
 
