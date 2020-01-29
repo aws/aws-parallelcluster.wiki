@@ -3,7 +3,7 @@
 [NICE DCV](https://docs.aws.amazon.com/dcv/index.html) is integrated within ParallelCluster to work only with a Web Browser client.
 To use a [native client](https://docs.aws.amazon.com/dcv/latest/userguide/client.html) there are some alternatives listed below.
 
-## 1. Use native client with the session created by ParallelCluster
+## 1. Connect to the session created by ParallelCluster
 
 * 1.Execute the `pcluster dcv connect clustername` command with the `--show-url` flag and copy the `authToken` value and the `session-id` from the output:
     ```
@@ -33,7 +33,7 @@ Create a `connection.dcv` file with the following content:
     ```
 
 
-## 2. Use native client skipping ParallelCluster authentication
+## 2. Skip ParallelCluster integration
 
 Is it possible to skip ParallelCluster integration and use NICE DCV with a custom authentication.
 To change the NICE DCV server's authentication method, you must configure the `authentication` parameter in the `dcv.conf` file and comment the `auth-token-verifier` one.
