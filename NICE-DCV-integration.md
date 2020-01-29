@@ -51,7 +51,7 @@ To change the NICE DCV server's authentication method, you must configure the `a
 1. Restart the `dcvserver` service. NOTE: all the running sessions will be automatically closed.
 
 
-From this moment you'll be able to use NICE DCV without the involvement of ParallelCluster.
+From this moment it's possible to use NICE DCV without the involvement of ParallelCluster.
 1. Connect to the master instance with the `pcluster ssh clustername` command.
 1. Start a new session: `dcv create-session new-session-id`
 1. Open the native client and specify `master-public-ip:8443` in the connection dialog.
