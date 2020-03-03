@@ -1,3 +1,7 @@
+### ParallelCluster CloudWatch Logs Integration
+
+Starting in ParallelCluster 2.6.0, CloudWatch logging is enabled by default. The documentation can be found [here](https://docs.aws.amazon.com/parallelcluster/latest/ug/cloudwatch-logs.html).
+
 ### Background
 
 Keeping track of log files from a running cluster can be a pain, some logs, such as `/var/log/nodewatcher`, are stored on the compute instances and disappear when compute nodes are removed. Other logs are stored on the master node, but are inaccessible once a cluster has been deleted.
