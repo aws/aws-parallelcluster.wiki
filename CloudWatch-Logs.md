@@ -1,6 +1,8 @@
 ### ParallelCluster CloudWatch Logs Integration
 
-Starting in ParallelCluster 2.6.0, CloudWatch logging is enabled by default. The documentation can be found [here](https://docs.aws.amazon.com/parallelcluster/latest/ug/cloudwatch-logs.html).
+Starting in ParallelCluster 2.6.0, CloudWatch logging is enabled by default. The documentation can be found [here](https://docs.aws.amazon.com/parallelcluster/latest/ug/cloudwatch-logs.html). Please refer to [this page](https://github.com/aws/aws-parallelcluster/wiki/Creating-an-Archive-of-a-Cluster's-Logs) to know how to retrieve cluster's logs.
+
+The following instructions are kept for reference for ParallelCluster version < 2.6.0
 
 ### Background
 
