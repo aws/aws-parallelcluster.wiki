@@ -10,7 +10,7 @@ If in your config you have
 enable_intel_hpc_platform = true
 ```
 
-Stack creation will fail, because Intel HPC platform specification version 2019.5 requires to be installed using yum version 4.
+stack creation will fail, because Intel HPC platform specification version 2019.5 requires to be installed using yum version 4.
 
 ### Fix
 
