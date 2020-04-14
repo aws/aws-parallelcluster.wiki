@@ -2,7 +2,7 @@
 
 ### Error
 
-_Affecting pcluster versions >= 2.5.1_
+_Affecting pcluster versions >= 2.5.1 <=2.6.0_
 
 If in your config you have
 
