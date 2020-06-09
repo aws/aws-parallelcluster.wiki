@@ -1,13 +1,13 @@
 ## Introduction
 
-When using a shared cluster resource access to utilize the compute nodes is guarded by a resource scheduler such as SLURM, Sun Grid Engine, PBS Pro et al.
-They line up jobs to be run suquentially, allow for prioritization and job placement within the cluster.
+When using a shared cluster resource access to utilize the compute nodes is guarded by a resource scheduler such as SLURM, SGE, PBS Pro et al.
+They line up jobs to be run sequentially, allow for prioritization and job placement within the cluster.
 
 SLURM is one of the most popular open-source job schedulers and this document intends to help end-users transition off their current scheduler to SLURM.
-Transition to a new scheduler comes down to learn and practise new commands to handle the lifecycle of a job (submit/view/cancel/..), view resources like queues and compute nodes and adjust the way submit scripts are written. In some cases the last step can be made easier by using a compatibility mode to use existing submit scripts.
+Transition to a new scheduler comes down to learn and practice new commands to handle the lifecycle of a job (submit/view/cancel/..), view resources like queues and compute nodes and adjust the way submit scripts are written. In some cases the last step can be made easier by using a compatibility mode to use existing submit scripts.
 
-### Sun Grid Engine
-Sun Grid Engine (SGE) is commonly used amongst our users. Moving off SGE to SLURM needs some adjustments in how to interact with the scheduler by using SLURM commands and adjust the submission scripts.
+### Son of Grid Engine
+Son of Grid Engine (SGE) is the open source community version that previously continued development of Sun Grid Engine (also referred to as SGE). It's this version (Son of Grid Engine) that has been used inside of ParallelCluster. Moving off SGE to SLURM needs some adjustments in how to interact with the scheduler by using SLURM commands and adjust the submission scripts.
 
 #### Nomenclature
 
@@ -256,7 +256,7 @@ srun ./my_gpu_prog > prog.out
 </pre></td></tr>
 </table>
 
-### Tipps & Tricks
+### Tips & Tricks
 
 #### Requeuehold
 
