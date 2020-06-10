@@ -95,7 +95,7 @@ Submission scripts are able to inform the scheduler about certain parameters of 
 ##Request 5 hours run time
 #$ -l h_rt=5:0:0
 #$ -P your_project_id_here
-#$ -l mem=4G
+
 
 <call your app here>
 </pre></td><td><pre>
@@ -110,7 +110,6 @@ Submission scripts are able to inform the scheduler about certain parameters of 
 #SBATCH —mail-type=ALL
 #Request 5 hours run time
 #SBATCH -t 5:0:0
-#SBATCH —mem=4000
 #SBATCH -p normal
 
 <load modules, call your app here>
@@ -237,8 +236,7 @@ srun ./myprog > prog.out
 #SBATCH --gres=gpu:2
 ### If using only 1 GPU of a shared node
 ###SBATCH --gres=gpu:1
-### Memory is necessary if using only 1 GPU
-###SBATCH --mem=61000
+
 #
 ##Number of nodes and MPI tasks per node:
 #SBATCH --nodes=1
@@ -256,6 +254,7 @@ srun ./my_gpu_prog > prog.out
 </pre></td></tr>
 </table>
 
+<!--
 ### Tips & Tricks
 
 #### Requeuehold
@@ -268,3 +267,4 @@ And for an array job.
 ```
 scontrol requeuehold ${SLURM_ARRAY_JOB_ID}_${SLURM_ARRAY_TASK_ID})
 ```
+-->
