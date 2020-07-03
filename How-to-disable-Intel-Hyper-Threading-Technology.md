@@ -1,6 +1,6 @@
 Starting from ParallelCluster 2.5.0 you can disable hyperthreading by configuring the [`disable_hyperthreading`](https://docs.aws.amazon.com/parallelcluster/latest/ug/cluster-definition.html#disable-hyperthreading) configuration parameter in the `cluster` section.
 
-If you're using ParallelCluster 2.4.1 or older versions you can disable hyperthreading (on Amazon Linux) by following the two steps below.
+If you're using an instance type that doesn't support disabling hyperthreading specifying CpuOptions (see [CPU Cores and Threads Per CPU Core Per Instance Type](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-optimize-cpu.html#cpu-options-supported-instances-values)) or if you are using ParallelCluster 2.4.1 or older versions you can disable hyperthreading (on Amazon Linux) by following the two steps below.
 
 ## 1. Set scheduler to use cores
 
