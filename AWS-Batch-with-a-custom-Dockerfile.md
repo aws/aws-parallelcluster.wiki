@@ -1,6 +1,6 @@
 # Background
 
-By default, AWS Batch jobs run in a docker image that we've created. That image is based on Amazon Linux and does two things:
+By default, AWS Batch jobs run in a docker image that we've created. That image is based on Amazon Linux 2 and does two things:
 
 1. Mount shared directories
 2. Create a hostfile, necessary for mpi jobs
