@@ -11,7 +11,7 @@ To set the number of slots per instance to be only the number of **cores**, you 
 [cluster yourcluster]
 ...
 extra_json = { "cluster" : { "cfn_scheduler_slots" : "cores" } }
-```
+```  
 
 ## 2. Turn off hyper-threading in a post-install script
 If you are using Amazon Linux, you have to create a script with the following content:
