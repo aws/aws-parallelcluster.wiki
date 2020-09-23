@@ -65,3 +65,84 @@ maintain_initial_size = ...
   * If set to false, the Auto Scaling group can scale down to 0 members to prevent resources from sitting idle when they are not needed.
  
 So if you'd like to use `qlogin` you should set `initial_queue_size > 0` and `mantain_initial_size = true`.
+
+### Interactive Jobs/Sessions with AWS ParallelCluster in [Multiple Queue Mode](https://docs.aws.amazon.com/parallelcluster/latest/ug/queue-mode.html)
+
+AWS ParallelCluster version 2.9.0 introduced multiple queue mode.
+Multiple queue mode is supported when scheduler is set to slurm and the queue_settings setting is defined.
+
+Without Multiple Queue Mode, user can only submit `srun` interactive command if required nodes are already in the cluster.
+
+**When using Multiple Queue Mode, user now has the ability to run `srun` interactive commands that require scaling.**
+
+```bash
+# Initial state of cluster, with most nodes in power saving
+$ sinfo
+PARTITION AVAIL  TIMELIMIT  NODES  STATE NODELIST 
+efa          up   infinite      4  idle~ efa-dy-c5n18xlarge-[1-4] 
+efa          up   infinite      1   idle efa-st-c5n18xlarge-1 
+gpu          up   infinite     10  idle~ gpu-dy-g38xlarge-[1-10] 
+ondemand     up   infinite     20  idle~ ondemand-dy-c52xlarge-[1-10],ondemand-dy-t2xlarge-[1-10] 
+spot*        up   infinite     13  idle~ spot-dy-c5xlarge-[1-10],spot-dy-t2large-[1-3] 
+spot*        up   infinite      2   idle spot-st-t2large-[1-2] 
+
+# Simple job we will be running
+$ cat hostname.sh 
+#!/bin/bash
+sleep 30
+hostname >> /shared/output.txt
+
+# Run srun command that requires 2 nodes from ondemand queue and send process to background
+# Note there is currently no available nodes in ondemand queue
+$ srun -N 2 -p ondemand hostname.sh &
+[1] 19784
+
+# Job is in CF(CONFIGURING) state, 2 nodes are being powering up to run the job
+$ squeue
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON) 
+                20  ondemand hostname   ubuntu CF       0:36      2 ondemand-dy-c52xlarge-[1-2] 
+$ sinfo
+PARTITION AVAIL  TIMELIMIT  NODES  STATE NODELIST 
+efa          up   infinite      4  idle~ efa-dy-c5n18xlarge-[1-4] 
+efa          up   infinite      1   idle efa-st-c5n18xlarge-1 
+gpu          up   infinite     10  idle~ gpu-dy-g38xlarge-[1-10] 
+ondemand     up   infinite      2   mix# ondemand-dy-c52xlarge-[1-2] 
+ondemand     up   infinite     18  idle~ ondemand-dy-c52xlarge-[3-10],ondemand-dy-t2xlarge-[1-10] 
+spot*        up   infinite     13  idle~ spot-dy-c5xlarge-[1-10],spot-dy-t2large-[1-3] 
+spot*        up   infinite      2   idle spot-st-t2large-[1-2]
+
+# After several minutes nodes are launched and available, job is in R(Running) state
+$ squeue
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON) 
+                20  ondemand hostname   ubuntu  R       0:17      2 ondemand-dy-c52xlarge-[1-2] 
+$ sinfo
+PARTITION AVAIL  TIMELIMIT  NODES  STATE NODELIST 
+efa          up   infinite      4  idle~ efa-dy-c5n18xlarge-[1-4] 
+efa          up   infinite      1   idle efa-st-c5n18xlarge-1 
+gpu          up   infinite     10  idle~ gpu-dy-g38xlarge-[1-10] 
+ondemand     up   infinite     18  idle~ ondemand-dy-c52xlarge-[3-10],ondemand-dy-t2xlarge-[1-10] 
+ondemand     up   infinite      2    mix ondemand-dy-c52xlarge-[1-2] 
+spot*        up   infinite     13  idle~ spot-dy-c5xlarge-[1-10],spot-dy-t2large-[1-3] 
+spot*        up   infinite      2   idle spot-st-t2large-[1-2] 
+
+# Job finished and our output looks good
+$ scontrol show job 20
+JobId=20 JobName=hostname.sh
+...
+   JobState=COMPLETED Reason=None Dependency=(null)
+...
+
+$ cat /shared/output.txt 
+ondemand-dy-c52xlarge-2
+ondemand-dy-c52xlarge-1
+
+# 2 nodes are power saved after `scaledown_idle_time` and cluster is back in initial state
+$ sinfo
+PARTITION AVAIL  TIMELIMIT  NODES  STATE NODELIST 
+efa          up   infinite      4  idle~ efa-dy-c5n18xlarge-[1-4] 
+efa          up   infinite      1   idle efa-st-c5n18xlarge-1 
+gpu          up   infinite     10  idle~ gpu-dy-g38xlarge-[1-10] 
+ondemand     up   infinite     20  idle~ ondemand-dy-c52xlarge-[1-10],ondemand-dy-t2xlarge-[1-10] 
+spot*        up   infinite     13  idle~ spot-dy-c5xlarge-[1-10],spot-dy-t2large-[1-3] 
+spot*        up   infinite      2   idle spot-st-t2large-[1-2]
+```
