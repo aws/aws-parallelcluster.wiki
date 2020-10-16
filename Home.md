@@ -12,7 +12,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Git Pull Request Instructions](https://github.com/aws/aws-parallelcluster/wiki/Git-Pull-Request-Instructions)
 
 ### Debugging 🕷
-* [Slurm issue](https://github.com/aws/aws-parallelcluster/wiki/Slurm-will-not-mark-non-responsive-node-as-down,-if-node-is-within-ResumeTimeout)
+* [Slurm issues](https://github.com/aws/aws-parallelcluster/wiki/Slurm-Issues)
 * [EFS issues](https://github.com/aws/aws-parallelcluster/wiki/EFS-issues)
 * [FSx issues](https://github.com/aws/aws-parallelcluster/wiki/FSx-issues)
 * [Stack Creation Failures](https://github.com/aws/aws-parallelcluster/wiki/Stack-Creation-Failures)
