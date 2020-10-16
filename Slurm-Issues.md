@@ -1,3 +1,5 @@
+# Slurm will not mark non responsive node as down, if node is within ResumeTimeout
+
 ## Issue description
 Issue was first reported in [issue #2117](https://github.com/aws/aws-parallelcluster/issues/2117) and applicable to pcluster running on new slurm scaling architecture, `aws-parallelcluster>=2.9.0` and `scheduler==slurm`.
 
