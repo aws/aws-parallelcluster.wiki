@@ -22,6 +22,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [CloudWatch Logs](https://github.com/aws/aws-parallelcluster/wiki/CloudWatch-Logs)
 
 ### Ninja Hacks 🚀
+* [Introducing all_or_nothing_batch launches](https://github.com/aws/aws-parallelcluster/wiki/Introducing-all_or_nothing_batch-launches)
 * [MultiUser Support](https://github.com/aws/aws-parallelcluster/wiki/MultiUser-Support)
 * [ParallelCluster Awesomeness](https://github.com/aws/aws-parallelcluster/wiki/ParallelCluster-Awesomeness)
 * [Self patch a Cluster Used for Submitting Multi node Parallel Jobs through AWS Batch](https://github.com/aws/aws-parallelcluster/wiki/Self-patch-a-Cluster-Used-for-Submitting-Multi-node-Parallel-Jobs-through-AWS-Batch)
