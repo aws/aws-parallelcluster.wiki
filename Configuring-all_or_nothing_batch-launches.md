@@ -48,7 +48,7 @@ The all_or_nothing_batch parameter modifies how `RunInstances` calls behave. By 
 
 ## `ResumeProgram` workflow examples
 
-* If `max_batch_size = 4` is set, Slurm calls `ResumeProgram` with the following nodelist `queue1-dy-c5xlarge-[1-5],queue1-dy-t2micro-2,queue2-dy-c5xlarge[1-3]`. This results in the following:
+* Let's assume `max_batch_size = 4` and Slurm calls `ResumeProgram` with the following list of nodes `queue1-dy-c5xlarge-[1-5], queue1-dy-t2micro-2, queue2-dy-c5xlarge[1-3]`. This results in the following:
     * For every instance type in every queue and partition, nodes are grouped in to launch-batches according to the max_batch_size = 4 configuration. Therefore, we need to have the following batches: `queue1-dy-c5xlarge-[1-4], queue1-dy-c5xlarge-5, queue1-dy-t2micro-2, queue2-dy-c5xlarge-[1-3]`. One `RunInstances` call is made for every launch-batch.
     * If `all_or_nothing_batch = False` is set, and `RunInstances` call for `queue2-dy-c5xlarge-[1-3]` can’t launch at full capacity, and can only launch one c5.xlarge instance, then queue2-dy-c5xlarge-1 is configured with the successfully launched instance, and  queue2-dy-c5xlarge-[2-3] is marked down due to an unsuccessful launch for other instances.
     * If `all_or_nothing_batch = True` is set, and the `RunInstances` call for `queue2-dy-c5xlarge-[1-3]` can’t launch at full capacity, the entire `RunInstances` call fails and no instance is launched. `queue2-dy-c5xlarge-[1-3]` is marked down due to an unsuccessful launch of the instances.
