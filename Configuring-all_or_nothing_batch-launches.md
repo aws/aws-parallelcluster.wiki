@@ -116,7 +116,7 @@ use_private_hostname = false
 master_private_ip = 172.x.x.x
 master_hostname = ip-172-x-x-x.us-east-2.compute.internal
 # Option added:
-`all_or_nothing_batch = True`
+all_or_nothing_batch = True
 max_batch_size = 50
 ```
 * Submit 20 “sleep 300” array jobs, each requiring 50 nodes, or 1000 nodes in total. Failed jobs in most cases are re-queued, but to clearly show which jobs failed because of unsuccessful launch, specify the ——no-requeue option so that jobs that failed are removed from the queue.
