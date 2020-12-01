@@ -1,3 +1,9 @@
+# Best practices
+
+* [When to Choose Amazon EFS: aka EFS vs EBS vs S3](https://aws.amazon.com/efs/when-to-choose-efs/)
+
+# Known issues
+
 ## Stack Fails creation when using EFS with master and compute subnets in different availability zones
 
 ### Error
@@ -20,4 +26,4 @@ Stack creation will fail, this is because we are only creating EFS mount targets
 
 ### Fix
 
-Official fix coming in the next release. Please try to use master and compute subnet that are in the same AZ when using EFS for pcluster versions <= 2.5.1.
+Fixed with 2.6.0. Please try to use master and compute subnet that are in the same AZ when using EFS for pcluster versions <= 2.5.1.
