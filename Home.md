@@ -4,17 +4,19 @@ Welcome to the AWS ParallelCluster Wiki
 * [Interactive Jobs with qlogin, qrsh (sge) or srun (slurm)](https://github.com/aws/aws-parallelcluster/wiki/Interactive-Jobs-with-qlogin,-qrsh-(sge)-or-srun-(slurm))
 * [Deprecation of SGE and Torque in ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/Deprecation-of-SGE-and-Torque-in-ParallelCluster)
 
-### Development 👨‍💻👩‍💻
-* [Best Practices](https://github.com/aws/aws-parallelcluster/wiki/Best-Practices)
+### Development 👨‍💻
 * [How to setup Public Private Networking](https://github.com/aws/aws-parallelcluster/wiki/Public-Private-Networking)
 * [Open MPI Install from Source and Uninstall](https://github.com/aws/aws-parallelcluster/wiki/OpenMPI-Install-from-Source-and-Uninstall)
 * [How to use a native NICE DCV Client](https://github.com/aws/aws-parallelcluster/wiki/NICE-DCV-integration)
 * [Git Pull Request Instructions](https://github.com/aws/aws-parallelcluster/wiki/Git-Pull-Request-Instructions)
 
+### Best Practices 👩‍💻
+* [General Best Practices](https://github.com/aws/aws-parallelcluster/wiki/Best-Practices)
+* [EFS](https://github.com/aws/aws-parallelcluster/wiki/EFS:-best-practices-and-known-issues)
+* [FSx](https://github.com/aws/aws-parallelcluster/wiki/FSx:-best-practices-and-known-issues)
+
 ### Debugging 🕷
 * [Slurm issues](https://github.com/aws/aws-parallelcluster/wiki/Slurm-Issues)
-* [EFS issues](https://github.com/aws/aws-parallelcluster/wiki/EFS:-best-practices-and-known-issues)
-* [FSx issues](https://github.com/aws/aws-parallelcluster/wiki/FSx:-best-practices-and-known-issues)
 * [Stack Creation Failures](https://github.com/aws/aws-parallelcluster/wiki/Stack-Creation-Failures)
 
 ### Logging 🖨
