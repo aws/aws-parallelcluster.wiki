@@ -13,8 +13,8 @@ Welcome to the AWS ParallelCluster Wiki
 
 ### Debugging 🕷
 * [Slurm issues](https://github.com/aws/aws-parallelcluster/wiki/Slurm-Issues)
-* [EFS issues](https://github.com/aws/aws-parallelcluster/wiki/EFS-issues)
-* [FSx issues](https://github.com/aws/aws-parallelcluster/wiki/FSx-issues)
+* [EFS issues](https://github.com/aws/aws-parallelcluster/wiki/EFS:-best-practices-and-known-issues)
+* [FSx issues](https://github.com/aws/aws-parallelcluster/wiki/FSx:-best-practices-and-known-issues)
 * [Stack Creation Failures](https://github.com/aws/aws-parallelcluster/wiki/Stack-Creation-Failures)
 
 ### Logging 🖨
