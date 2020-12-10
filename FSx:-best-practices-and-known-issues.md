@@ -26,6 +26,13 @@ Note: it's possible to change the layout of a file after it is created, as sugge
 When using FSx with ParallelCluster it's possible to configure the stripe count and the maximum amount of data per file by setting the [`imported_file_chunk_size`](https://docs.aws.amazon.com/parallelcluster/latest/ug/fsx-section.html#fsx-imported-file-chunk-size) configuration parameter in the [`fsx`](https://docs.aws.amazon.com/parallelcluster/latest/ug/fsx-section.html) section.
 
 
+## Using FSx with Amazon EC2 Spot Instances
+> When Amazon EC2 interrupts a Spot Instance, it provides a Spot Instance interruption notice, which gives the instance a two-minute warning before Amazon EC2 interrupts it. 
+
+> To ensure that Amazon FSx file systems are unaffected by EC2 Spot Instances Interruptions, we recommend unmounting Amazon FSx file systems prior to terminating or hibernating EC2 Spot Instances. 
+
+See [Handling Amazon EC2 spot instance interruptions](https://docs.aws.amazon.com/fsx/latest/LustreGuide/working-with-ec2-spot-instances.html)
+
 # Known issues
 
 ## Stack Fails creation when specifying `imported_file_chunk_size`
