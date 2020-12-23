@@ -31,7 +31,9 @@ Welcome to the AWS ParallelCluster Wiki
 * [AWS Batch with a custom Dockerfile](https://github.com/aws/aws-parallelcluster/wiki/AWS-Batch-with-a-custom-Dockerfile)
 * [Use an Existing Elastic IP](https://github.com/aws/aws-parallelcluster/wiki/Use-an-Existing-Elastic-IP)
 * [Create cluster with encrypted root volumes](https://github.com/aws/aws-parallelcluster/wiki/Create-cluster-with-encrypted-root-volumes)
-* [Issue with Ubuntu 18.04 Custom AMI creation](https://github.com/aws/aws-parallelcluster/wiki/Issue-with-Ubuntu-18.04-Custom-AMI-creation)
+
+### Known Issues 🚨
+* [(2.5.0-2.10.0) Issue with Ubuntu 18.04 Custom AMI creation](https://github.com/aws/aws-parallelcluster/wiki/Issue-with-Ubuntu-18.04-Custom-AMI-creation)
 
 ### Deprecated 🦴
 * [How to disable Intel Hyper Threading Technology](https://github.com/aws/aws-parallelcluster/wiki/How-to-disable-Intel-Hyper-Threading-Technology)
