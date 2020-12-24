@@ -1,7 +1,7 @@
 ## The issue
 
 Starting from ParallelCluster 2.10.1, the official ParallelCluster Ubuntu 1804 ARM AMI is not compatible with first generation AWS Graviton instances, such as the ones belonging to the a1 family.
-The issue, introduced in a recent Ubuntu update, is due to the fact that during an AMI build, when installing `initramfs`, only the libraries optimized for the specific running system are installed. This makes it so that the produced AMI, when built on a second generation ARM Graviton chip, is not compatible with the older generation of AWS Graviton Processors.
+The issue, introduced in a recent Ubuntu update, is due to the fact that during an AMI build, when building `initramfs`, only the libraries optimized for the specific running system are installed. This makes it so that the produced AMI, when built on a second generation ARM Graviton chip, is not compatible with the older generation of AWS Graviton Processors.
 
 This limitation is already tracked in the [Ubuntu ticketing system](https://bugs.launchpad.net/ubuntu/+source/initramfs-tools/+bug/1883883) and was introduced when addressing a [bug](https://bugs.launchpad.net/ubuntu/+source/glibc/+bug/1880853) affecting m6g instances.
 
