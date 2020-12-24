@@ -7,7 +7,6 @@ Welcome to the AWS ParallelCluster Wiki
 ### Development 👨‍💻
 * [How to setup Public Private Networking](https://github.com/aws/aws-parallelcluster/wiki/Public-Private-Networking)
 * [Open MPI Install from Source and Uninstall](https://github.com/aws/aws-parallelcluster/wiki/OpenMPI-Install-from-Source-and-Uninstall)
-* [How to use a native NICE DCV Client](https://github.com/aws/aws-parallelcluster/wiki/NICE-DCV-integration)
 * [Git Pull Request Instructions](https://github.com/aws/aws-parallelcluster/wiki/Git-Pull-Request-Instructions)
 
 ### Best Practices 👩‍💻
@@ -31,9 +30,12 @@ Welcome to the AWS ParallelCluster Wiki
 * [AWS Batch with a custom Dockerfile](https://github.com/aws/aws-parallelcluster/wiki/AWS-Batch-with-a-custom-Dockerfile)
 * [Use an Existing Elastic IP](https://github.com/aws/aws-parallelcluster/wiki/Use-an-Existing-Elastic-IP)
 * [Create cluster with encrypted root volumes](https://github.com/aws/aws-parallelcluster/wiki/Create-cluster-with-encrypted-root-volumes)
+* [How to use a native NICE DCV Client](https://github.com/aws/aws-parallelcluster/wiki/NICE-DCV-integration)
 
 ### Known Issues 🚨
 * [(2.5.0-2.10.0) Issue with Ubuntu 18.04 Custom AMI creation](https://github.com/aws/aws-parallelcluster/wiki/Issue-with-Ubuntu-18.04-Custom-AMI-creation)
+* [(2.10.0) Issue running Ubuntu 18 ARM AMI on first generation AWS Graviton instances
+](https://github.com/aws/aws-parallelcluster/wiki/Issue-running-Ubuntu-18-ARM-AMI-on-first-generation-AWS-Graviton-instances)
 
 ### Deprecated 🦴
 * [How to disable Intel Hyper Threading Technology](https://github.com/aws/aws-parallelcluster/wiki/How-to-disable-Intel-Hyper-Threading-Technology)
