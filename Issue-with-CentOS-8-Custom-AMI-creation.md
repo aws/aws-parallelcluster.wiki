@@ -10,8 +10,7 @@ No other operating systems supported by ParalleCluster are impacted.
 ### Affected ParallelCluster version
 
 This issue affects ParallelCluster 2.10.0.
-The issue is due to a [change in the name](https://git.centos.org/rpms/centos-repos/c/b759b17557b9577e8ea156740af0249ab1a22d70) of the PowerTools package in the [release 8.3](https://access.redhat.com/articles/3078#RHEL8).
-See issue: https://bugzilla.redhat.com/show_bug.cgi?id=1900785
+The issue is due to a [change in the name](https://git.centos.org/rpms/centos-repos/c/b759b17557b9577e8ea156740af0249ab1a22d70) of the PowerTools package in the [release 8.3](https://access.redhat.com/articles/3078#RHEL8). See [related issue](https://bugzilla.redhat.com/show_bug.cgi?id=1900785).
 
 
 ### Error details
