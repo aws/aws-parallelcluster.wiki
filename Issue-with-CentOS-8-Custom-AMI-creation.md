@@ -15,7 +15,7 @@ The issue is due to a [change in the name](https://git.centos.org/rpms/centos-re
 
 ### Error details
 
-When using the pcluster createami command using centos8 as base_os the following error will be thrown:
+When using the `pcluster createami` command using `centos8` as `base_os` the following error will be thrown:
 
 ```
 packer status: ==> builds finished but no artifacts were created.
