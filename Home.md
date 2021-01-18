@@ -34,6 +34,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Create Ubuntu AMI with Unattended Upgrades disabled](https://github.com/aws/aws-parallelcluster/wiki/Create-Ubuntu-AMI-with-Unattended-Upgrades-disabled)
 
 ### Known Issues 🚨
+* [(2.10.0) Issue with CentOS 8 Custom AMI creation](https://github.com/aws/aws-parallelcluster/wiki/Issue-with-CentOS-8-Custom-AMI-creation)
 * [(2.5.0-2.10.0) Issue with Ubuntu 18.04 Custom AMI creation](https://github.com/aws/aws-parallelcluster/wiki/Issue-with-Ubuntu-18.04-Custom-AMI-creation)
 * [(2.10.1) Issue running Ubuntu 18 ARM AMI on first generation AWS Graviton instances
 ](https://github.com/aws/aws-parallelcluster/wiki/Issue-running-Ubuntu-18-ARM-AMI-on-first-generation-AWS-Graviton-instances)
