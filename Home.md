@@ -38,6 +38,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [(2.5.0-2.10.0) Issue with Ubuntu 18.04 Custom AMI creation](https://github.com/aws/aws-parallelcluster/wiki/Issue-with-Ubuntu-18.04-Custom-AMI-creation)
 * [(2.10.1) Issue running Ubuntu 18 ARM AMI on first generation AWS Graviton instances
 ](https://github.com/aws/aws-parallelcluster/wiki/Issue-running-Ubuntu-18-ARM-AMI-on-first-generation-AWS-Graviton-instances)
+* [(2.10.1) P4d support on Amazon Linux 1](https://github.com/aws/aws-parallelcluster/wiki/P4d-support-on-Amazon-Linux-1)
 
 ### Deprecated 🦴
 * [How to disable Intel Hyper Threading Technology](https://github.com/aws/aws-parallelcluster/wiki/How-to-disable-Intel-Hyper-Threading-Technology)
