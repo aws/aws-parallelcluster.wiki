@@ -35,6 +35,31 @@ See [Handling Amazon EC2 spot instance interruptions](https://docs.aws.amazon.co
 
 # Known issues
 
+## Pre/Post installation script failing on `apt update` (Ubuntu)
+
+### Error
+
+If during the execution of a Pre/Post installation script you have an `apt update` failing with the following error:
+
+```
+E: Repository 'https://fsx-lustre-client-repo.s3.amazonaws.com/ubuntu bionic InRelease' changed its 'Origin' value from '' to 'AWS-FSx-for-Lustre'
+E: Repository 'https://fsx-lustre-client-repo.s3.amazonaws.com/ubuntu bionic InRelease' changed its 'Suite' value from '' to 'stable'
+```
+
+The stack creation and/or the cluster scale up will fail.
+
+### Fix
+
+Add a flag to the `apt` command to accept the upstream changes on the FSx repository:
+
+```
+apt update --allow-releaseinfo-change
+```
+or 
+```
+apt update -y
+```
+
 ## Stack Fails creation when specifying `imported_file_chunk_size`
 
 ### Error
