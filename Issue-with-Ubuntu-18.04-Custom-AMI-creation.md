@@ -48,7 +48,7 @@ ubuntu1804: ---- End output of sh /tmp/sge_preinstall.sh ----
 
 The issue has been fixed in the 2.10 branch by [patch #835](https://github.com/aws/aws-parallelcluster-cookbook/pull/835). v2.10.1 contains a solution as well.
 
-For 2.10.0 we have provided a patched cookbook archive at the URL https://us-east-1-aws-parallelcluster.s3.amazonaws.com/patches/2.10.0/aws-parallelcluster-cookbook-2.10.0.patch-20201211.tgz that can be used to create an Ubuntu 18.04 custom AMI.
+For 2.10.0 we have provided a patched cookbook archive at the URL https://us-east-1-aws-parallelcluster.s3.amazonaws.com/patches/2.10.0/aws-parallelcluster-cookbook-2.10.0.patch-20201211.tgz that can be used to create an Ubuntu 18.04 custom AMI. For 2.9.1 we have provided a similarly patched cookbook [here](https://raw.githubusercontent.com/aws/aws-parallelcluster-cookbook/release-2.9/patched-cookbooks/aws-parallelcluster-cookbook-2.9.1.tgz).
 
 This custom cookbook URL must be specified when using the pcluster createami command to create a custom Ubuntu18.04 ParallelCluster AMI through the `-cc` parameter like in the example below:
 ```
