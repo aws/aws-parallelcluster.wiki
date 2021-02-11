@@ -39,6 +39,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [(2.10.1) Issue running Ubuntu 18 ARM AMI on first generation AWS Graviton instances
 ](https://github.com/aws/aws-parallelcluster/wiki/Issue-running-Ubuntu-18-ARM-AMI-on-first-generation-AWS-Graviton-instances)
 * [(2.10.1) P4d support on Amazon Linux 1](https://github.com/aws/aws-parallelcluster/wiki/P4d-support-on-Amazon-Linux-1)
+* [(2.9.1 and earlier) Node Daemon Package Installation Fails During createami or Runtime Installation](https://github.com/aws/aws-parallelcluster/wiki/(2.9.1-and-earlier)-Node-Daemon-Package-Installation-Fails-During-createami-or-Runtime-Installation)
 
 ### Deprecated 🦴
 * [How to disable Intel Hyper Threading Technology](https://github.com/aws/aws-parallelcluster/wiki/How-to-disable-Intel-Hyper-Threading-Technology)
