@@ -34,9 +34,9 @@ This error is the result of the 3.4.0 release of the `cryptography` package drop
 For v2.9.1 the recommended workaround is to use the archive of a patched cookbook that can be found [here](https://raw.githubusercontent.com/aws/aws-parallelcluster-cookbook/release-2.9/patched-cookbooks/aws-parallelcluster-cookbook-2.9.1.tgz). This cookbook contains the contents of the release-2.9 branch up until [this commit](https://github.com/aws/aws-parallelcluster-cookbook/commit/7133bd7afdc4ac4e5fad635b7bba9754494d5125). It can be used as the value passed to the `-cc` argument of the `pcluster createami` command:
 
 ```bash
-pcluster createami -cc https://raw.githubusercontent.com/aws/aws-parallelcluster-cookbook/release-2.9/patched-cookbooks/aws-parallelcluster-cookbook-2.9.1.tgz -ai $BASE_AMI_ID -os $BASE_AMI_OS
+pcluster createami -ai $BASE_AMI_ID -os $BASE_AMI_OS \
+  -cc https://raw.githubusercontent.com/aws/aws-parallelcluster-cookbook/release-2.9/patched-cookbooks/aws-parallelcluster-cookbook-2.9.1.tgz
 ```
-
 It can also be used as the value of the `custom_chef_cookbook` parameter in the `[cluster]` section of a ParallelCluster configuration file:
 
 ```ini
