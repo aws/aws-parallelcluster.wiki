@@ -5,7 +5,7 @@ Beginning on 2021-02-25 the creation of clusters with ARM instances started fail
 
 ### Affected ParallelCluster versions
 
-The issue affects all versions from 2.8.0 to 2.10.1.
+The issue affects all versions from 2.8.0 to 2.10.1 when ARM instances are used.
 
 ### Error details
 
