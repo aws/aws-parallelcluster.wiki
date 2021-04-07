@@ -2,7 +2,7 @@ See [#170](https://github.com/aws/aws-parallelcluster/issues/170#issuecomment-36
 
 In order to create a user for the cluster, that user needs to exist on all the compute nodes. This can be done easily by using a post_install script. For example:
 
-1. Create users on the master node:
+1. Create users on the head node:
 
 ```bash
 $ sudo useradd newuser
@@ -27,8 +27,8 @@ IFS=","
 if [ "${cfn_node_type}" = "ComputeFleet" ]; then
     while read USERNAME USERID
     do
-        # -M do not create home since Master node is exporting /homes via NFS
-        # -u to set UID to match what is set on the Master node
+        # -M do not create home since head node is exporting /homes via NFS
+        # -u to set UID to match what is set on the head node
         if ! [ $(id -u $USERNAME 2>/dev/null || echo -1) -ge 0 ]; then
             useradd -M -u $USERID $USERNAME
         fi
