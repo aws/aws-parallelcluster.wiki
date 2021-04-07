@@ -4,7 +4,7 @@
 
 ## Background
 
-Keeping track of log files from a running cluster can be a pain. Some logs, such as `/var/log/nodewatcher`, are stored on the compute instances and disappear when compute nodes are removed. Other logs are stored on the master node, but are inaccessible once a cluster has been deleted.
+Keeping track of log files from a running cluster can be a pain. Some logs, such as `/var/log/nodewatcher`, are stored on the compute instances and disappear when compute nodes are removed. Other logs are stored on the head node, but are inaccessible once a cluster has been deleted.
 
 ### Enabling CloudWatch Logging for versions >= 2.6.0
 
@@ -19,11 +19,11 @@ But first, **please be aware of the cost associated with enabling additional log
 The high-level overview of the process is:
 1. Generate the default CloudWatch agent configuration files.
 1. Add entries for other desired logs to these configurations.
-1. Restart the CloudWatch agents on the master server and compute nodes with the new configurations.
+1. Restart the CloudWatch agents on the head node and compute nodes with the new configurations.
 
 ##### Re-generate the default configs
 
-On the master server of a running cluster, run the following:
+On the head node of a running cluster, run the following:
 
 ```bash
 #!/bin/bash
@@ -32,18 +32,18 @@ On the master server of a running cluster, run the following:
 # PLATFORM=centos if using centos6 or centos7
 source /etc/parallelcluster/cfnconfig
 
-# MasterServer config
+# Head Node config
 sudo /usr/local/bin/write_cloudwatch_agent_json.py --platform ${PLATFORM} --config /usr/local/etc/cloudwatch_log_files.json --log-group /aws/parallelcluster/"$(echo ${stack_name} | cut -d '-' -f2-)"  --scheduler ${cfn_scheduler} --node-role MasterServer
 sudo mv /opt/aws/amazon-cloudwatch-agent/etc/amazon-cloudwatch-agent.json ${cfn_shared_dir}/master-amazon-cloudwatch-agent.json
 
-# ComputeFleet config
+# Compute Fleet config
 sudo /usr/local/bin/write_cloudwatch_agent_json.py --platform ${PLATFORM} --config /usr/local/etc/cloudwatch_log_files.json --log-group /aws/parallelcluster/"$(echo ${stack_name} | cut -d '-' -f2-)"  --scheduler ${cfn_scheduler} --node-role ComputeFleet
 sudo mv /opt/aws/amazon-cloudwatch-agent/etc/amazon-cloudwatch-agent.json ${cfn_shared_dir}/compute-amazon-cloudwatch-agent.json
 ```
 
 ##### Manually add config entries for additional logs to each of the two configs
 
-After the last step there will be CloudWatch agent configuration files in the cluster's shared directory for the master server and compute nodes. Each will have a JSON object structured according to [this documentation](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-Agent-Configuration-File-Details.html). Add new entries to the `collect_list` array for each log you wish to collect data for.
+After the last step there will be CloudWatch agent configuration files in the cluster's shared directory for the head node and compute nodes. Each will have a JSON object structured according to [this documentation](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-Agent-Configuration-File-Details.html). Add new entries to the `collect_list` array for each log you wish to collect data for.
 
 For example, if on the compute nodes i wanted to collect data from `/tmp/application/some-debug-log.txt`, I'd add the following object to the `collect_list` array in compute-amazon-cloudwatch-agent.json
 ```json
@@ -58,7 +58,7 @@ The timestamp_format that's in other entires is not required, but nice to have i
 
 ##### Restarting the CloudWatch daemons with updated configurations
 
-On the master server:
+On the head node:
 ```bash
 #!/bin/bash
 source /etc/parallelcluster/cfnconfig
@@ -153,7 +153,7 @@ cwlogs = cwlogs
 region = ${REGION}
 EOF
 
-# check if this is the master instance
+# check if this is the head node instance
 MASTER=false
 if [[ $(aws ec2 describe-instances \
             --instance-id ${ID} \
@@ -164,7 +164,7 @@ fi
 
 if ${MASTER}; then
 
-# Setup cloudwatch logs for master
+# Setup cloudwatch logs for head node
 cat >>/etc/awslogs/awslogs.conf << EOF
 [/opt/sge/default/spool/qmaster/messages]
 datetime_format = %b %d %H:%M:%S
