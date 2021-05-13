@@ -30,10 +30,4 @@ pcluster createami -ai ${BASE_AMI_ID} -os ${BASE_AMI_OS} \
   -cc https://us-east-1-aws-parallelcluster.s3.amazonaws.com/patches/2.10.3/aws-parallelcluster-cookbook-2.10.3.tgz
 ```
 
-It can also be used as the value of the `custom_chef_cookbook` parameter in the `[cluster]` section of a ParallelCluster configuration file:
-
-```ini
-custom_chef_cookbook = https://us-east-1-aws-parallelcluster.s3.amazonaws.com/patches/2.10.3/aws-parallelcluster-cookbook-2.10.3.tgz
-```
-
 If you need to apply the fix to your personal custom cookbook you can simply replicate the changes from the following commit: https://github.com/aws/aws-parallelcluster-cookbook/pull/951
