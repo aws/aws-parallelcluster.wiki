@@ -5,7 +5,7 @@ The lack of the older versions of the Slurm packages causes the execution of the
 
 ### Affected ParallelCluster versions
 
-This issue affects all versions of ParallelCluster from v2.6.0 to to v2.10.3 included.
+This issue affects all versions of ParallelCluster from v2.6.0 to v2.10.3 included.
 
 ### Error details
 
