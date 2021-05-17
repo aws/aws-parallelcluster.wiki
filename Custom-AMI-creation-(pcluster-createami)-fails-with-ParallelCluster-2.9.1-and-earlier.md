@@ -49,3 +49,5 @@ If you'd like to apply these fixes but do not wish to use the patched cookbook y
 * https://github.com/aws/aws-parallelcluster-cookbook/commit/7133bd7afdc4ac4e5fad635b7bba9754494d5125
 * https://github.com/aws/aws-parallelcluster-cookbook/commit/a355c7d2f59ff1d252ab868886bababe5b36a0eb
 * https://github.com/aws/aws-parallelcluster-cookbook/commit/e4c0197bd6bbd691f489200584a900b9d2c3d492
+
+Note: If you're using ParallelCluster from 2.6.0 to 2.9.1 you are also affected by the [Custom-AMI-creation-(pcluster-createami)-fails-with-ParallelCluster-versions-from-2.6.0-to-2.10.3](https://github.com/aws/aws-parallelcluster/wiki/Custom-AMI-creation-(pcluster-createami)-fails-with-ParallelCluster-versions-from-2.6.0-to-2.10.3) issue, so you need to merge the two changes in the cookbook code.
