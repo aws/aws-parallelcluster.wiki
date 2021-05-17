@@ -31,3 +31,5 @@ pcluster createami -ai ${BASE_AMI_ID} -os ${BASE_AMI_OS} \
 ```
 
 If you need to apply the fix to your personal custom cookbook you can simply replicate the changes from the following commit: https://github.com/aws/aws-parallelcluster-cookbook/pull/951
+
+Note: If you're using ParallelCluster from 2.6.0 to 2.9.1 you are also affected by the [Custom-AMI-creation-(pcluster-createami)-fails-with-ParallelCluster-2.9.1-and-earlier](https://github.com/aws/aws-parallelcluster/wiki/Custom-AMI-creation-(pcluster-createami)-fails-with-ParallelCluster-2.9.1-and-earlier) issue, so you need to merge the two changes in the cookbook code.
