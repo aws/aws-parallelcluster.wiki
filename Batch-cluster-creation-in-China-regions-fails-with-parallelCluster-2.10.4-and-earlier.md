@@ -78,6 +78,8 @@ The command '/bin/sh -c yum update -y     && yum -y install     aws-cli     binu
 
 A longer term fix for this issue will be provided in the next release of ParallelCluster. As a temporary workaround you can manually modify the Dockerfile used to build container images for Batch clusters in the `pcluster` CLI. The following shows how to do this for v2.10.4.
 
+### Clone the CLI repo and check out the tag matching the desired version
+
 ```
 tilne@38f9d3528167:china-batch-workaround-test> git clone https://github.com/aws/aws-parallelcluster.git
 Cloning into 'aws-parallelcluster'...
@@ -102,6 +104,11 @@ do so (now or later) by using -b with the checkout command again. Example:
 
 HEAD is now at 02ae270b Update AMI List Build Number aws-parallelcluster-cookbook Git hash: 2b581c3b1d427b734fde70a150ede8e38d309cea aw
 s-parallelcluster-node Git hash: 35a8b6acedfef47bab86aa101d9bd52065917816
+```
+
+### Modify the Dockerfile and the script used to build Docker images for a Batch cluster's ComputeEnvironment
+
+```
 tilne@38f9d3528167:aws-parallelcluster> cd cli/src/pcluster/resources/batch/
 tilne@38f9d3528167:batch> git status
 HEAD detached at v2.10.4
@@ -150,10 +157,20 @@ index bedd4dd9..9078e8a4 100755
  }
 
  if [ -z "${IMAGE}" ]; then
+```
+
+### Uninstall the existing `pcluster` CLI
+
+```
 tilne@38f9d3528167:batch> pip uninstall -y aws-parallelcluster
 Found existing installation: aws-parallelcluster 2.10.4
 Uninstalling aws-parallelcluster-2.10.4:
   Successfully uninstalled aws-parallelcluster-2.10.4
+```
+
+### Install the modified version of the CLI
+
+```
 tilne@38f9d3528167:src> cd ../../../../
 tilne@38f9d3528167:cli> python -m pip install -e $(pwd)
 Obtaining file:///tmp/china-batch-workaround-test/aws-parallelcluster/cli
