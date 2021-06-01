@@ -171,7 +171,7 @@ Uninstalling aws-parallelcluster-2.10.4:
 ### Install the modified version of the CLI
 
 ```
-tilne@38f9d3528167:src> cd ../../../../
+tilne@38f9d3528167:batch> cd ../../../../
 tilne@38f9d3528167:cli> python -m pip install -e $(pwd)
 Obtaining file:///tmp/china-batch-workaround-test/aws-parallelcluster/cli
 Requirement already satisfied: setuptools in /Users/tilne/.pyenv/versions/3.8.1/envs/china-batch-dockerfile-issue-v3/lib/python3.8/site
