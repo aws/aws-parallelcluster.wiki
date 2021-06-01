@@ -42,6 +42,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [(2.10.1-2.10.2) P4d support on Amazon Linux 1](https://github.com/aws/aws-parallelcluster/wiki/P4d-support-on-Amazon-Linux-1)
 * [(2.6.0-2.10.3) Custom AMI creation (`pcluster createami`) fails](https://github.com/aws/aws-parallelcluster/wiki/Custom-AMI-creation-(pcluster-createami)-fails-with-ParallelCluster-versions-from-2.6.0-to-2.10.3)
 * [(2.9.1 and earlier) Custom AMI creation (`pcluster createami`) fails](https://github.com/aws/aws-parallelcluster/wiki/Custom-AMI-creation-(pcluster-createami)-fails-with-ParallelCluster-2.9.1-and-earlier)
+* [(2.10.4 and earlier) Batch cluster creation fails in China regions](https://github.com/aws/aws-parallelcluster/wiki/Batch-cluster-creation-in-China-regions-fails-with-parallelCluster-2.10.4-and-earlier)
 
 ### Deprecated 🦴
 * [How to disable Intel Hyper Threading Technology](https://github.com/aws/aws-parallelcluster/wiki/How-to-disable-Intel-Hyper-Threading-Technology)
