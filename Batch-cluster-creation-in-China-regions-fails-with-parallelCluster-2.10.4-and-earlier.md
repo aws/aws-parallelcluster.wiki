@@ -76,7 +76,7 @@ The command '/bin/sh -c yum update -y     && yum -y install     aws-cli     binu
 
 ## The workaround
 
-A longer term fix for this issue will be provide in the next release of ParallelCluster. As a temporary workaround you can manually modify the Dockerfile used to build container images for Batch clusters in the `pcluster` CLI. The following shows how to do this for v2.10.4.
+A longer term fix for this issue will be provided in the next release of ParallelCluster. As a temporary workaround you can manually modify the Dockerfile used to build container images for Batch clusters in the `pcluster` CLI. The following shows how to do this for v2.10.4.
 
 ```
 tilne@38f9d3528167:china-batch-workaround-test> git clone https://github.com/aws/aws-parallelcluster.git
