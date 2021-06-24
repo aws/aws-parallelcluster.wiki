@@ -5,10 +5,17 @@ In order to create a user for the cluster, that user needs to exist on all the c
 1. Create users on the head node:
 
 ```bash
-$ sudo useradd newuser
+$ sudo useradd newuser --disabled-password
 ```
 
-2. Create a file in the shared directory (assuming /shared) with the user's username and UID like so:
+2. Copy keypair, authorized_keys over to the new user's `.ssh` directory:
+
+```
+$ sudo cp ~/.ssh/* /home/newuser/.ssh
+$ sudo chmod 600 /home/newuser/.ssh
+```
+
+3. Create a file in the shared directory (assuming /shared) with the user's username and UID like so:
 
 ```bash
 $ echo "newuser,`id -u newuser`" >> /shared/userlistfile
