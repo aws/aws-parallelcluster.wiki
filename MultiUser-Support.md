@@ -22,7 +22,7 @@ $ echo "newuser,`id -u newuser`" >> /shared/userlistfile
 $ echo "newuser2,`id -u newuser2`" >> /shared/userlistfile
 ```
 
-3. Create a script `create_users.sh` that contains:
+4. Create a script `create_users.sh` that contains:
 
 ```bash
 #!/bin/bash
@@ -43,7 +43,7 @@ if [ "${cfn_node_type}" = "ComputeFleet" ]; then
 fi
 ```
 
-4. Upload it to s3 and add to your config:
+5. Upload it to s3 and add to your config:
 
 ```ini
 $ aws s3 cp create_users.sh s3://[your_bucket]/
@@ -55,7 +55,7 @@ s3_read_resource = arn:aws:s3:::[your_bucket]/*
 post_install = s3://[your_bucket]/create_users.sh
 ```
 
-5. Stop and update the running cluster:
+6. Stop and update the running cluster:
 
 ```
 $ pcluster stop [clustername]
