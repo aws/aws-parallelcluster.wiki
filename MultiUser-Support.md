@@ -1,6 +1,8 @@
 See [#170](https://github.com/aws/aws-parallelcluster/issues/170#issuecomment-364270330)
 
-In order to create a user for the cluster, that user needs to exist on all the compute nodes. This can be done easily by using a post_install script. For example:
+This approach is a fairly lightweight way of adding users, it gives all users the same permissions. If you want a more robust multi-user approach I suggest you follow the following guide: https://aws.amazon.com/blogs/opensource/managing-aws-parallelcluster-ssh-users-with-openldap/
+
+In order to create a user for the cluster, that user needs to exist on all the compute nodes. If they don't slurm won't be able to schedule jobs and you won't be able to run mpi jobs across multiple nodes.
 
 1. Create users on the head node:
 
@@ -12,7 +14,7 @@ $ sudo useradd newuser --disabled-password
 
 ```
 $ sudo cp ~/.ssh/* /home/newuser/.ssh
-$ sudo chmod 600 /home/newuser/.ssh
+$ sudo chmod 600 /home/newuser/.ssh/*
 ```
 
 3. Create a file in the shared directory (assuming /shared) with the user's username and UID like so:
