@@ -28,7 +28,7 @@ CloudWatch logging and the CloudWatch Agent service will be disabled by default,
 ### Option 2: Create a custom AMI with a downgraded CloudWatch Agent
 
 1. Follow the official documentation to [modify an existing ParallelCluster AMI](https://docs.aws.amazon.com/parallelcluster/latest/ug/tutorials_02_ami_customization.html#modify-an-aws-parallelcluster-ami)
-2. As part of the AMI customization step, connect to the instance and run the following command: `sudo yum downgrade amazon-cloudwatch-agent-1.247347.4-1.amzn2`
+2. As part of the AMI customization step, connect to the instance and run the following command: `sudo yum -y downgrade amazon-cloudwatch-agent-1.247347.4-1.amzn2`
 3. Complete the steps to create a custom AMI
 4. Create a cluster using the generated AMI with the `custom_ami` parameter.
 
