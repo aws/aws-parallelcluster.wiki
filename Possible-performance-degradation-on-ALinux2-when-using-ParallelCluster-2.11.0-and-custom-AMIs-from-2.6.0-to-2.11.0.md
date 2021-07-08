@@ -50,8 +50,9 @@ Update an existing cluster with the post installation script configured in the p
 All the compute nodes will start with a version of CloudWatch agent not impacting your cluster.
 
 ### Option 2: Create the cluster with CloudWatch logging disabled
+This option applies only for new clusters.
 
-Create a cluster with the following configuration
+Create a cluster with the following configuration:
 ```ini
 [cluster yourcluster]
 cw_log_settings = custom-cw
@@ -65,6 +66,8 @@ CloudWatch logging and the CloudWatch Agent service will be disabled by default,
 
 ### Option 3: Create a custom AMI with a downgraded CloudWatch Agent
 
+This option applies only for new clusters.
+
 1. Follow the official documentation to [modify an existing ParallelCluster AMI](https://docs.aws.amazon.com/parallelcluster/latest/ug/tutorials_02_ami_customization.html#modify-an-aws-parallelcluster-ami)
 2. As part of the AMI customization step, connect to the instance and run the following command: `sudo yum -y downgrade amazon-cloudwatch-agent-1.247347.4-1.amzn2`
 3. Complete the steps to create a custom AMI
@@ -72,6 +75,8 @@ CloudWatch logging and the CloudWatch Agent service will be disabled by default,
 
 
 ### Option 4: Downgrade CloudWatch agent within individual jobs (Slurm only)
+
+This option can be applied for existing Slurm cluster.
 
 Example:
 
