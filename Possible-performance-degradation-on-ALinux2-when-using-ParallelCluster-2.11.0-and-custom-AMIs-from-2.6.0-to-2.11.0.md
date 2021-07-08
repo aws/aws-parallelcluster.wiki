@@ -61,7 +61,7 @@ E.g.:  `aws s3 cp disable-cw-script.sh s3://yourbucket/`
 post_install = s3://yourbucket/disable-cw-script.sh
 ...
 ```
-3. Either create the cluster or follow the next steps to update an existing cluster.
+4. Either create the cluster or follow the next steps to update an existing cluster.
 
 Update an existing cluster with the post installation script configured in the previous steps.
 
