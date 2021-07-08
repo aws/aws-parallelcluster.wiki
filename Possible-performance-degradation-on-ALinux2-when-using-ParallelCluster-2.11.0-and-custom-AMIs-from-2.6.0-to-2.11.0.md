@@ -50,7 +50,7 @@ Update an existing cluster with the post installation script configured in the p
 All the compute nodes will start with a version of CloudWatch agent not impacting your cluster.
 
 ### Option 2: Create the cluster with CloudWatch logging disabled
-This option applies only for new clusters.
+This option applies only to new clusters.
 
 Create a cluster with the following configuration:
 ```ini
