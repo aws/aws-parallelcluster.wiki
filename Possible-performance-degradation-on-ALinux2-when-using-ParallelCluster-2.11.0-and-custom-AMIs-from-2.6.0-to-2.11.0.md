@@ -13,7 +13,7 @@ To overcome the issue there are multiple options.
 
 ### Option 1: Downgrade CloudWatch agent with a post-install script
 
-This option can be applied by updating an existing cluster. Instruction steps follow:
+This option can be applied to new or existing clusters after an update operation. Instruction steps follow:
 
 1. Create a bash script, e.g. `disable-cw-script.sh`, with the following content (or add the code to your existing post installation script)
 ```bash
@@ -39,7 +39,7 @@ E.g.:  `aws s3 cp disable-cw-script.sh s3://yourbucket/`
 post_install = s3://yourbucket/disable-cw-script.sh
 ...
 ```
-4. Either create the cluster or follow the next steps to update an existing cluster.
+4. Either create a new cluster or follow the next steps to update an existing cluster 
 
 Update an existing cluster with the post installation script configured in the previous steps.
 
