@@ -77,8 +77,9 @@ This option applies only for new clusters.
 ### Option 4: Downgrade CloudWatch agent within individual jobs (Slurm only)
 
 This option can be applied for existing Slurm cluster.
+This option can be applied for existing Slurm cluster.
 
-Example:
+Customize your job submission script by adding the steps to downgrade CloudWatch agent. Example:
 
 ```bash
 #!/bin/bash
