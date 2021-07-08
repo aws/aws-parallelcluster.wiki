@@ -45,7 +45,7 @@ Example:
 for i in $(scontrol show hostnames $SLURM_JOB_NODELIST)
 do
     ssh $i "sudo systemctl stop amazon-cloudwatch-agent.service"
-    ssh $i "sudo yum downgrade amazon-cloudwatch-agent-1.247347.4-1.amzn2"
+    ssh $i "sudo yum -y downgrade amazon-cloudwatch-agent-1.247347.4-1.amzn2"
     ssh $i "sudo systemctl start amazon-cloudwatch-agent.service"
 done
 
