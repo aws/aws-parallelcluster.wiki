@@ -44,6 +44,8 @@ Welcome to the AWS ParallelCluster Wiki
 * [(2.9.1 and earlier) Custom AMI creation (`pcluster createami`) fails](https://github.com/aws/aws-parallelcluster/wiki/Custom-AMI-creation-(pcluster-createami)-fails-with-ParallelCluster-2.9.1-and-earlier)
 * [(2.10.4 and earlier) Batch cluster creation fails in China regions](https://github.com/aws/aws-parallelcluster/wiki/Batch-cluster-creation-in-China-regions-fails-with-parallelCluster-2.10.4-and-earlier)
 * [(2.11.0) Possible performance degradation on Amazon Linux 2 when enabling CloudWatch Logging](https://github.com/aws/aws-parallelcluster/wiki/Possible-performance-degradation-on-ALinux2-when-using-ParallelCluster-2.11.0-and-custom-AMIs-from-2.6.0-to-2.11.0)
+* [(2.10.0-2.11.1) NVIDIA Fabric Manager stops running on Ubuntu 1804 and ubuntu 2004](https://github.com/aws/aws-parallelcluster/wiki/nvidia-fabricmanager-stops-running-on-Ubuntu-1804-and-ubuntu-2004)
+
 
 ### Deprecated 🦴
 * [How to disable Intel Hyper Threading Technology](https://github.com/aws/aws-parallelcluster/wiki/How-to-disable-Intel-Hyper-Threading-Technology)
