@@ -9,7 +9,7 @@ However, sometimes it's easier to work with the log files on your local machine.
 BUCKET=logs-export-bucket
 CLUSTER_NAME=cluster-with-logs
 CLUSTER_REGION=us-west-1
-wget https://raw.githubusercontent.com/aws/aws-parallelcluster/develop/util/logging/retrieve-cluster-logs.py
+wget https://raw.githubusercontent.com/aws/aws-parallelcluster/release-2.11/util/logging/retrieve-cluster-logs.py
 python retrieve-cluster-logs.py --cluster ${CLUSTER_NAME} --region ${CLUSTER_REGION} --bucket ${BUCKET}
 ```
 
