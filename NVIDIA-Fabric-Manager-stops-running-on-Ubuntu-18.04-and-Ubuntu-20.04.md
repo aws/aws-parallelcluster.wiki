@@ -6,7 +6,7 @@ automatically updated to an incompatible version and stop working when nodes are
 The impact is limited to EC2 instances and applications that make use of NVIDIA Fabric Manager.
 At the time of writing only **p4d** instances are affected.
 
-Affected ParallelCluster versions: >= 2.10.0
+Affected ParallelCluster versions: >= 2.10.0, <= 2.11.1
 
 ## The root-cause
 
