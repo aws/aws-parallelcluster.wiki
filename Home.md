@@ -32,6 +32,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Create cluster with encrypted root volumes](https://github.com/aws/aws-parallelcluster/wiki/Create-cluster-with-encrypted-root-volumes)
 * [How to use a native NICE DCV Client](https://github.com/aws/aws-parallelcluster/wiki/NICE-DCV-integration)
 * [Create Ubuntu AMI with Unattended Upgrades disabled](https://github.com/aws/aws-parallelcluster/wiki/Create-Ubuntu-AMI-with-Unattended-Upgrades-disabled)
+* [Update cluster when snapshot associated to EBS volume is deleted](https://github.com/aws/aws-parallelcluster/wiki/Cluster-Update-when-EBS-Snapshot-Used-at-Cluster-Creation-doesn't-Exist-Anymore)
 
 ### Known Issues 🚨
 * [(2.8.0-2.10.1) Configuration validation failure with ARM instance types](https://github.com/aws/aws-parallelcluster/wiki/Configuration-validation-failure-with-ARM-instance-types)
