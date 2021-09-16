@@ -2,7 +2,7 @@ Starting with ParallelCluster 2.6.0, [CloudWatch logs integration](https://docs.
 
 CloudWatch Logs Insights provides one method for interacting with your cluster's log data. The [user guide](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/AnalyzingLogData.html) contains information that will enable you to query and analyze your cluster's log data from the CloudWatch console.
 
-However, sometimes it's easier to work with the log files on your local machine. 
+Nevertheless, it's sometimes easier to work with the log files on your local machine. There are two ways to export logs depending on the version of ParallelCluster.
 
 Starting with ParallelCluster 3.0.0, `export-cluster-logs` is added. Follow this [guide](https://docs.aws.amazon.com/parallelcluster/latest/ug/troubleshooting-v3.html#troubleshooting-v3-get-logs) to retrieve logs.
 
