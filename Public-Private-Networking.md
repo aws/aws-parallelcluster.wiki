@@ -8,11 +8,17 @@ Several networking scenarios call for having a public and private subnet pair wi
 
 This is useful if you want to set the `use_public_ips = false` flag. This flag turns off elastic ip's, which have a low default limit of `5`, limiting the number of clusters a customer can create without raising this limit. If you follow this guide, you'll only need 1 Elastic IP for the NAT gateway.
 
+**Note**: this parameter is only in ParallelCluster 2.x. With ParallelCLuster 3.x, please use [`ElasticIp`](https://docs.aws.amazon.com/parallelcluster/latest/ug/HeadNode-v3.html#yaml-HeadNode-Networking-ElasticIp) parameter to control the setting.
+
 ### AWS Batch Multi-node Parallel
 
 To use the AWS Batch integration, you'll need to use a public, private subnet pair setup with a NAT Gateway. See [AWS Batch networking](https://aws-parallelcluster.readthedocs.io/en/latest/networking.html#aws-parallelcluster-with-awsbatch-scheduler) for more information.
 
 ## How to
+
+`pcluster configure` helps you create VPC and subnets automatically.
+
+If you wish to create the VPC and subnets manually, follow the guide below:
 
 To make this work, you'll need a public and private subnet, the private subnet routes through a NAT gateway. To create these subnets do:
 
