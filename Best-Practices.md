@@ -12,9 +12,8 @@ There are three hints that cover the whole range of possibilities to improve net
 
 * **Placement Group**: a cluster placement group is a logical grouping of instances within a single Availability Zone. You can find more information on placement group [here](https://docs.aws.amazon.com/en_us/AWSEC2/latest/UserGuide/placement-groups.html).
    * With ParallelCluster 2.x, you can configure the cluster to use your own placement group with `placement_group = <your_placement_group_name>`
-or let ParalleCluster create a placement group with the "compute" strategy with `placement_group = DYNAMIC`. Details are [here](https://docs.aws.amazon.com/parallelcluster/latest/ug/queue-section.html#queue-placement-group)
-   * With ParallelCluster 3.x, you can configure the queues to use your own placement group with `Networking > PlacementGroup > Id` set to your placement group id or let ParalleCluster create a placement group with `Networking > PlacementGroup > Enabled` set to `true`. Details are [here](https://docs.aws.amazon.com/parallelcluster/latest/ug/Scheduling-v3.html#yaml-Scheduling-SlurmQueues-Networking-PlacementGroup)
-More configuration info can be found [here](https://cfncluster.readthedocs.io/en/latest/configuration.html#placement-group).
+or let ParalleCluster create a placement group with the "compute" strategy with `placement_group = DYNAMIC`. Details are [here].
+   * With ParallelCluster 3.x, you can configure the queues to use your own placement group with `Networking > PlacementGroup > Id` set to your placement group id or let ParalleCluster create a placement group with `Networking > PlacementGroup > Enabled` set to `true`. Details are [here](https://docs.aws.amazon.com/parallelcluster/latest/ug/Scheduling-v3.html#yaml-Scheduling-SlurmQueues-Networking-PlacementGroup).
 
 * **Enhanced Networking**: consider to choose an instance type that supports Enhanced Networking. For more information about Enhanced Networking see [here](https://docs.aws.amazon.com/en_us/AWSEC2/latest/UserGuide/enhanced-networking.html).
 
