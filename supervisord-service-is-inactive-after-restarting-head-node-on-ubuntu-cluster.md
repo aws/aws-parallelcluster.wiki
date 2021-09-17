@@ -1,5 +1,5 @@
 ## The issue
-The supervisord service is inactive after stopping and restarting head node on cluster with ubuntu platform. It causes clustermgtd daemon inactive. In that case, job submission will fail and cluster can't be updated. The issue only exists on ubuntu platform, clusters with alinux2 and centos7/8 OSes don't have this issue.
+The supervisord service is inactive after stopping and restarting head node in cluster with ubuntu platform. It causes clustermgtd daemon inactive. In that case, job submission will fail and cluster can't be updated. The issue only exists on ubuntu platform, clusters with alinux2 and centos7/8 OSes don't have this issue.
 
 ## The workaround
 
