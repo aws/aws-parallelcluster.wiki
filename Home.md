@@ -46,6 +46,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [(2.10.4 and earlier) Batch cluster creation fails in China regions](https://github.com/aws/aws-parallelcluster/wiki/Batch-cluster-creation-in-China-regions-fails-with-parallelCluster-2.10.4-and-earlier)
 * [(2.11.0) Possible performance degradation on Amazon Linux 2 when enabling CloudWatch Logging](https://github.com/aws/aws-parallelcluster/wiki/Possible-performance-degradation-on-ALinux2-when-using-ParallelCluster-2.11.0-and-custom-AMIs-from-2.6.0-to-2.11.0)
 * [(2.10.0-2.11.1) NVIDIA Fabric Manager stops running on Ubuntu 18.04 and Ubuntu 20.04](https://github.com/aws/aws-parallelcluster/wiki/NVIDIA-Fabric-Manager-stops-running-on-Ubuntu-18.04-and-Ubuntu-20.04)
+* [(3.0.0) supervisord service is inactive after restarting head node on ubuntu cluster](https://github.com/aws/aws-parallelcluster/wiki/supervisord-service-is-inactive-after-restarting-head-node-on-ubuntu-cluster)
 
 
 ### Deprecated 🦴
