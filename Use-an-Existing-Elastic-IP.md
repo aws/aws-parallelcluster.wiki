@@ -1,3 +1,5 @@
+**Note**: Starting with ParallelCluster 3.x, using an existing Elastic IP is supported without the need for customizing CloudFormation template. Please see [`ElasticIp`](https://docs.aws.amazon.com/parallelcluster/latest/ug/HeadNode-v3.html#yaml-HeadNode-Networking-ElasticIp) parameter for details.
+
 1. Clone the repo:
 
 ```bash
