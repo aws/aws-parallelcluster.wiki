@@ -1,11 +1,11 @@
 ## The issue
-The supervisord service is inactive after stopping and restarting head node in cluster with ubuntu platform. It causes clustermgtd daemon inactive. In that case, job submission will fail and cluster can't be updated. The issue only exists on ubuntu platform, clusters with alinux2 and centos7/8 OSes don't have this issue.
+The supervisord service is inactive after restarting the head node in a cluster that is running on Ubuntu. This causes the `clustermgtd` daemon to be inactive after restart. Consequently, job submission will fail and the cluster cannot  be updated. This issue only exists on the Ubuntu platform, clusters running on other OSes don't experience this issue.
 
 ## The workaround
 
-To overcome the issue, there are steps:
-1. After head node restarted, ssh into the head node
-2. Check the supervisord service status
+To overcome the issue, use the steps below:
+1. After the head node is restarted, connect to it via ssh
+2. Check the `supervisord` service status
 ```
 # supervisord service is inactive
 ubuntu@ip-172-31-42-169:~$ systemctl status supervisord.service
@@ -14,7 +14,7 @@ ubuntu@ip-172-31-42-169:~$ systemctl status supervisord.service
    Active: inactive (dead)
      Docs: man:systemd-sysv-generator(8)
 ```
-3. Start supervisord service
+3. Start the `supervisord` service
 ```
 sudo service supervisor start
 ```
@@ -33,4 +33,4 @@ ubuntu@ip-172-31-42-169:~$ systemctl status supervisord.service
            └─1796 /opt/parallelcluster/pyenv/versions/3.7.10/envs/cookbook_virtu
 
 ```
-5. (optional) Submit a job by launching a compute node to verify job submission works.
+5. (optional) Submit a job by launching a compute node to verify that job submission works.
