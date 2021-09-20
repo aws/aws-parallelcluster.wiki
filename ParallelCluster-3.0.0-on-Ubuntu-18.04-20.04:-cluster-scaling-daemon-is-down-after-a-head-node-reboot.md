@@ -1,9 +1,10 @@
 ## The issue
-The supervisord service is inactive after restarting the head node in a cluster that is running on Ubuntu. This causes the `clustermgtd` daemon to be inactive after restart. Consequently, job submission will fail and the cluster cannot  be updated. This issue only exists on the Ubuntu platform, clusters running on other OSes don't experience this issue.
+ParallelCluster daemon running on the head node, `clustermgtd`, is not restarted after a node reboot. Consequently, job submission fails and the cluster cannot be updated.
+The root cause is the `supervisord` service that remains inactive after restarting the head node. The issue only happens on the Ubuntu platform, versions 18.04 and 20.04, while the problem doesn't occur on the other supported operating systems.
 
 ## The workaround
 
-To overcome the issue, use the steps below:
+To overcome the issue, please follow the steps below:
 1. After the head node is restarted, connect to it via ssh
 2. Check the `supervisord` service status
 ```
