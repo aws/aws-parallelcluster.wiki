@@ -1,6 +1,6 @@
 ## The issue
 
-Starting in September 2021, cluster creation fails if `enable_intel_hpc_platform=true` is set in the cluster configuration file due to the earlier versions of Intel HPC Platform were obsoleted/removed. 
+Starting in September 2021, cluster creation fails if `enable_intel_hpc_platform=true` is in the cluster configuration file due to the earlier versions of Intel HPC Platform were obsoleted/removed. 
 
 ## Affected ParallelCluster versions
 
@@ -8,7 +8,7 @@ Starting in September 2021, cluster creation fails if `enable_intel_hpc_platform
 
 ## Error details
 
-Cluster creation will fail with an error message like the following:
+Cluster creation will fail with an error message:
 
 ```
 > pcluster create -nr parallelcluster-mycluster
@@ -33,6 +33,7 @@ Package intel-hpc-platform-hpc-cluster is obsoleted by intel-hpc-platform-2.0-hp
 **We strongly recommend you upgrading to the latest 2.11.x or 3.x ParallelCluster to create the new cluster.**
 ### Method 2
 Generally, we need to slightly upgrade the version of the Intel HPC platform and use a flag to force the installation of the obsoleted package. 
+
 A `pre_install` script could be used to achieve the goal:
 ```
 #!/bin/bash
@@ -41,7 +42,6 @@ A `pre_install` script could be used to achieve the goal:
 ​
 case "${cfn_node_type}" in
     MasterServer)
-        echo runninghelllllll
         sed -i "s/yum -y install --downloadonly --downloaddir=\/opt\/intel\/rpms/yum -y install --downloadonly --setopt=obsoletes=0 --downloaddir=\/opt\/intel\/rpms/" /etc/chef/cookbooks/aws-parallelcluster/recipes/intel_install.rb
         sed -i "s/2018.0-1.el7/2018.0-*.el7/" /etc/chef/cookbooks/aws-parallelcluster/attributes/default.rb
     ;;
