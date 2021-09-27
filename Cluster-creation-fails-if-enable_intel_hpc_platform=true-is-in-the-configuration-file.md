@@ -1,6 +1,6 @@
 ## The issue
 
-Starting in September 2021, cluster creation fails if `enable_intel_hpc_platform=true` is in the cluster configuration file due to the earlier versions of Intel HPC Platform were obsoleted/removed. 
+Starting in September 2021, cluster creation fails if `enable_intel_hpc_platform=true` is set in the cluster configuration file due to the earlier versions of Intel HPC Platform being obsoleted/removed. 
 
 ## Affected ParallelCluster versions
 
