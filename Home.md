@@ -43,7 +43,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [(2.10.1-2.10.2) P4d support on Amazon Linux 1](https://github.com/aws/aws-parallelcluster/wiki/P4d-support-on-Amazon-Linux-1)
 * [(2.6.0-2.10.3) Custom AMI creation (`pcluster createami`) fails](https://github.com/aws/aws-parallelcluster/wiki/Custom-AMI-creation-(pcluster-createami)-fails-with-ParallelCluster-versions-from-2.6.0-to-2.10.3)
 * [(2.9.1 and earlier) Custom AMI creation (`pcluster createami`) fails](https://github.com/aws/aws-parallelcluster/wiki/Custom-AMI-creation-(pcluster-createami)-fails-with-ParallelCluster-2.9.1-and-earlier)
-* [(2.10.0 and earlier) Cluster creation fails if `enable_intel_hpc_platform=true` is in the configuraiton file](https://github.com/aws/aws-parallelcluster/wiki/Cluster-creation-fails-if-enable_intel_hpc_platform=true-is-in-the-configuraiton-file)
+* [(2.10.0 and earlier) Cluster creation fails if `enable_intel_hpc_platform=true` is in the configuration file](https://github.com/aws/aws-parallelcluster/wiki/Cluster-creation-fails-if-enable_intel_hpc_platform=true-is-in-the-configuration-file)
 * [(2.10.4 and earlier) Batch cluster creation fails in China regions](https://github.com/aws/aws-parallelcluster/wiki/Batch-cluster-creation-in-China-regions-fails-with-parallelCluster-2.10.4-and-earlier)
 * [(2.11.0) Possible performance degradation on Amazon Linux 2 when enabling CloudWatch Logging](https://github.com/aws/aws-parallelcluster/wiki/Possible-performance-degradation-on-ALinux2-when-using-ParallelCluster-2.11.0-and-custom-AMIs-from-2.6.0-to-2.11.0)
 * [(2.10.0-2.11.1) NVIDIA Fabric Manager stops running on Ubuntu 18.04 and Ubuntu 20.04](https://github.com/aws/aws-parallelcluster/wiki/NVIDIA-Fabric-Manager-stops-running-on-Ubuntu-18.04-and-Ubuntu-20.04)
