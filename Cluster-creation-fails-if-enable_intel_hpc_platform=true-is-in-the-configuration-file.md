@@ -44,10 +44,14 @@ case "${cfn_node_type}" in
     MasterServer)
         sed -i "s/yum -y install --downloadonly --downloaddir=\/opt\/intel\/rpms/yum -y install --downloadonly --setopt=obsoletes=0 --downloaddir=\/opt\/intel\/rpms/" /etc/chef/cookbooks/aws-parallelcluster/recipes/intel_install.rb
         sed -i "s/2018.0-1.el7/2018.0-*.el7/" /etc/chef/cookbooks/aws-parallelcluster/attributes/default.rb
+        wget -O "${cfn_shared_dir}/env2" https://sourceforge.net/projects/env2/files/env2/download --tries 6 --waitretry 10
     ;;
     *)
     ;;
 esac
+
+cp "${cfn_shared_dir}/env2" /opt/parallelcluster/scripts/env2
+chmod 0755 /opt/parallelcluster/scripts/env2
 ```
 You can create a file containing the script above and upload the file (e.g. to AWS S3).
 Then use the URL of the file for [pre_install](https://docs.aws.amazon.com/parallelcluster/latest/ug/cluster-definition.html#pre-install) parameter in the configuration file
