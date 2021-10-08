@@ -49,6 +49,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [(2.10.0-2.11.1) NVIDIA Fabric Manager stops running on Ubuntu 18.04 and Ubuntu 20.04](https://github.com/aws/aws-parallelcluster/wiki/NVIDIA-Fabric-Manager-stops-running-on-Ubuntu-18.04-and-Ubuntu-20.04)
 * [(3.0.0) Cluster scaling fails after a head node reboot on Ubuntu 18.04 and Ubuntu 20.04](https://github.com/aws/aws-parallelcluster/wiki/ParallelCluster-3.0.0-on-Ubuntu-18-and-20:-scaling-daemon-is-down-after-a-head-node-reboot)
 * [(3.0.0) Deleting API Infrastructure produces CFN Stacks failure](https://github.com/aws/aws-parallelcluster/wiki/Deleting-API-Infrastructure-produces-CFN-Stacks-failure)
+* [(2.10.1-3.0.0) Custom AMI creation (`pcluster createami` or `pcluster build-image`) fails with ARM architecture](https://github.com/aws/aws-parallelcluster/wiki/Custom-AMI-creation-(pcluster-createami-or-build-image)-fails-with-ARM-architecture)
 
 
 ### Deprecated 🦴
