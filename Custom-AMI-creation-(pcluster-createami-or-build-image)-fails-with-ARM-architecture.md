@@ -35,6 +35,12 @@ else
   execute 'Updating CA certificates...' do
     command 'yum install -y ca-certificates && update-ca-trust'
   end
+  # centos8 ca certificates file contains DST ROOT CA X3
+  if node['platform'] == "centos" && node['platform_version'].to_i == 8
+    execute 'Remove DST ROOT CA X3' do
+      command 'sed -i \'/# DST Root CA X3/,/-----END CERTIFICATE-----/d\' /etc/ssl/certs/ca-bundle.crt && update-ca-trust'
+    end
+  end
   link '/opt/cinc/embedded/ssl/certs/cacert.pem' do
     to '/etc/ssl/certs/ca-bundle.crt'
   end
