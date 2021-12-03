@@ -6,7 +6,7 @@ Nevertheless, it's sometimes easier to work with the log files on your local mac
 
 Starting with ParallelCluster 3.0.0, `export-cluster-logs` is added. Follow this [guide](https://docs.aws.amazon.com/parallelcluster/latest/ug/troubleshooting-v3.html#troubleshooting-v3-get-logs) to retrieve logs.
 
-With ParallelCluster 2.6.0 to 2.11.x, you can use the [utility script in this repo](https://github.com/aws/aws-parallelcluster/blob/develop/util/logging/retrieve-cluster-logs.py) to extract an archive of a cluster's logs from CloudWatch. Here's an example:
+With ParallelCluster 2.6.0 to 2.11.x, you can use the [utility script in this repo](https://github.com/aws/aws-parallelcluster/blob/release-2.11/util/logging/retrieve-cluster-logs.py) to extract an archive of a cluster's logs from CloudWatch. Here's an example:
 
 ```bash
 #!/bin/bash
