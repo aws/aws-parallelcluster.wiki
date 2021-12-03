@@ -6,7 +6,7 @@ Nevertheless, it's sometimes easier to work with the log files on your local mac
 
 Starting with ParallelCluster 3.0.0, `export-cluster-logs` is added. Follow this [guide](https://docs.aws.amazon.com/parallelcluster/latest/ug/troubleshooting-v3.html#troubleshooting-v3-get-logs) to retrieve logs.
 
-With ParallelCluster 2.6.0 to 2.11.x, you can use the [utility script in this repo](https://github.com/aws/aws-parallelcluster/blob/release-2.11/util/logging/retrieve-cluster-logs.py) to extract an archive of a cluster's logs from CloudWatch. Here's an example:
+With ParallelCluster 2.6.0 to 2.11.x, you can use the [utility script in this repo](https://github.com/aws/aws-parallelcluster/blob/release-2.11/util/logging/retrieve-cluster-logs.py) to extract an archive of a cluster's logs from CloudWatch. Note: the script only works with Python 3.x. Here's an example:
 
 ```bash
 #!/bin/bash
@@ -14,7 +14,7 @@ BUCKET=logs-export-bucket
 CLUSTER_NAME=cluster-with-logs
 CLUSTER_REGION=us-west-1
 wget https://raw.githubusercontent.com/aws/aws-parallelcluster/release-2.11/util/logging/retrieve-cluster-logs.py
-python retrieve-cluster-logs.py --cluster ${CLUSTER_NAME} --region ${CLUSTER_REGION} --bucket ${BUCKET}
+python3 retrieve-cluster-logs.py --cluster ${CLUSTER_NAME} --region ${CLUSTER_REGION} --bucket ${BUCKET}
 ```
 
 That script will write a tarball containing a file for each of a cluster's log streams to the working directory. It does this by first exporting to the specified S3 bucket an archive of all log streams containing data. It then downloads and combines these individual archives into a single archive.
