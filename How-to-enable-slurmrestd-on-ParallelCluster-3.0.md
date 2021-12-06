@@ -9,7 +9,7 @@ tar -xf /tmp/slurm-20.11.8.tar.bz2  -C /tmp/
 ```
 If you want you could reuse the locally cached version under `/etc/chef/local-mode-cache/cache/slurm-slurm-20-11-8-1`
 
-2. Make sure there are no running compute nodes with `pcluster describe-cluster-instances --cluster-name name`. 
+2. Make sure there are no running compute nodes with `pcluster describe-cluster-instances --node-type ComputeNode --cluster-name name`. 
 If there are, please stop them with `pcluster update-compute-fleet --status STOP_REQUESTED --cluster-name name` before continuing.
 
 3. Login on the head node with `pcluster ssh --cluster-name name` and stop `slurmctld` daemon:
