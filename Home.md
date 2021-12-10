@@ -53,7 +53,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [(3.0.0) Deleting API Infrastructure produces CFN Stacks failure](https://github.com/aws/aws-parallelcluster/wiki/Deleting-API-Infrastructure-produces-CFN-Stacks-failure)
 * [(2.10.1-2.11.2 and 3.0.0) Custom AMI creation (`pcluster createami` or `pcluster build-image`) fails with ARM architecture](https://github.com/aws/aws-parallelcluster/wiki/Custom-AMI-creation-(pcluster-createami-or-build-image)-fails-with-ARM-architecture)
 * [(2.11.2 and earlier) Custom AMI creation (pcluster createami) fails when building SGE](https://github.com/aws/aws-parallelcluster/wiki/(2.11.2-and-earlier)-Custom-AMI-creation-(pcluster-createami)-fails-when-building-SGE)
-* [(3.0.1 / 2.11.3 and earlier) Custom AMI creation fails for centos7 and ubuntu1804](https://github.com/aws/aws-parallelcluster/wiki/(3.0.1,-2.11.3-and-earlier)-Custom-AMI-creation-(pcluster-build-image-or-createami)-fails-for-centos7-and-ubuntu1804)
+* [(3.0.2 / 2.11.3 and earlier) Custom AMI creation fails for centos7 and ubuntu1804](https://github.com/aws/aws-parallelcluster/wiki/(3.0.2,-2.11.3-and-earlier)-Custom-AMI-creation-(pcluster-build-image-or-createami)-fails-for-centos7-and-ubuntu1804)
 
 ### Deprecated 🦴
 * [How to disable Intel Hyper Threading Technology](https://github.com/aws/aws-parallelcluster/wiki/How-to-disable-Intel-Hyper-Threading-Technology)
