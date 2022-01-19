@@ -43,5 +43,5 @@ With this solution you can connect to the DCV session without the need to instal
 
 1. Follow the [DCV guide](https://docs.aws.amazon.com/dcv/latest/userguide/client.html) to install DCV client to your Linux, Mac, or Windows client machine.
 2. Run `pcluster dcv connect --show-url <cluster-name>` to retrieve the DCV session URL. Copy and paste the URL in the DCV client to connect to the remote DCV session. 
-    Please note the returned URL is only valid for 30 seconds. Make sure to use it quickly. Otherwise, in the case it expires, you’ll need to re-execute the previous pcluster command to get a new URL.
+    The returned URL is only valid for 30 seconds, so make sure to use it quickly. In the case it expires, you’ll need to re-execute the previous pcluster command to get a new URL.
 
