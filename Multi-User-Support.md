@@ -1,3 +1,15 @@
+# ParallelCluster >= 3.1.1
+
+ParallelCluster 3.1 supports multiuser authentication based on Active Directory (AD). 
+Starting with v3.1.1 clusters can be configured to use an AD domain managed via one of the AWS Directory Service options like Simple AD or AWS Managed Microsoft AD (MSAD).
+More info:
+* [What's New: AWS ParallelCluster now supports multi-user environments through AWS Directory Service](https://aws.amazon.com/about-aws/whats-new/2022/02/aws-parallelcluster-environments-directory-service/)
+* [AWS HPC Blog - Introducing AWS ParallelCluster multiuser support via Active Directory](https://aws.amazon.com/about-aws/whats-new/2022/02/aws-parallelcluster-environments-directory-service/)
+
+
+
+# ParallelCluster < 3.1.1
+
 See [#170](https://github.com/aws/aws-parallelcluster/issues/170#issuecomment-364270330)
 
 This approach is a fairly lightweight way of adding users, it gives all users the same permissions. If you want a more robust multi-user approach I suggest you follow the following guide: https://aws.amazon.com/blogs/opensource/managing-aws-parallelcluster-ssh-users-with-openldap/
@@ -74,7 +86,7 @@ Iam:
 6. Stop and update the running cluster:
 
 
-**ParallelCluster 2.X**
+## ParallelCluster 2.X
 
 ```
 CLUSTER_NAME=<name of your cluster>
@@ -84,7 +96,7 @@ pcluster update $CLUSTER_NAME
 pcluster start $CLUSTER_NAME
 ```
 
-**ParallelCluster 3.X**
+## ParallelCluster 3.X
 
 ```bash
 CLUSTER_NAME=<name of your cluster>
@@ -94,7 +106,7 @@ pcluster update-cluster --cluster-name $CLUSTER_NAME --cluster-configuration /pa
 pcluster update-compute-fleet --cluster-name $CLUSTER_NAME --status START_REQUESTED
 ```
 
-# Troubleshooting
+## Troubleshooting
 
 1. If the instances fail to come up, check the `/var/log/parallelcluster/slurm_resume.log` log, look for a line that shows that the instance launching:
 
