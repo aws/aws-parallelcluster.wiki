@@ -26,7 +26,7 @@ Welcome to the AWS ParallelCluster Wiki
 
 ### Ninja Hacks 🚀
 * [Configuring all_or_nothing_batch launches](https://github.com/aws/aws-parallelcluster/wiki/Configuring-all_or_nothing_batch-launches)
-* [MultiUser Support](https://github.com/aws/aws-parallelcluster/wiki/MultiUser-Support)
+* [MultiUser Support](https://github.com/aws/aws-parallelcluster/wiki/Multi-User-Support)
 * [ParallelCluster Awesomeness](https://github.com/aws/aws-parallelcluster/wiki/ParallelCluster-Awesomeness)
 * [Self patch a Cluster Used for Submitting Multi node Parallel Jobs through AWS Batch](https://github.com/aws/aws-parallelcluster/wiki/Self-patch-a-Cluster-Used-for-Submitting-Multi-node-Parallel-Jobs-through-AWS-Batch)
 * [AWS Batch with a custom Dockerfile](https://github.com/aws/aws-parallelcluster/wiki/AWS-Batch-with-a-custom-Dockerfile)
