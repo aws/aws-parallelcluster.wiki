@@ -2,7 +2,9 @@
 
 ParallelCluster 3.1 supports multiuser authentication based on Active Directory (AD). 
 Starting with v3.1.1 clusters can be configured to use an AD domain managed via one of the AWS Directory Service options like Simple AD or AWS Managed Microsoft AD (MSAD).
-More info:
+To quickly get started with AWS managed AD you can follow our [tutorial](https://docs.aws.amazon.com/parallelcluster/latest/ug/tutorials_05_multi-user-ad.html).
+
+Additional info:
 * [What's New: AWS ParallelCluster now supports multi-user environments through AWS Directory Service](https://aws.amazon.com/about-aws/whats-new/2022/02/aws-parallelcluster-environments-directory-service/)
 * [AWS HPC Blog - Introducing AWS ParallelCluster multiuser support via Active Directory](https://aws.amazon.com/blogs/hpc/introducing-aws-parallelcluster-multiuser-support-via-active-directory/)
 
