@@ -58,6 +58,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [(2.10.0-2.11.4) Tags in number interpreted as integer instead of string possible cause value error in Compute resource launch template](https://github.com/aws/aws-parallelcluster/wiki/(2.10.0---2.11.4)-Tags-in-number-interpreted-as-integer-instead-of-string-possible-cause-value-error-in-Compute-resource-launch-template)
 #### Fixed
 * [(3.0.2 / 2.11.3 and earlier) Custom AMI creation fails for centos7 and ubuntu1804](https://github.com/aws/aws-parallelcluster/wiki/(3.0.2,-2.11.3-and-earlier)-Custom-AMI-creation-(pcluster-build-image-or-createami)-fails-for-centos7-and-ubuntu1804) Issue started on 12/8/2021, resolved on 1/20/2022
+* [(3.1.1) Issue with clusters in isolated networks](https://github.com/aws/aws-parallelcluster/wiki/(3.1.1)-Issue-with-clusters-in-isolated-networks)
 
 ### Deprecated 🦴
 * [How to disable Intel Hyper Threading Technology](https://github.com/aws/aws-parallelcluster/wiki/How-to-disable-Intel-Hyper-Threading-Technology)
