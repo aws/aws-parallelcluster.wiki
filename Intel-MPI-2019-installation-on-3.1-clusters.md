@@ -7,13 +7,12 @@ The following script is an example of manual installation of Intel MPI 2019U8, t
 ```
 #!/bin/bash
 
-# Modify region and shared_folder according to your cluster setup
-REGION=us-east-1
+# Please modify SHARED_FOLDER value according to your cluster setup
 SHARED_FOLDER="/shared/intelmpi"
 
 intelmpi_version="2019.8.254"
 intelmpi_installer="l_mpi_${intelmpi_version}.tgz"
-intelmpi_installer_url="https://${REGION}-aws-parallelcluster.s3.${REGION}.amazonaws.com/archives/impi/${intelmpi_installer}"
+intelmpi_installer_url="https://registrationcenter-download.intel.com/akdlm/irc_nas/tec/16814/${intelmpi_installer}"
 
 wget ${intelmpi_installer_url}
 tar -xf ${intelmpi_installer}
