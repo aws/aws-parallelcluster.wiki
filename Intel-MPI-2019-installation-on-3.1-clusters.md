@@ -2,7 +2,7 @@ As part of [ParallelCluster 3.1.1 release](https://github.com/aws/aws-parallelcl
 
 To use Intel MPI 2019 in a cluster created with ParallelCluster >= 3.1.1, it is required to install it through [Spack](https://github.com/spack/spack/blob/develop/var/spack/repos/builtin/packages/intel-mpi/package.py) or through a manual installation in a shared folder of the Head Node.
 
-The following script is an example of manual installation of Intel MPI 2019U8, this must be executed in the Head Node of the cluster and it will install the library in a folder shared between Head Node and compute nodes. The shared folder can be a subfolder of `/opt/intel`, the `home` of the user or a folder from a shared storage (EC2, EFS, FSx).
+The following script is an example of manual installation of Intel MPI 2019U8, this must be executed in the Head Node of the cluster and it will install the library in a folder shared between Head Node and compute nodes. The shared folder can be a subfolder of `/opt/intel`, the `home` of the user or a folder from a shared storage (EBS, EFS, FSx).
 
 ```
 #!/bin/bash
