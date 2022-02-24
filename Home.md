@@ -37,7 +37,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Update cluster when snapshot associated to EBS volume is deleted](https://github.com/aws/aws-parallelcluster/wiki/Cluster-Update-when-EBS-Snapshot-Used-at-Cluster-Creation-doesn't-Exist-Anymore)
 
 ### Known Issues 🚨
-* [(2.8.0-2.10.1) Configuration validation failure with ARM instance types](https://github.com/aws/aws-parallelcluster/wiki/Configuration-validation-failure-with-ARM-instance-types)
+* [(2.8.0-2.10.1) Configuration validation failure: architecture of AMI and instance type does not match](https://github.com/aws/aws-parallelcluster/wiki/Configuration-validation-failure:-architecture-of-AMI-and-instance-type-does-not-match)
 * [(2.10.0) Issue with CentOS 8 Custom AMI creation](https://github.com/aws/aws-parallelcluster/wiki/Issue-with-CentOS-8-Custom-AMI-creation)
 * [(2.5.0-2.10.0) Issue with Ubuntu 18.04 Custom AMI creation](https://github.com/aws/aws-parallelcluster/wiki/Issue-with-Ubuntu-18.04-Custom-AMI-creation)
 * [(2.10.1-2.10.2) Issue running Ubuntu 18 ARM AMI on first generation AWS Graviton instances
