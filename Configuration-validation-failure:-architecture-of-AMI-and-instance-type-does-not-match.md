@@ -1,7 +1,7 @@
 ### The issue
 
 Beginning on 2021-02-25 the creation of clusters might fail. The problem is transient intermittent and affects `pcluster create` and `pcluster update` commands.
-Only the validations performed in ParallelCluster CLI are impacted by this issue; the actual creation of the cluster stack is not affected, and existing clusters will continue to work. The issue is due to a dryrun call that is performed during configuration validation, which always uses latest Amazon Linux AMI as parameter. If the AMI used in the dryrun is still under develop, the dryrun may fail.
+Only the validations performed in ParallelCluster CLI are impacted by this issue; the actual creation of the cluster stack is not affected, and existing clusters will continue to work. The issue is due to a dryrun call that is performed during configuration validation, which always uses latest Amazon Linux AMI as parameter. If the AMI used in the dryrun is not suitable for the instance type, the dryrun may fail.
 
 ### Affected ParallelCluster versions
 
@@ -15,7 +15,7 @@ When using `pcluster create` or `pcluster update` command, an error may be throw
  ERROR: Unable to validate configuration parameters for instance type 'c6g.medium'. Please double check your cluster configuration.
  The architecture 'arm64' of the specified instance type does not match the architecture 'x86_64' of the specified AMI. Specify an instance type and an AMI that have matching architectures, and try again. You can use 'describe-instance-types' or 'describe-images' to discover the architecture of the instance type or AMI.
  ```
-This error is intermittent, depending on whether the latest Amazon Linux AMI retrieved by pcluster dryrun is under develop or not. 
+This error is intermittent, depending on the latest Amazon Linux AMI retrieved by pcluster. 
 
 ### The workaround
 
