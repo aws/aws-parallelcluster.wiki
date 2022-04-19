@@ -1,6 +1,7 @@
 # Best practices
 
 * [When to Choose Amazon EFS: aka EFS vs EBS vs S3](https://aws.amazon.com/efs/when-to-choose-efs/)
+* [Walkthrough: Create Writable Per-User Subdirectories](https://docs.aws.amazon.com/efs/latest/ug/accessing-fs-nfs-permissions-per-user-subdirs.html)
 
 # Known issues
 
