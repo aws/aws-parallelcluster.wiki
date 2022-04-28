@@ -37,6 +37,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Update cluster when snapshot associated to EBS volume is deleted](https://github.com/aws/aws-parallelcluster/wiki/Cluster-Update-when-EBS-Snapshot-Used-at-Cluster-Creation-doesn't-Exist-Anymore)
 
 ### Known Issues 🚨
+* [(3.1.1-3.1.2) Profiles not loaded when connected through NICE DCV session](https://github.com/aws/aws-parallelcluster/wiki/(3.1.1-3.1.2)-Profiles-not-loaded-when-connected-through-NICE-DCV-session)
 * [(3.0.0-3.1.3) build image creates invalid images when using aws-cdk.aws-imagebuilder==1.153](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0-3.1.3)-build-image-creates-invalid-images-when-using-aws-cdk.aws-imagebuilder-1.153.0)
 * [(3.0.0-3.1.2) build image stack deletion failed after image successfully created](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0-3.1.2)-build-image-stack-deletion-failed-after-image-successfully-created)
 * [(3.1.1) Issue with clusters in isolated networks](https://github.com/aws/aws-parallelcluster/wiki/(3.1.1)-Issue-with-clusters-in-isolated-networks)
