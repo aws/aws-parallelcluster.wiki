@@ -1,6 +1,7 @@
-### Open MPI install
+### Open MPI installation
 
-1. Download openmpi and install with efa support. This is useful if you need `openmpi-devel` and efa support. If you just need `openmpi-devel` skip to the uninstall section.
+Download openmpi and install it with EFA support. This is useful if you need `openmpi-devel` and efa support. 
+If you just need `openmpi-devel` skip to the uninstall section.
 
 ```bash
 wget https://download.open-mpi.org/release/open-mpi/v4.0/openmpi-4.0.1.tar.gz
@@ -16,7 +17,7 @@ ompi_info | grep gridengine
 
 In AWS ParallelCluster `2.4.0` we started including openmpi 3.1.4 by default. This is installed using the aws efa installer script as detailed [here](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/efa-start.html#efa-start-enable)
 
-You can uninstall it (maybe to install from source or from package repositories) like so:
+You can uninstall it (to install from source or from package repositories) in the following way:
 
 **Ubuntu**
 ```bash
