@@ -36,12 +36,20 @@ Welcome to the AWS ParallelCluster Wiki
 * [Create Ubuntu AMI with Unattended Upgrades disabled](https://github.com/aws/aws-parallelcluster/wiki/Create-Ubuntu-AMI-with-Unattended-Upgrades-disabled)
 * [Update cluster when snapshot associated to EBS volume is deleted](https://github.com/aws/aws-parallelcluster/wiki/Cluster-Update-when-EBS-Snapshot-Used-at-Cluster-Creation-doesn't-Exist-Anymore)
 
-### Known Issues 🚨
+### Known Issues 3.x 🚨
 * [(3.0.0 3.1.3) AWSBatch Multi node Parallel jobs fail if no EBS defined in cluster](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0-3.1.3)-AWSBatch---Multi-node-Parallel-jobs-fail-if-no-EBS-defined-in-cluster)
 * [(3.1.1-3.1.2) Profiles not loaded when connected through NICE DCV session](https://github.com/aws/aws-parallelcluster/wiki/(3.1.1-3.1.2)-Profiles-not-loaded-when-connected-through-NICE-DCV-session)
 * [(3.0.0-3.1.3) build image creates invalid images when using aws-cdk.aws-imagebuilder==1.153](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0-3.1.3)-build-image-creates-invalid-images-when-using-aws-cdk.aws-imagebuilder-1.153.0)
 * [(3.0.0-3.1.2) build image stack deletion failed after image successfully created](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0-3.1.2)-build-image-stack-deletion-failed-after-image-successfully-created)
 * [(3.1.1) Issue with clusters in isolated networks](https://github.com/aws/aws-parallelcluster/wiki/(3.1.1)-Issue-with-clusters-in-isolated-networks)
+* [(3.0.0) Cluster scaling fails after a head node reboot on Ubuntu 18.04 and Ubuntu 20.04](https://github.com/aws/aws-parallelcluster/wiki/ParallelCluster-3.0.0-on-Ubuntu-18-and-20:-scaling-daemon-is-down-after-a-head-node-reboot)
+* [(3.0.0) Deleting API Infrastructure produces CFN Stacks failure](https://github.com/aws/aws-parallelcluster/wiki/Deleting-API-Infrastructure-produces-CFN-Stacks-failure)
+
+### Known Issues (3.x and 2.x) 🚨
+* [(3.0.2 / 2.11.3 and earlier) Possible performance degradation due to log4j cve 2021 44228 hotpatch service on Amazon Linux 2.](https://github.com/aws/aws-parallelcluster/wiki/Possible-performance-degradation-due-to-log4j-cve-2021-44228-hotpatch-service-on-Amazon-Linux-2)
+* [(2.10.1-2.11.2 and 3.0.0) Custom AMI creation (`pcluster createami` or `pcluster build-image`) fails with ARM architecture](https://github.com/aws/aws-parallelcluster/wiki/Custom-AMI-creation-(pcluster-createami-or-build-image)-fails-with-ARM-architecture)
+
+### Known Issues 2.x 🚨
 * [(2.8.0-2.10.1) Configuration validation failure: architecture of AMI and instance type does not match](https://github.com/aws/aws-parallelcluster/wiki/Configuration-validation-failure:-architecture-of-AMI-and-instance-type-does-not-match)
 * [(2.10.0) Issue with CentOS 8 Custom AMI creation](https://github.com/aws/aws-parallelcluster/wiki/Issue-with-CentOS-8-Custom-AMI-creation)
 * [(2.5.0-2.10.0) Issue with Ubuntu 18.04 Custom AMI creation](https://github.com/aws/aws-parallelcluster/wiki/Issue-with-Ubuntu-18.04-Custom-AMI-creation)
@@ -54,11 +62,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [(2.10.4 and earlier) Batch cluster creation fails in China regions](https://github.com/aws/aws-parallelcluster/wiki/Batch-cluster-creation-in-China-regions-fails-with-parallelCluster-2.10.4-and-earlier)
 * [(2.11.0) Possible performance degradation on Amazon Linux 2 when enabling CloudWatch Logging](https://github.com/aws/aws-parallelcluster/wiki/Possible-performance-degradation-on-ALinux2-when-using-ParallelCluster-2.11.0-and-custom-AMIs-from-2.6.0-to-2.11.0)
 * [(2.10.0-2.11.1) NVIDIA Fabric Manager stops running on Ubuntu 18.04 and Ubuntu 20.04](https://github.com/aws/aws-parallelcluster/wiki/NVIDIA-Fabric-Manager-stops-running-on-Ubuntu-18.04-and-Ubuntu-20.04)
-* [(3.0.0) Cluster scaling fails after a head node reboot on Ubuntu 18.04 and Ubuntu 20.04](https://github.com/aws/aws-parallelcluster/wiki/ParallelCluster-3.0.0-on-Ubuntu-18-and-20:-scaling-daemon-is-down-after-a-head-node-reboot)
-* [(3.0.0) Deleting API Infrastructure produces CFN Stacks failure](https://github.com/aws/aws-parallelcluster/wiki/Deleting-API-Infrastructure-produces-CFN-Stacks-failure)
-* [(2.10.1-2.11.2 and 3.0.0) Custom AMI creation (`pcluster createami` or `pcluster build-image`) fails with ARM architecture](https://github.com/aws/aws-parallelcluster/wiki/Custom-AMI-creation-(pcluster-createami-or-build-image)-fails-with-ARM-architecture)
 * [(2.11.2 and earlier) Custom AMI creation (pcluster createami) fails when building SGE](https://github.com/aws/aws-parallelcluster/wiki/(2.11.2-and-earlier)-Custom-AMI-creation-(pcluster-createami)-fails-when-building-SGE)
-* [(3.0.2 / 2.11.3 and earlier) Possible performance degradation due to log4j cve 2021 44228 hotpatch service on Amazon Linux 2.](https://github.com/aws/aws-parallelcluster/wiki/Possible-performance-degradation-due-to-log4j-cve-2021-44228-hotpatch-service-on-Amazon-Linux-2)
 * [(2.11.4) DCV Connection Through Web Browsers Does Not Work](https://github.com/aws/aws-parallelcluster/wiki/DCV-Connection-Through-Web-Browsers-Does-Not-Work)
 * [(2.10.0-2.11.4) Tags in number interpreted as integer instead of string possible cause value error in Compute resource launch template](https://github.com/aws/aws-parallelcluster/wiki/(2.10.0---2.11.4)-Tags-in-number-interpreted-as-integer-instead-of-string-possible-cause-value-error-in-Compute-resource-launch-template)
 
