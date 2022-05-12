@@ -6,13 +6,18 @@
 
 Keeping track of log files from a running cluster can be a pain. Some logs, such as `/var/log/nodewatcher`, are stored on the compute instances and disappear when compute nodes are removed. Other logs are stored on the head node, but are inaccessible once a cluster has been deleted.
 
+### Enabling CloudWatch Logging for versions >= 3.0.0
+
+CloudWatch logging is enabled by default. The documentation can be found [here](https://docs.aws.amazon.com/parallelcluster/latest/ug/cloudwatch-logs-v3.html). Please refer to [this page](https://docs.aws.amazon.com/parallelcluster/latest/ug/troubleshooting-v3.html#troubleshooting-v3-get-logs) for instructions for retrieving  cluster's logs.
+
+
 ### Enabling CloudWatch Logging for versions >= 2.6.0
 
-Starting in ParallelCluster 2.6.0, CloudWatch logging is enabled by default. The documentation can be found [here](https://docs.aws.amazon.com/parallelcluster/latest/ug/cloudwatch-logs.html). Please refer to [this page](https://github.com/aws/aws-parallelcluster/wiki/Creating-an-Archive-of-a-Cluster's-Logs) for instructions for retrieving a cluster's logs.
+Starting in ParallelCluster 2.6.0, CloudWatch logging is enabled by default. The documentation can be found [here](https://docs.aws.amazon.com/parallelcluster/latest/ug/cloudwatch-logs.html). Please refer to [this page](https://github.com/aws/aws-parallelcluster/wiki/Creating-an-Archive-of-a-Cluster's-Logs) for instructions for retrieving cluster's logs.
 
 #### Collecting Data for Additional Logs
 
-If you deisre to store data in CloudWatch for logs not included in the default configuration, you can do so using the following directions.
+If you desire to store data in CloudWatch for logs not included in the default configuration, you can do so using the following directions.
 
 But first, **please be aware of the cost associated with enabling additional logging**. One of the criteria for selecting the logs included in the default CloudWatch agent configuration was that they aren't expected to generate a significant volume of data. It's possible to incur significant cost if the additional logs generate a large amount of data, especially on large clusters. CloudWatch pricing information can be found [here](https://aws.amazon.com/cloudwatch/pricing).
 
