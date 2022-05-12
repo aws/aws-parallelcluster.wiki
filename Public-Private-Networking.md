@@ -4,7 +4,7 @@
 
 Several networking scenarios call for having a public and private subnet pair with a NAT gateway. For example:
 
-### Use_public_ips = False
+### use_public_ips = False
 
 This is useful if you want to set the `use_public_ips = false` flag. This flag turns off elastic ip's, which have a low default limit of `5`, limiting the number of clusters a customer can create without raising this limit. If you follow this guide, you'll only need 1 Elastic IP for the NAT gateway.
 
