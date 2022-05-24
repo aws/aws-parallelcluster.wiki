@@ -24,7 +24,7 @@ The first step before coding is to create a branch, it's helpful to branch off `
 $ git checkout -b wip/super-awesome-feature upstream/develop
 ```
 
-Now write some code
+Now write some code and unit tests
 
 ![](https://media.giphy.com/media/zOvBKUUEERdNm/giphy.gif)
 
