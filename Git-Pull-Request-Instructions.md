@@ -21,7 +21,7 @@ upstream        https://github.com/aws/aws-parallelcluster.git (push)
 The first step before coding is to create a branch, it's helpful to branch off `upstream/develop` so git will tell you when the branch is out of sync.
 
 ```bash
-$ git checkout -b super-awesome-feature upstream/develop
+$ git checkout -b wip/super-awesome-feature upstream/develop
 ```
 
 Now write some code
