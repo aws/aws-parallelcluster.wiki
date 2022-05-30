@@ -22,12 +22,10 @@ If you’re using a **CPG/ODCR**, you have to specify the run-instances override
 
 # Reserved Instances
 
-[Reserved instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/reserved-instances-scope.html) are different by Capacity Reservation (ODCR) and there are 2 types of reserved instances. A **regional** **Reserved Instance** does not reserve capacity. A **zonal** **Reserved Instance** reserves capacity in the specified Availability Zone.
+Reserved instances [are different](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-reservations.html#capacity-reservations-differences) by Capacity Reservation (ODCR) and there are [2 types](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/reserved-instances-scope.html) of reserved instances. A **regional** **Reserved Instance** does not reserve capacity. A **zonal** **Reserved Instance** reserves capacity in the specified Availability Zone.
 
 If you have **regional Reserved instances** there is no capacity reservation and you can get Insufficient Capacity Errors.
 If you have **zonal Reserved Instances** you have capacity reservation but there are no parameters you can specify in the run-instances api to use them.
-
-Capacity Reservation (ODCR) vs Reserved instances: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-reservations.html#capacity-reservations-differences
 
 ## Using Reserved Instances with ParallelCluster
 
@@ -84,12 +82,12 @@ aws resource-groups create-group --name EC2CRGroup \
   --configuration '{"Type":"AWS::EC2::CapacityReservationPool"}' '{"Type":"AWS::ResourceGroups::Generic", "Parameters": [{"Name": "allowed-resource-types", "Values": ["AWS::EC2::CapacityReservation"]}]}'
 ```
 
-Add capacity reservations to the resource group, every time you create a new ODCR please add it to the Group Reservation. Please ensure to replace PLACEHOLDER_ACCOUNT_ID with your account ID, PLACEHOLDER_CAPACITY_RESERVATION with the ID of your capacity reservation and PLACEHOLDER_AWS_REGION with your AWS region ID (us-east-1 for example).
+Add capacity reservations to the resource group, every time you create a new ODCR please add it to the Group Reservation. Please ensure to replace `PLACEHOLDER_ACCOUNT_ID` with your account ID, `PLACEHOLDER_CAPACITY_RESERVATION` with the ID of your capacity reservation and `PLACEHOLDER_AWS_REGION` with your AWS region ID (us-east-1 for example).
 ```
 aws resource-groups group-resources --region PLACEHOLDER_AWS_REGION --group EC2CRGroup \
   --resource-arns arn:aws:ec2:PLACEHOLDER_AWS_REGION:PLACEHOLDER_ACCOUNT_ID:capacity-reservation/PLACEHOLDER_CAPACITY_RESERVATION
 ```
-Create a policy document on your local computer. Please ensure to replace PLACEHOLDER_ACCOUNT_ID with your account ID and PLACEHOLDER_AWS_REGION with your AWS region ID (us-east-1 for example).
+Create a policy document on your local computer. Please ensure to replace `PLACEHOLDER_ACCOUNT_ID` with your account ID and `PLACEHOLDER_AWS_REGION` with your AWS region ID (us-east-1 for example).
 
 ```
 cat > policy.json << EOF
@@ -114,7 +112,7 @@ Create the IAM policy on your AWS account using the json file you created.
 ```
 aws iam create-policy --policy-name RunInstancesInCapacityReservation —policy-document file://policy.json
 ```
-Create the following post install script locally on the instance with the name `postinstall.sh`. Please ensure to replace PLACEHOLDER_ACCOUNT_ID with your account ID and PLACEHOLDER_AWS_REGION with your AWS region ID (us-east-1 for example).
+Create the following post install script locally on the instance with the name `postinstall.sh`. Please ensure to replace `PLACEHOLDER_ACCOUNT_ID` with your account ID and `PLACEHOLDER_AWS_REGION` with your AWS region ID (us-east-1 for example).
 
 ```
 #!/bin/bash
