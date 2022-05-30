@@ -1,6 +1,6 @@
 # **ODCR background**
 
-[ODCR](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-reservations.html)s can be configured as 'open' or 'targeted'. **Open ODCRs** will cover any instances that match the ODCR attributes (instance type, platform, Availability Zone) while **targeted ODCRs** need to be explicitly defined in the run-instances call. It’s possible to distinguish open/targeted ODCR, by executing [describe-capacity-reservation](https://docs.aws.amazon.com/cli/latest/reference/ec2/describe-capacity-reservations.html) in the customer account with [command-center](https://command-center.support.aws.a2z.com/troubleshooting#/script-runner/K2-ec2_contributionmodelasset_Dante-curated-ec2-capacity-reservations/).
+[ODCR](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-reservations.html)s can be configured as 'open' or 'targeted'. **Open ODCRs** will cover any instances that match the ODCR attributes (instance type, platform, Availability Zone) while **targeted ODCRs** need to be explicitly defined in the run-instances call. It’s possible to distinguish open/targeted ODCR, by executing [describe-capacity-reservation](https://docs.aws.amazon.com/cli/latest/reference/ec2/describe-capacity-reservations.html).
 
 Then there is the possibility to create **ODCR associated with a PG**, this reservation is called **[CPG ODCR](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/cr-cpg.html)** (or PG/ODCR).
 
@@ -31,7 +31,7 @@ Capacity Reservation (ODCR) vs Reserved instances: https://docs.aws.amazon.com/A
 
 ## Using Reserved Instances with ParallelCluster
 
-Reserved instances are supported out of the box by any ParallelCluster version, the customer doesn't need to specify anything in ParallelCluster, the instances will be automatically selected. 
+Reserved instances are supported out of the box by any ParallelCluster version, you don't need to specify anything in ParallelCluster, the instances will be automatically selected. 
 
 When using Zonal Reserved Instances  you should not specify a **Placement Group** in the configuration, you can get Insufficient Capacity Errors.
 
