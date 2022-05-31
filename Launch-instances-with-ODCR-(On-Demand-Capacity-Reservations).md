@@ -191,6 +191,11 @@ Create the cluster as follows, assuming that `cluster-config.yaml` is the name o
 pcluster create-cluster --cluster-configuration cluster-config.yaml --cluster-name cluster-dl --region PLACEHOLDER_AWS_REGION
 ```
 
+Once the cluster is created, the post-install script is executed in the head node. In the script we are creating the `run_instances_overrides.json` file and overriding the calls to RunInstance to force the provisioning of the partition to go through
+the On-Demand Capacity Reservation.
+
+The ParallelCluster daemons responsible for cluster scaling will automatically pick up such configuration and start using it for instance launches. In order to confirm that the specified parameters are being used for instance provisioning you can look at the following log files: `/var/log/parallelcluster/clustermgtd` (in case of static capacity - `MinCount > 0`) or `/var/log/parallelcluster/slurm_resume.log` (in case of dynamic capacity). If the parameters are being properly used you will find a log entry containing: `Found RunInstances parameters override. Launching instances with: <parameters_list>`.
+
 
 ## Appendix: Updating RunInstances overrides
 
