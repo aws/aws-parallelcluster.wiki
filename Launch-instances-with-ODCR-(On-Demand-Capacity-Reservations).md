@@ -203,8 +203,8 @@ The generated Json configuration can be updated at any time without stopping the
 Example to set Slurm node to `Down` or `DRAIN`:
 
 ```
-scontrol update nodename=default-queue-dy-queue1-i1-1 state=down reason=your_reason
-scontrol update nodename=default-queue-dy-queue1-i1-1 state=drain reason=your_reason
+scontrol update nodename=my-queue-dy-my-compute-resource-1 state=down reason=your_reason
+scontrol update nodename=my-queue-dy-my-compute-resource-1 state=drain reason=your_reason
 ```
 
 
