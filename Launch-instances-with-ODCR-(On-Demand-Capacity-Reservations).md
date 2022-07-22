@@ -14,7 +14,7 @@ Multiple ODCRs can be grouped in a **[Resource Group](https://docs.aws.amazon.co
 
 ## Using ODCR with ParallelCluster
 
-**Open** ODCR is supported out of the box by any ParallelCluster version. In an Open ODCR you don’t need to specify anything in ParallelCluster, the instances will be automatically selected. You can specify an existing **Placement Group** or enable it to permit ParallelCluster to create a new one.
+**Open** ODCR is supported out of the box by any ParallelCluster version. In an Open ODCR you don’t need to specify anything in ParallelCluster, the instances will be automatically selected. You can specify an existing **Placement Group** or enable it to permit ParallelCluster to create a new one. Note, however if you specify a Placement Group you might risk getting an Insufficient Capacity Exception if the reserved instances do not live on the same spine. If you need to use a Placement Group with your ODCR, see the CPG-ODCR link below.
 
 Support for **targeted** ODCR has been added starting from ParallelCluster 3.1.1 and ParallelCluster 2.11.3. 
 We have introduced a mechanism to override EC2 RunInstances parameters and therefore pass information about the reservation to use for each configured compute resource in ParallelCluster. This mechanism is compatible with the usage of targeted ODCR. For this case **it is required to specify run-instances override** configuration (described in the next sections).
