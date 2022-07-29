@@ -72,6 +72,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [(2.11.2 and earlier) Custom AMI creation (pcluster createami) fails when building SGE](https://github.com/aws/aws-parallelcluster/wiki/(2.11.2-and-earlier)-Custom-AMI-creation-(pcluster-createami)-fails-when-building-SGE)
 * [(2.11.4) DCV Connection Through Web Browsers Does Not Work](https://github.com/aws/aws-parallelcluster/wiki/DCV-Connection-Through-Web-Browsers-Does-Not-Work)
 * [(2.10.0-2.11.4) Tags in number interpreted as integer instead of string possible cause value error in Compute resource launch template](https://github.com/aws/aws-parallelcluster/wiki/(2.10.0---2.11.4)-Tags-in-number-interpreted-as-integer-instead-of-string-possible-cause-value-error-in-Compute-resource-launch-template)
+* [(2.11.7 and earlier) Cluster creation fails with awsbatch scheduler](https://github.com/aws/aws-parallelcluster/wiki/(2.11.7-and-earlier)-Cluster-creation-fails-with-awsbatch-scheduler)
 
 
 ### Deprecated 🦴
