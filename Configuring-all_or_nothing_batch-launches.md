@@ -27,8 +27,8 @@ use_private_hostname = false
 master_private_ip = 172.x.x.x
 master_hostname = ip-172-x-x-x.us-east-2.compute.internal
 # Options added:
-all_or_nothing_batch = True      # default: False
-max_batch_size = 100             # default: 500
+all_or_nothing_batch = True      
+max_batch_size = 100             
 ```
 ## Understanding the launch-batch and `ResumeProgram` workflow
 
