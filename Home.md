@@ -38,6 +38,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Update cluster when snapshot associated to EBS volume is deleted](https://github.com/aws/aws-parallelcluster/wiki/Cluster-Update-when-EBS-Snapshot-Used-at-Cluster-Creation-doesn't-Exist-Anymore)
 
 ### Known Issues 3.x 🚨
+* [(3.0.0 - 3.3.0)  ParallelCluster API cannot create new cluster](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0---3.3.0)--ParallelCluster-API-cannot-create-new-cluster)
 * [(3.1.x) Termination of idle dynamic compute nodes potentially broken after performing a cluster update](https://github.com/aws/aws-parallelcluster/wiki/(3.1.x)-Termination-of-idle-dynamic-compute-nodes-potentially-broken-after-performing-a-cluster-update)
 * [(3.0.0-3.1.4) ParallelCluster API Stack Upgrade Fails for ECR resources](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0-3.1.4)-ParallelCluster-API-Stack-Upgrade-Fails-for-ECR-resources)
 * [(3.0.0-3.1.4) Unable to perform cluster update when using API or documented user policies](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0-3.1.4)-Unable-to-perform-cluster-update-when-using-API-or-documented-user-policies)
