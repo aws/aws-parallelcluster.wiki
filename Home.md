@@ -52,6 +52,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [(3.0.0) Deleting API Infrastructure produces CFN Stacks failure](https://github.com/aws/aws-parallelcluster/wiki/Deleting-API-Infrastructure-produces-CFN-Stacks-failure)
 
 ### Known Issues (3.x and 2.x) 🚨
+* [(2.2.1 3.3.0) Risk of deletion of managed FSx for Lustre file system when updating a cluster](https://github.com/aws/aws-parallelcluster/wiki/(2.2.1-3.3.0)-Risk-of-deletion-of-managed-FSx-for-Lustre-file-system-when-updating-a-cluster)
 * [(3.0.2 / 2.11.3 and earlier) Possible performance degradation due to log4j cve 2021 44228 hotpatch service on Amazon Linux 2.](https://github.com/aws/aws-parallelcluster/wiki/Possible-performance-degradation-due-to-log4j-cve-2021-44228-hotpatch-service-on-Amazon-Linux-2)
 * [(2.10.1-2.11.2 and 3.0.0) Custom AMI creation (`pcluster createami` or `pcluster build-image`) fails with ARM architecture](https://github.com/aws/aws-parallelcluster/wiki/Custom-AMI-creation-(pcluster-createami-or-build-image)-fails-with-ARM-architecture)
 
