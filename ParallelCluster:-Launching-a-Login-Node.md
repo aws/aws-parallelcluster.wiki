@@ -176,7 +176,7 @@ sudo mount --verbose -t nfs 10.0.0.125:/opt/slurm /opt/slurm
 sudo mount --verbose -t nfs 10.0.0.125:/home /home
 ```
 
-The head node’s private IP address can be obtained using ParallelCluster CLI `describe-cluster` command
+The head node’s private IP address can be obtained using ParallelCluster CLI `describe-cluster-instances` command
 E.g.
 
 ```
