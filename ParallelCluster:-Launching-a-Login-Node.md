@@ -310,7 +310,7 @@ srun <COMMAND>
 
 ## Limitations
 
-* The steps in [Launching a login node in ParallelCluster](https://quip-amazon.com/97DwAyAErVpa#temp:C:HaWf05cdd877ad5495c90c883375) focus on Slurm scheduler only
+* The steps in this document focus on Slurm scheduler only
 * The login node is not part of the cluster stack. The login node therefore may require maintenance depending on which cluster stack changes are made. For example, deleting the cluster will not automatically delete the login node as well. The login node deletion will have to be handled manually.
 
 * * *
