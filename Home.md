@@ -39,6 +39,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Update cluster when snapshot associated to EBS volume is deleted](https://github.com/aws/aws-parallelcluster/wiki/Cluster-Update-when-EBS-Snapshot-Used-at-Cluster-Creation-doesn't-Exist-Anymore)
 
 ### Known Issues 3.x 🚨
+* [(3.0.0-3.5.0) DCV virtual session on Ubuntu 20.04 might show a black screen](https://github.com/aws/aws-parallelcluster/wiki/(3.5.0-and-earlier)-DCV-virtual-session-on-Ubuntu-20.04-might-show-a-black-screen)
 * [(3.3.0-3.4.1) Custom AMI creation fails on Ubuntu 20.04 during MySQL packages installation](https://github.com/aws/aws-parallelcluster/wiki/(3.3.0-3.4.1)-Custom-AMI-creation-fails-on-Ubuntu-20.04-during-MySQL-packages-installation)
 * [(3.3.0-3.4.0) Slurm cluster NodeName and NodeAddr mismatch after cluster scaling](https://github.com/aws/aws-parallelcluster/wiki/(3.3.0-3.4.0)-Slurm-cluster-NodeName-and-NodeAddr-mismatch-after-cluster-scaling)
 * [(3.0.0-3.2.1) ParallelCluster API cannot create new cluster](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0--3.2.1)--ParallelCluster-API-cannot-create-new-cluster)
