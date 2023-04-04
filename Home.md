@@ -39,6 +39,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Update cluster when snapshot associated to EBS volume is deleted](https://github.com/aws/aws-parallelcluster/wiki/Cluster-Update-when-EBS-Snapshot-Used-at-Cluster-Creation-doesn't-Exist-Anymore)
 
 ### Known Issues 3.x 🚨
+* [(3.3.0-3.5.1) Cluster updates can break Slurm accounting functionality](https://github.com/aws/aws-parallelcluster/wiki/(3.3.0-3.5.1)-Cluster-updates-can-break-Slurm-accounting-functionality)
 * [(3.0.0-3.2.1) Running nodes might be mistakenly replaced when new jobs are scheduled](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0-3.2.1)-Running-nodes-might-be-mistakenly-replaced-when-new-jobs-are-scheduled)
 * [(3.3.0-3.5.0) Update cluster to remove shared EBS volumes can potentially cause node launching failures](https://github.com/aws/aws-parallelcluster/wiki/(3.3.0-3.5.0)-Update-cluster-to-remove-shared-EBS-volumes-can-potentially-cause-node-launching-failures)
 * [(3.0.0-3.5.0) DCV virtual session on Ubuntu 20.04 might show a black screen](https://github.com/aws/aws-parallelcluster/wiki/(3.5.0-and-earlier)-DCV-virtual-session-on-Ubuntu-20.04-might-show-a-black-screen)
