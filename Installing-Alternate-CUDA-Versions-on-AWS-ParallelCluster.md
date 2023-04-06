@@ -6,9 +6,9 @@ CUDA is a parallel computing platform and application programming interface (API
 * Development and testing: You may need to test software with different versions of CUDA to ensure that it works properly across different hardware and software configurations.
 * Performance optimization: Different versions of CUDA may offer different levels of performance optimization for different GPUs. You may want to install a specific version of CUDA that yields better performance for your deep learning or scientific computing  applications.
 
-There are two main paths to install and upgrade CUDA. You can use your system’s package manager, such as apt or yum, or you can use downloadable run files provided by NVIDIA. It is important to pick one method and stick with it, otherwise your system can become unusable due to software conflicts. In the case of the AWS ParallelCluster AMI, that choice is already determined because the AWS HPC engineering team uses NVIDIA run files to install the NVIDIA driver, NVIDIA fabric manager, and the CUDA framework on the AWS ParallelCluster AMIs. In this document, we will illustrate how to install alternative versions of CUDA using NVIDIA run files. 
+There are two main paths to install and upgrade CUDA. You can use your system’s package manager, such as apt or yum, or you can use downloadable run files provided by NVIDIA. It is important to pick one method and stick with it, otherwise your system can become unusable due to software conflicts. In the case of the AWS ParallelCluster AMI, that choice is already determined because the AWS HPC engineering team uses NVIDIA run files to install the NVIDIA driver, NVIDIA fabric manager, and the CUDA framework on the AWS ParallelCluster AMIs. Here, we will illustrate how to install alternative versions of CUDA using NVIDIA run files. 
 
-In this document, we will create a custom AMI with **CUDA 11.6** installed alongside the existing **11.7** version. Here is an overview of the steps we will take:
+In this document, we will create a custom AMI with **CUDA 11.6** installed alongside the existing **11.7** version. This is an overview of the steps we will take:
 
 1. Launch and log into an Amazon EC2 instance
 2. Find out the installed driver version
