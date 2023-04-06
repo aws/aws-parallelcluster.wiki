@@ -49,7 +49,9 @@ The value for `Driver Version` shows us that NVIDIA driver version **470.141.03*
 
 ### Check compatibility with the installed driver
 
-The CUDA Toolkit release notes are the canonical source of information about driver/CUDA compatibility. Navigate to the release notes page and consult the table “[*CUDA Toolkit and Minimum Required Driver Version for CUDA Minor Version Compatibility*](https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html#id3)”. 
+The CUDA Toolkit release notes are the canonical source of information about driver/CUDA compatibility. Navigate to the release notes page and consult the table “[*CUDA Toolkit and Minimum Required Driver Version for CUDA Minor Version Compatibility*](https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html#id3)”.
+ 
+![cuda-compat-matrix](https://user-images.githubusercontent.com/723861/230439068-acb69d83-fbd1-417a-a12b-4f4f59cd0c0a.jpg)
 
 We are installing CUDA 11.6, which requires driver version **450.80.02** or higher. Since the driver installed on our instance is **470.141.03**, it will be compatible with CUDA 11.6. If you find that you need to upgrade your NVIDIA driver to support the version of CUDA you need, that is a more involved process that is out of scope for this article.
 
@@ -58,9 +60,14 @@ We are installing CUDA 11.6, which requires driver version **450.80.02** or high
 We need to retrieve the URL from NVIDIA for the runnable installer, then download it. It is tricky to get the URL programmatically, so we will use an interactive form provided by NVIDIA. 
 
 Navigate to the [CUDA Toolkit Archive](https://developer.nvidia.com/cuda-toolkit-archive). Find the version of CUDA you wish to install (CUDA Toolkit 11.6.2 in this case).
-[Image: Image.jpg]
-Follow its [URL,](https://developer.nvidia.com/cuda-11-6-1-download-archive) then select the **Linux** operating system. Select **x86_64** if your instance CPU is Intel or AMD-based or **arm64-sbsa** if it is Graviton-based. Choose the **Centos** distribution, version **7**. Even if you are using a different operating system on your AMI, select Centos/7 - it doesn’t matter for the run file. Then, for Installer Type, choose **runfile (local).**
-[Image: Image.jpg]Now, copy the URL and set it as a shell variable. Then download it using curl. 
+
+![cuda-dl-form](https://user-images.githubusercontent.com/723861/230439295-fd189b5e-ba5b-4fe8-85cd-1a9a83201dcd.jpg)
+
+Follow its [URL](https://developer.nvidia.com/cuda-11-6-1-download-archive) then select the **Linux** operating system. Select **x86_64** if your instance CPU is Intel or AMD-based or **arm64-sbsa** if it is Graviton-based. Choose the **Centos** distribution, version **7**. Even if you are using a different operating system on your AMI, select Centos/7 - it doesn’t matter for the run file. Then, for Installer Type, choose **runfile (local).**
+
+![cuda-url-form](https://user-images.githubusercontent.com/723861/230439478-021a10f0-30c6-4524-92e4-5178d384fb94.jpg)
+
+Now, copy the URL and set it as a shell variable. Then download it using curl. 
 
 ```
 $ CUDA_URL=`https``:``//developer.download.nvidia.com/compute/cuda/11.6.1/local_installers/cuda_11.6.1_510.47.03_linux.run``
