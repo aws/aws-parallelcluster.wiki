@@ -37,6 +37,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [How to use a native NICE DCV Client](https://github.com/aws/aws-parallelcluster/wiki/NICE-DCV-integration)
 * [Create Ubuntu AMI with Unattended Upgrades disabled](https://github.com/aws/aws-parallelcluster/wiki/Create-Ubuntu-AMI-with-Unattended-Upgrades-disabled)
 * [Update cluster when snapshot associated to EBS volume is deleted](https://github.com/aws/aws-parallelcluster/wiki/Cluster-Update-when-EBS-Snapshot-Used-at-Cluster-Creation-doesn't-Exist-Anymore)
+*[Installing Alternate CUDA Versions on AWS ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/Installing-Alternate-CUDA-Versions-on-AWS-ParallelCluster)
 
 ### Known Issues 3.x 🚨
 * [(3.3.0-3.5.1) Cluster updates can break Slurm accounting functionality](https://github.com/aws/aws-parallelcluster/wiki/(3.3.0-3.5.1)-Cluster-updates-can-break-Slurm-accounting-functionality)
