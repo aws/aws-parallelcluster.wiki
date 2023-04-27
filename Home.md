@@ -40,6 +40,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Installing Alternate CUDA Versions on AWS ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/Installing-Alternate-CUDA-Versions-on-AWS-ParallelCluster)
 
 ### Known Issues 3.x 🚨
+* [(3.0.0-3.5.1) ParallelCluster CLI raises exception “module 'flask.json' has no attribute 'JSONEncoder'”](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0-3.5.1)-ParallelCluster-CLI-raises-exception-%E2%80%9Cmodule-'flask.json'-has-no-attribute-'JSONEncoder'%E2%80%9D)
 * [(3.3.0-3.5.1) Cluster updates can break Slurm accounting functionality](https://github.com/aws/aws-parallelcluster/wiki/(3.3.0-3.5.1)-Cluster-updates-can-break-Slurm-accounting-functionality)
 * [(3.0.0-3.2.1) Running nodes might be mistakenly replaced when new jobs are scheduled](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0-3.2.1)-Running-nodes-might-be-mistakenly-replaced-when-new-jobs-are-scheduled)
 * [(3.3.0-3.5.0) Update cluster to remove shared EBS volumes can potentially cause node launching failures](https://github.com/aws/aws-parallelcluster/wiki/(3.3.0-3.5.0)-Update-cluster-to-remove-shared-EBS-volumes-can-potentially-cause-node-launching-failures)
