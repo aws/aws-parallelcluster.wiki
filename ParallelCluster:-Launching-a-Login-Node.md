@@ -23,7 +23,7 @@ The following are the general steps needed to launch a login node in a cluster:
 
 ### Create security groups for the login node
 
-The security groups will be used to dictate the flow of traffic between the login node and other cluster nodes
+The security groups will be used to dictate the flow of traffic between the login node and other cluster nodes.
 Two security groups will be needed:
 
 * A security group to allow SSH access as well as traffic to the login node from the cluster nodes (referred to as “**LoginNode-Bastion**” security group from here on)
