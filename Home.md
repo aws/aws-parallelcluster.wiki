@@ -41,7 +41,7 @@ Welcome to the AWS ParallelCluster Wiki
 
 ### Known Issues 3.x 🚨
 * [(3.0.0-3.6.0) Ptrace_scope not disabled for Ubuntu compute nodes](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0-3.6.0)-Ptrace_scope-not-disabled-for-Ubuntu-compute-nodes)
-* [(3.0.0-3.6.0) Compute Nodes Belonging To More Than One Partition Causes Compute Scaling To Overscale](https://github.com/aws/aws-parallelcluster/wiki/(3.0-3.6)-Compute-Nodes-Belonging-To-More-Than-One-Partition-Causes-Compute-To-Overscale)
+* [(3.0.0-3.6.0) Compute Nodes Belonging To More Than One Partition Causes Compute Scaling To Overscale](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0-3.6.0)-Compute-nodes-belonging-to-more-than-one-partition-causes-compute-to-overscale)
 * [(3.2.0-3.5.1) GPU nodes not coming back online after `scontrol reboot`](https://github.com/aws/aws-parallelcluster/wiki/(3.2.0-3.5.1)-GPU-nodes-not-coming-back-online-after-scontrol-reboot)
 * [(3.0.0-3.5.1) ParallelCluster CLI raises exception “module 'flask.json' has no attribute 'JSONEncoder'”](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0-3.5.1)-ParallelCluster-CLI-raises-exception-%E2%80%9Cmodule-'flask.json'-has-no-attribute-'JSONEncoder'%E2%80%9D)
 * [(3.3.0-3.5.1) Cluster updates can break Slurm accounting functionality](https://github.com/aws/aws-parallelcluster/wiki/(3.3.0-3.5.1)-Cluster-updates-can-break-Slurm-accounting-functionality)
