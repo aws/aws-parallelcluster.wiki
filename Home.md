@@ -40,6 +40,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Installing Alternate CUDA Versions on AWS ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/Installing-Alternate-CUDA-Versions-on-AWS-ParallelCluster)
 
 ### Known Issues 3.x 🚨
+* [(3.6.0) NVIDIA GPU nodes fail to start with custom AMI built from [DLAMI](https://docs.aws.amazon.com/dlami/latest/devguide/what-is-dlami.html)](https://github.com/aws/aws-parallelcluster/wiki/(3.6.0)-NVIDIA-GPU-nodes-fail-to-start-with-custom-AMI-built-from-DLAMI)
 * [(3.0.0-3.6.0) Ptrace_scope not disabled for Ubuntu compute nodes](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0-3.6.0)-Ptrace_scope-not-disabled-for-Ubuntu-compute-nodes)
 * [(3.0.0-3.6.0) Compute Nodes Belonging To More Than One Partition Causes Compute Scaling To Overscale](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0-3.6.0)-Compute-nodes-belonging-to-more-than-one-partition-causes-compute-to-overscale)
 * [(3.2.0-3.5.1) GPU nodes not coming back online after `scontrol reboot`](https://github.com/aws/aws-parallelcluster/wiki/(3.2.0-3.5.1)-GPU-nodes-not-coming-back-online-after-scontrol-reboot)
