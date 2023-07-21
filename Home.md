@@ -10,6 +10,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [How to setup Public Private Networking](https://github.com/aws/aws-parallelcluster/wiki/Public-Private-Networking)
 * [Open MPI Install from Source and Uninstall](https://github.com/aws/aws-parallelcluster/wiki/OpenMPI-Install-from-Source-and-Uninstall)
 * [Git Pull Request Instructions](https://github.com/aws/aws-parallelcluster/wiki/Git-Pull-Request-Instructions)
+* [Upgrade NVIDIA GPU Drivers on a cluster](https://github.com/aws/aws-parallelcluster/wiki/Upgrade-the-NVIDIA-GPU-driver-on-a-Slurm-cluster-managed-with-AWS-ParallelCluster)
 
 ### Best Practices 👩‍💻
 * [General Best Practices](https://github.com/aws/aws-parallelcluster/wiki/Best-Practices)
