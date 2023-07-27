@@ -41,6 +41,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Installing Alternate CUDA Versions on AWS ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/Installing-Alternate-CUDA-Versions-on-AWS-ParallelCluster)
 
 ### Known Issues 3.x 🚨
+* [(3.0.0 ‐ latest) Interactive job submission through srun can fail after increasing the number of compute nodes in the cluster](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0-%E2%80%90-latest)-Interactive-job-submission-through-srun-can-fail-after-increasing-the-number-of-compute-nodes-in-the-cluster)
 * [(3.6.0) NVIDIA GPU nodes fail to start with custom AMI built from DLAMI](https://github.com/aws/aws-parallelcluster/wiki/(3.6.0)-NVIDIA-GPU-nodes-fail-to-start-with-custom-AMI-built-from-DLAMI)
 * [(3.0.0-3.6.0) Ptrace_scope not disabled for Ubuntu compute nodes](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0-3.6.0)-Ptrace_scope-not-disabled-for-Ubuntu-compute-nodes)
 * [(3.0.0-3.6.0) Compute Nodes Belonging To More Than One Partition Causes Compute Scaling To Overscale](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0-3.6.0)-Compute-nodes-belonging-to-more-than-one-partition-causes-compute-to-overscale)
