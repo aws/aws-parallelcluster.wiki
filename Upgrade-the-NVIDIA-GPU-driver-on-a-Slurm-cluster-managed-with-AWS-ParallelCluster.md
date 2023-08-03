@@ -15,7 +15,7 @@ Build:
   InstanceType: g4dn.xlarge  # instance type with NVIDIA GPUs
   ParentImage: ami-04823729c75214919  # base AMI of your desired OS, e.g. alinux2
 DevSettings:
-  Cookboook:
+  Cookbook:
     ExtraChefAttributes: |
       {"cluster": {"nvidia": {"enabled": true, "driver_version": "470.199.02"}}}
 ```
