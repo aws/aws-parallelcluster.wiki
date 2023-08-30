@@ -11,6 +11,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Open MPI Install from Source and Uninstall](https://github.com/aws/aws-parallelcluster/wiki/OpenMPI-Install-from-Source-and-Uninstall)
 * [Git Pull Request Instructions](https://github.com/aws/aws-parallelcluster/wiki/Git-Pull-Request-Instructions)
 * [Upgrade NVIDIA GPU Drivers on a cluster](https://github.com/aws/aws-parallelcluster/wiki/Upgrade-the-NVIDIA-GPU-driver-on-a-Slurm-cluster-managed-with-AWS-ParallelCluster)
+* [Use ED25519 Keys with Ubuntu 22.04](https://github.com/aws/aws-parallelcluster/wiki/Ubuntu-22.04-does-not-support-RSA-keys-by-default-any-longer.--Upgrade-to-ed25519.)
 
 ### Best Practices 👩‍💻
 * [General Best Practices](https://github.com/aws/aws-parallelcluster/wiki/Best-Practices)
