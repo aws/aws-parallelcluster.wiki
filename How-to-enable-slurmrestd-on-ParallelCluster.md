@@ -3,7 +3,7 @@
 ### ParallelCluster >= 3.1.1
 The version of Slurm compiled and shipped since ParallelCluster 3.1.1 is built with `slurmrestd` support. 
 
-Follow [SchedMD rest documentation](https://slurm.schedmd.com/rest.html) and [SchedMD slurmrestd documentation](https://slurm.schedmd.com/slurmrestd.html) to enable and configure `slurmrestd`.
+Follow SchedMD [rest documentation](https://slurm.schedmd.com/rest.html) and [slurmrestd documentation](https://slurm.schedmd.com/slurmrestd.html) to enable and configure `slurmrestd`.
 
 To have some examples of usage with AWS ParallelCluster, interested readers can read the [Using the Slurm REST API to integrate with distributed architectures on AWS](https://aws.amazon.com/blogs/hpc/using-the-slurm-rest-api-to-integrate-with-distributed-architectures-on-aws/) blog post.
 
