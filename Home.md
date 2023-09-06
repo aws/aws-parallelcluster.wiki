@@ -4,7 +4,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Interactive Jobs with qlogin, qrsh (sge) or srun (slurm)](https://github.com/aws/aws-parallelcluster/wiki/Interactive-Jobs-with-qlogin,-qrsh-(sge)-or-srun-(slurm))
 * [Deprecation of SGE and Torque in ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/Deprecation-of-SGE-and-Torque-in-ParallelCluster)
 * [Transition from SGE to SLURM](https://github.com/aws/aws-parallelcluster/wiki/Transition-from-SGE-to-SLURM)
-* [How to enable slurmrestd on ParallelCluster 3.0](https://github.com/aws/aws-parallelcluster/wiki/How-to-enable-slurmrestd-on-ParallelCluster-3.0)
+* [How to enable slurmrestd on ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/How-to-enable-slurmrestd-on-ParallelCluster)
 
 ### Development 👨‍💻
 * [How to setup Public Private Networking](https://github.com/aws/aws-parallelcluster/wiki/Public-Private-Networking)
