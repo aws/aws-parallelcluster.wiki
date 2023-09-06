@@ -8,7 +8,7 @@ Follow SchedMD [rest documentation](https://slurm.schedmd.com/rest.html) and [sl
 To have some examples of usage with AWS ParallelCluster, interested readers can read the [Using the Slurm REST API to integrate with distributed architectures on AWS](https://aws.amazon.com/blogs/hpc/using-the-slurm-rest-api-to-integrate-with-distributed-architectures-on-aws/) blog post.
 
 
-### ParallelCluster < 3.1.1
+### ParallelCluster == 3.0.x
 The version of Slurm compiled and shipped with ParallelCluster 3.0 is not built with `slurmrestd` support. 
 
 In order to use `slurmrestd` as part of ParallelCluster 3.0 you'd have to recompile Slurm after installing `jsonc` and `http-parser` libraries that are required by `slurmrestd`, see [SchedMD documentation](https://slurm.schedmd.com/rest.html). You can either recompile Slurm after you create your cluster or you can do this as part of a custom AMI creation. The instructions to recompile Slurm in a running cluster are the following:
