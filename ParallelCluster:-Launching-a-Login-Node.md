@@ -6,9 +6,22 @@ High Performance Computing (HPC) clusters typically consist of the following nod
 * **Head node:** This node manages the scheduling and monitoring of jobs and compute nodes.
 * **Login node(s):** These nodes provide an interface for the user to submit jobs for execution
 
+---
+
+## ParallelCluster >= 3.7.0
+
+ParallelCluster `3.7.0` and later have support for login nodes. For more details, you can reference the official documentation: [Login nodes](https://docs.aws.amazon.com/parallelcluster/latest/ug/login-nodes-v3.html).
+
+The corresponding cluster configuration can be found here: [LoginNodes section](https://docs.aws.amazon.com/parallelcluster/latest/ug/LoginNodes-v3.html)
+
+---
+
+## ParallelCluster < 3.7.0
+
 ParallelCluster supports creation of a HPC cluster that consists of a single head node and compute nodes. Job submissions (both batch and interactive) can be done from the head node.
 The steps listed in the next section show how to launch a login node for an existing cluster.
-* * *
+
+
 
 ## Launching a login node in ParallelCluster
 
