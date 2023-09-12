@@ -10,7 +10,7 @@ High Performance Computing (HPC) clusters typically consist of the following nod
 
 ## ParallelCluster >= 3.7.0
 
-ParallelCluster `3.7.0` and later have support for login nodes. For more details, you can reference the official documentation: [Login nodes](https://docs.aws.amazon.com/parallelcluster/latest/ug/login-nodes-v3.html).
+ParallelCluster `3.7.0` and later supports login nodes. For more details, you can reference the official documentation: [Login nodes](https://docs.aws.amazon.com/parallelcluster/latest/ug/login-nodes-v3.html).
 
 The corresponding cluster configuration can be found here: [LoginNodes section](https://docs.aws.amazon.com/parallelcluster/latest/ug/LoginNodes-v3.html)
 
