@@ -26,14 +26,16 @@ $ systemctl stop slurmdbd     # Only if present
 ```
 
 4. Backup existing installation of Slurm.
-    **WARNING**: the following command includes the `etc` folder under the Slurm installation folder. Please mind this when re-extracting files from this tar onto `/opt/slurm/`. For instance, you can avoid overriding `/opt/slurm/etc` by using the `--exclude` flag of the `tar` utility.
+
+**WARNING**: the following command includes the `etc` folder under the Slurm installation folder. Please mind this when re-extracting files from this tar onto `/opt/slurm/`. For instance, you can avoid overriding `/opt/slurm/etc` by using the `--exclude` flag of the `tar` utility.
 
 ```shell
 $ tar czf slurm_backup_"$(date +%Y%m%d-%H%M%S)".tar.gz slurm
 ```
 
 5. As root, recompile Slurm, by executing the following script in the head node (the uninstall and rebuild of Slurm will not impact the `etc` folder under the installation folder, preserving the existing Slurm configuration).
-    **WARNING:** if you do not wish to recompile Slurm on the head node, you can create a new instance from the EC2 console using the [launch more like this](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/launch-more-like-this.html) functionality and launch the compilation there with the script provided below. You can later copy the `/opt/slurm/` folder (excluding the `etc` subdirectory) back to the head node.
+
+**WARNING:** if you do not wish to recompile Slurm on the head node, you can create a new instance from the EC2 console using the [launch more like this](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/launch-more-like-this.html) functionality and launch the compilation there with the script provided below. You can later copy the `/opt/slurm/` folder (excluding the `etc` subdirectory) back to the head node.
 
 ```bash
 #!/bin/bash
