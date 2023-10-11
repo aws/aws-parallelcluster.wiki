@@ -1,4 +1,4 @@
-# How to upgrade Slurm in an AWS ParallelCluster cluster
+# Upgrade Slurm in an AWS ParallelCluster cluster
 
 An AWS ParallelCluster release comes with a set of AMIs for the supported operating systems and EC2 platforms. Each AMI contains a software stack, including the Slurm package, that has been validated at ParallelCluster release time. If you wish to upgrade the Slurm on your cluster you can follow this guide.
 
