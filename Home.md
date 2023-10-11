@@ -4,6 +4,7 @@ Welcome to the AWS ParallelCluster Wiki
 ### System Administration
 * [Upgrade NVIDIA GPU Drivers on a cluster](https://github.com/aws/aws-parallelcluster/wiki/Upgrade-the-NVIDIA-GPU-driver-on-a-Slurm-cluster-managed-with-AWS-ParallelCluster)
 * [Upgrade the OpenPMIx package on a Slurm cluster managed with AWS ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/Upgrade-the-OpenPMIx-package-on-a-Slurm-cluster-managed-with-AWS-ParallelCluster)
+* [Upgrade Slurm in an AWS ParallelCluster cluster](https://github.com/aws/aws-parallelcluster/wiki/Upgrade-Slurm-in-an-AWS-ParallelCluster-cluster)
 
 ### Schedulers ⏱🗓
 * [Interactive Jobs with qlogin, qrsh (sge) or srun (slurm)](https://github.com/aws/aws-parallelcluster/wiki/Interactive-Jobs-with-qlogin,-qrsh-(sge)-or-srun-(slurm))
