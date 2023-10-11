@@ -7,7 +7,7 @@ An AWS ParallelCluster release comes with a set of AMIs for the supported operat
 
 ## Step 1. Upgrading the Slurm package in the head node
 
-If you wish to upgrade Slurm on the head node of your cluster, you cannot rely on upgrading your AMI, since as of ParallelCluster 3.7.1 the AMI of the head node cannot be changed with a `pcluster update-cluster` operation. In this case, please follow these steps (here we are installing version 23.02.5).
+If you wish to upgrade Slurm on the head node of your cluster, you cannot rely on upgrading your AMI, as in ParallelCluster the AMI of the head node cannot be changed with a `pcluster update-cluster` operation. In this case, please follow these steps (here we are installing version 23.02.5).
 
 1. Stop the compute fleet on the cluster via a `pcluster update-compute-fleet -n <cluster_name> --status STOP_REQUESTED` operation, and wait for the compute fleet to be stopped.
 2. Verify installed version of Slurm:
