@@ -47,6 +47,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Installing Alternate CUDA Versions on AWS ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/Installing-Alternate-CUDA-Versions-on-AWS-ParallelCluster)
 
 ### Known Issues 3.x 🚨
+* [(3.0.0‐3.7.2) Build image CloudFormation stacks fail to delete after images are successfully built](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0%E2%80%903.7.2)-Build-image-CloudFormation-stacks-fail-to-delete-after-images-are-successfully-built)
 * [(3.0.0 ‐ latest) Interactive job submission through srun can fail after increasing the number of compute nodes in the cluster](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0-%E2%80%90-latest)-Interactive-job-submission-through-srun-can-fail-after-increasing-the-number-of-compute-nodes-in-the-cluster)
 * [(3.0.0-3.7.2) Cluster update rollback can fail when modifying the list of instance types declared in the Compute Resources](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0%E2%80%903.7.2)-Cluster-update-rollback-can-fail-when-modifying-the-list-of-instance-types-declared-in-the-Compute-Resources)
 * [(3.6.0‐3.6.1) Slurm NodeHostName and NodeAddr mismatch for MultiNIC instance when managed DNS is disabled and EC2 Hostnames are used](https://github.com/aws/aws-parallelcluster/wiki/(3.6.0%E2%80%903.6.1)-Slurm-NodeHostName-and-NodeAddr-mismatch-for-MultiNIC-instance-when-managed-DNS-is-disabled-and-EC2-Hostnames-are-used)
