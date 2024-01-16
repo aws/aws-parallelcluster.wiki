@@ -66,7 +66,7 @@ Login to the instance and install: Nvidia, Cuda, Fabric Manager, GDRCopy and EFA
 Then create new AMI starting from this. An alternative approach to this is to start from a ParallelCluster official AMIs, update the kernel and then uninstall existing Nvidia drivers, GDRCopy and EFA, and install an updated GDRCopy and EFA version and OSS Nvidia drivers. 
 
 
-### ParallelCluster == 3.8.0 - How to build a custom AMI with Closed Source Nvidia drivers for P3, P2, G3 and G2
+### Mitigation for ParallelCluster == 3.8.0 - How to build a custom AMI with Closed Source Nvidia drivers for P3, P2, G3 and G2
 
 If you want to use P3, P2, G3 or G2 instance types in ParallelCluster 3.8.0 you need to build your own custom AMI. 
 The possibility to choose between Open and Closed Source drivers [has been introduced](https://download.nvidia.com/XFree86/Linux-x86_64/515.43.04/README/kernel_open.html) in the Nvidia installer starting from Nvidia version 515.
@@ -96,9 +96,9 @@ DevSettings:
 If you want to use in the same cluster, instance types with [GPUDirect RDMA](https://docs.nvidia.com/cuda/gpudirect-rdma/index.html) support, like P4 and P5, you should use the official ParallelCluster AMIs for the related Compute Resources.
 
 
-### ParallelCluster > 3.8.0 - How to build a custom AMI with Closed Source Nvidia drivers for P3, P2, G3 and G2
+### Mitigation for ParallelCluster > 3.8.0 (not available yet) - How to build a custom AMI with Closed Source Nvidia drivers for P3, P2, G3 and G2
 
-Starting from ParallelCluster 3.8.1 [we added](https://github.com/aws/aws-parallelcluster-cookbook/pull/2615) the possibility to select the type of NVIDIA kernel to install. It means that through an attribute, specified at AMI creation time, it’s possible to select both the version and the type of Nvidia drivers to install.
+For ParallelCluster > 3.8.0 [we added](https://github.com/aws/aws-parallelcluster-cookbook/pull/2615) the possibility to select the type of NVIDIA kernel to install. It means that through an attribute, specified at AMI creation time, it’s possible to select both the version and the type of Nvidia drivers to install.
 
 This is useful if you want to use P3, P2, G3 or G2 instance and want to create an AMI with a recent version of non-OSS Nvidia drivers.
 
