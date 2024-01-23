@@ -41,6 +41,62 @@ How to check affected components:
 * EFA installed version: `cat /opt/amazon/efa_installed_packages | grep -E -o "EFA installer version: [0-9.]+"`
 
 
+### Mitigation for ParallelCluster == 3.8.0 - How to build a custom AMI with Closed Source Nvidia drivers for P3, P2, G3 and G2
+
+If you want to use P3, P2, G3 or G2 instance types in ParallelCluster 3.8.0 you need to build your own custom AMI. 
+The possibility to choose between Open and Closed Source drivers [has been introduced](https://download.nvidia.com/XFree86/Linux-x86_64/515.43.04/README/kernel_open.html) in the Nvidia installer starting from Nvidia version 515.
+
+To build a custom AMI for ParallelCluster == 3.8.0. with non-OSS Nvidia drivers, you can follow the [build-image](https://docs.aws.amazon.com/parallelcluster/latest/ug/pcluster.build-image-v3.html) approach.
+Through an attribute, specified at AMI creation time, it’s possible to select the version of Nvidia drivers to install but up to ParallelCluster 3.8.0 is not possible to choose between Closed and Open Source Nvidia drivers. This means that if you’re using ParallelCluster 3.8.0, you need to use an Nvidia version where the installer does not permit to choose the open source version of the drivers (e.g. 470).
+
+You should:
+
+* use a GPU instance type for the build,
+* select the ParentImage you prefer,
+* pass an old non-OSS Nvidia version driver (<515) as `ExtraChefAttributes` (e.g. `470.223.02`),
+* Nvidia drivers, CUDA, Fabric Manager, GDRCopy and EFA will be installed by the build-image process.
+
+```
+Build:
+  InstanceType: p2.xlarge # graphic instance type
+  ParentImage: ami-0c0b74d29acd0cd97 # amzn2-ami-kernel-5.10-hvm-2.0.20240109.0-x86_64-gp2 us-east-1
+  Imds:
+    ImdsSupport: v2.0
+DevSettings:
+  Cookbook:
+    ExtraChefAttributes: |
+      {"cluster": {"nvidia": {"enabled": true, "driver_version": "470.223.02"}}}
+```
+
+If you want to use in the same cluster, instance types with [GPUDirect RDMA](https://docs.nvidia.com/cuda/gpudirect-rdma/index.html) support, like P4 and P5, you should use the official ParallelCluster AMIs for the related Compute Resources.
+
+
+### Mitigation for ParallelCluster > 3.8.0 (not available yet) - How to build a custom AMI with Closed Source Nvidia drivers for P3, P2, G3 and G2
+
+For ParallelCluster > 3.8.0 [we added](https://github.com/aws/aws-parallelcluster-cookbook/pull/2615) the possibility to select the type of NVIDIA kernel to install. It means that through an attribute, specified at AMI creation time, it’s possible to select both the version and the type of Nvidia drivers to install.
+
+This is useful if you want to use P3, P2, G3 or G2 instance and want to create an AMI with a recent version of non-OSS Nvidia drivers.
+
+To build a custom AMI for ParallelCluster > 3.8.0, with non-OSS Nvidia drivers you can follow the [build-image](https://docs.aws.amazon.com/parallelcluster/latest/ug/pcluster.build-image-v3.html) approach:
+* use a GPU instance type for the build,
+* select the ParentImage you prefer,
+* select the Nvidia driver version you prefer and pass it as `ExtraChefAttributes` (e.g. `535.129.03`),
+* Nvidia drivers, CUDA, Fabric Manager, GDRCopy and EFA will be installed by the build-image process.
+
+```
+Build:
+  InstanceType: p2.xlarge # graphic instance type
+  ParentImage: ami-0c0b74d29acd0cd97 # amzn2-ami-kernel-5.10-hvm-2.0.20240109.0-x86_64-gp2 us-east-1
+  Imds:
+    ImdsSupport: v2.0
+DevSettings:
+  Cookbook:
+    ExtraChefAttributes: |
+      {"cluster": {"nvidia": {"enabled": true, "driver_version": "470.223.02", "`kernel_open`": true }}}
+```
+
+If you want to use in the same cluster, instance types with [GPUDirect RDMA](https://docs.nvidia.com/cuda/gpudirect-rdma/index.html) support, like P4 and P5, you should use the official ParallelCluster AMIs for the related Compute Resources.
+
 
 ### Mitigation for ParallelCluster <= 3.7.2 - How to create a custom AMI with Open Source Nvidia drivers for P4 and P5
 
@@ -233,64 +289,6 @@ $ aws ec2 create-image \
     --name "My server" \
     --description "An AMI for my server"
 ```
-
-### Mitigation for ParallelCluster == 3.8.0 - How to build a custom AMI with Closed Source Nvidia drivers for P3, P2, G3 and G2
-
-If you want to use P3, P2, G3 or G2 instance types in ParallelCluster 3.8.0 you need to build your own custom AMI. 
-The possibility to choose between Open and Closed Source drivers [has been introduced](https://download.nvidia.com/XFree86/Linux-x86_64/515.43.04/README/kernel_open.html) in the Nvidia installer starting from Nvidia version 515.
-
-To build a custom AMI for ParallelCluster == 3.8.0. with non-OSS Nvidia drivers, you can follow the [build-image](https://docs.aws.amazon.com/parallelcluster/latest/ug/pcluster.build-image-v3.html) approach.
-Through an attribute, specified at AMI creation time, it’s possible to select the version of Nvidia drivers to install but up to ParallelCluster 3.8.0 is not possible to choose between Closed and Open Source Nvidia drivers. This means that if you’re using ParallelCluster 3.8.0, you need to use an Nvidia version where the installer does not permit to choose the open source version of the drivers (e.g. 470).
-
-You should:
-
-* use a GPU instance type for the build,
-* select the ParentImage you prefer,
-* pass an old non-OSS Nvidia version driver (<515) as `ExtraChefAttributes` (e.g. `470.223.02`),
-* Nvidia drivers, CUDA, Fabric Manager, GDRCopy and EFA will be installed by the build-image process.
-
-```
-Build:
-  InstanceType: p2.xlarge # graphic instance type
-  ParentImage: ami-0c0b74d29acd0cd97 # amzn2-ami-kernel-5.10-hvm-2.0.20240109.0-x86_64-gp2 us-east-1
-  Imds:
-    ImdsSupport: v2.0
-DevSettings:
-  Cookbook:
-    ExtraChefAttributes: |
-      {"cluster": {"nvidia": {"enabled": true, "driver_version": "470.223.02"}}}
-```
-
-If you want to use in the same cluster, instance types with [GPUDirect RDMA](https://docs.nvidia.com/cuda/gpudirect-rdma/index.html) support, like P4 and P5, you should use the official ParallelCluster AMIs for the related Compute Resources.
-
-
-### Mitigation for ParallelCluster > 3.8.0 (not available yet) - How to build a custom AMI with Closed Source Nvidia drivers for P3, P2, G3 and G2
-
-For ParallelCluster > 3.8.0 [we added](https://github.com/aws/aws-parallelcluster-cookbook/pull/2615) the possibility to select the type of NVIDIA kernel to install. It means that through an attribute, specified at AMI creation time, it’s possible to select both the version and the type of Nvidia drivers to install.
-
-This is useful if you want to use P3, P2, G3 or G2 instance and want to create an AMI with a recent version of non-OSS Nvidia drivers.
-
-To build a custom AMI for ParallelCluster > 3.8.0, with non-OSS Nvidia drivers you can follow the [build-image](https://docs.aws.amazon.com/parallelcluster/latest/ug/pcluster.build-image-v3.html) approach:
-* use a GPU instance type for the build,
-* select the ParentImage you prefer,
-* select the Nvidia driver version you prefer and pass it as `ExtraChefAttributes` (e.g. `535.129.03`),
-* Nvidia drivers, CUDA, Fabric Manager, GDRCopy and EFA will be installed by the build-image process.
-
-```
-Build:
-  InstanceType: p2.xlarge # graphic instance type
-  ParentImage: ami-0c0b74d29acd0cd97 # amzn2-ami-kernel-5.10-hvm-2.0.20240109.0-x86_64-gp2 us-east-1
-  Imds:
-    ImdsSupport: v2.0
-DevSettings:
-  Cookbook:
-    ExtraChefAttributes: |
-      {"cluster": {"nvidia": {"enabled": true, "driver_version": "470.223.02", "`kernel_open`": true }}}
-```
-
-If you want to use in the same cluster, instance types with [GPUDirect RDMA](https://docs.nvidia.com/cuda/gpudirect-rdma/index.html) support, like P4 and P5, you should use the official ParallelCluster AMIs for the related Compute Resources.
-
-
 
 ### References
 
