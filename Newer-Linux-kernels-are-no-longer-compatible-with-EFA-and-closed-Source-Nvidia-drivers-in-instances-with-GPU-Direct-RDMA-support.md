@@ -132,8 +132,8 @@ We will be manually creating the custom AMI, by launching a [GPU based instance 
 
  1. Launch a GPU based instance (e.g. g4dn.xlarge) with official ParallelCluster alinux2 x86 AMI (e.g.  ami-02be5d4c5f5696b63 in us-east-1)
 
-$ pcluster list-official-images
 ```
+$ pcluster list-official-images
  {
        "amiId": "ami-02be5d4c5f5696b63",
        "os": "alinux2",
@@ -146,7 +146,7 @@ $ pcluster list-official-images
 2. Update the OS, reboot and then check kernel. We update the kernel as the issue has surfaced when the kernel is 5.10.196+. 
 
 ```
-##Kernel Before Update
+## Kernel Before Update
 $ uname -r
 5.10.192-183.736.amzn2.x86_64
 ```
@@ -233,14 +233,12 @@ $ sudo yum -y install dkms rpm-build make check check-devel subunit subunit-deve
 ```
 $ cd /opt/parallelcluster/sources
 $ sudo tar -xf gdrcopy-2.4.tar.gz 
-
 $ cd gdrcopy-2.4/packages/
 
 $ sudo CUDA=/usr/local/cuda ./build-rpm-packages.sh
 $ sudo rpm -q gdrcopy-kmod-2.4-1dkms || sudo rpm -Uvh gdrcopy-kmod-2.4-1dkms.amzn-2.noarch.rpm
 $ sudo rpm -q gdrcopy-2.4-1.x86_64 || sudo rpm -Uvh gdrcopy-2.4-1.amzn-2.x86_64.rpm
 $ sudo rpm -q gdrcopy-devel-2.4-1.noarch || sudo rpm -Uvh gdrcopy-devel-2.4-1.amzn-2.noarch.rpm
-
 ```
 14. Verify Gdrcopy version
 ```
@@ -259,11 +257,8 @@ $ sudo wget https://efa-installer.amazonaws.com/aws-efa-installer-1.29.0.tar.gz 
 17. Uninstall EFA older version
 ```
 $ cd /opt/parallelcluster/sources/
-
 $ sudo tar -xzf aws-efa-installer-1.29.0.tar.gz
-
 $ cd aws-efa-installer
-
 $ sudo ./efa_installer.sh -u
 ```
 18. Install EfA 1.29.0
@@ -284,10 +279,7 @@ sudo ./usr/local/sbin/ami_cleanup.sh
 ```
 Now create a ParallelCluster 3.7.2 Custom AMI using this instance with Create Image on EC2 Console
 ```
-$ aws ec2 create-image \
-    --instance-id <Instance-id> \
-    --name "My server" \
-    --description "An AMI for my server"
+$ aws ec2 create-image --instance-id <Instance-id> --name "My server" --description "An AMI for my server"
 ```
 
 ### References
