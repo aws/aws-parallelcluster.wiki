@@ -70,7 +70,7 @@ Follow its [URL](https://developer.nvidia.com/cuda-11-6-1-download-archive) then
 Now, copy the URL and set it as a shell variable. Then download it using curl. 
 
 ```
-$ CUDA_URL=`https``:``//developer.download.nvidia.com/compute/cuda/11.6.1/local_installers/cuda_11.6.1_510.47.03_linux.run``
+$ CUDA_URL=https://developer.download.nvidia.com/compute/cuda/11.6.1/local_installers/cuda_11.6.1_510.47.03_linux.run
 $ curl -fSL -# -O $CUDA_URL
 ```
 
