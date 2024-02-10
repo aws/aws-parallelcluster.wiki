@@ -32,6 +32,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [CloudWatch Logs](https://github.com/aws/aws-parallelcluster/wiki/CloudWatch-Logs)
 
 ### Ninja Hacks 🚀
+* [Using a Multi-NIC instance as single NIC](https://github.com/aws/aws-parallelcluster/wiki/Using-a-multi%E2%80%90NIC-instance-as-single-NIC)
 * [ParallelCluster: Launching a Login Node](https://github.com/aws/aws-parallelcluster/wiki/ParallelCluster:-Launching-a-Login-Node)
 * [Launch instances with ODCR (On-Demand-Capacity-Reservations)](https://github.com/aws/aws-parallelcluster/wiki/Launch-instances-with-ODCR-(On-Demand-Capacity-Reservations))
 * [Configuring all_or_nothing_batch launches](https://github.com/aws/aws-parallelcluster/wiki/Configuring-all_or_nothing_batch-launches)
