@@ -49,7 +49,6 @@ Welcome to the AWS ParallelCluster Wiki
 
 ### Known Issues 3.x 🚨
 * [(3.9.0-latest) SSH bootstrap cannot launch processes on remote host when using Intel MPI with Slurm 23.11 ](https://github.com/aws/aws-parallelcluster/wiki/(3.9.0%E2%80%90latest)-SSH-bootstrap-cannot-launch-processes-on-remote-host-when-using-Intel-MPI-with-Slurm-23.11)
-
 * [(3.0.0‐3.9.0) Build image CloudFormation stacks fail to delete after images are successfully built](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0%E2%80%903.9.0)-Build-image-CloudFormation-stacks-fail-to-delete-after-images-are-successfully-built)
 * [(3.0.0-3.8.0) Interactive job submission through srun can fail after increasing the number of compute nodes in the cluster](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0%E2%80%903.8.0)-Interactive-job-submission-through-srun-can-fail-after-increasing-the-number-of-compute-nodes-in-the-cluster)
 * [(3.0.0-3.7.2) Cluster update rollback can fail when modifying the list of instance types declared in the Compute Resources](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0%E2%80%903.7.2)-Cluster-update-rollback-can-fail-when-modifying-the-list-of-instance-types-declared-in-the-Compute-Resources)
