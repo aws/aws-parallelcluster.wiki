@@ -48,6 +48,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Installing Alternate CUDA Versions on AWS ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/Installing-Alternate-CUDA-Versions-on-AWS-ParallelCluster)
 
 ### Known Issues 3.x 🚨
+* [(3.4.0-3.9.0) Updating a cluster to include an EFS fs with encryption in transit fails (https://github.com/aws/aws-parallelcluster/wiki/(3.4.0%E2%80%903.9.0)-Updating-a-cluster-to-include-an-EFS-fs-with-encryption-in-transit-fails)
 * [(3.8.0-3.9.0) Slurmd Does not Start with EFS SharedStorageType on reboot](https://github.com/aws/aws-parallelcluster/wiki/(3.8.0‐3.9.0)-Slurmd-Does-not-Start-with-EFS-SharedStorageType-on-reboot)
 * [(3.9.0-latest) SSH bootstrap cannot launch processes on remote host when using Intel MPI with Slurm 23.11 ](https://github.com/aws/aws-parallelcluster/wiki/(3.9.0%E2%80%90latest)-SSH-bootstrap-cannot-launch-processes-on-remote-host-when-using-Intel-MPI-with-Slurm-23.11)
 * [(3.0.0‐3.9.0) Build image CloudFormation stacks fail to delete after images are successfully built](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0%E2%80%903.9.0)-Build-image-CloudFormation-stacks-fail-to-delete-after-images-are-successfully-built)
