@@ -1,4 +1,4 @@
-Starting with ParallelCluster 2.6.0, [CloudWatch logs integration](https://docs.aws.amazon.com/parallelcluster/latest/ug/cloudwatch-logs.html) is enabled by default. This means a cluster's system, scheduler, and node daemon logs are stored in a CloudWatch log group. These logs prove particularly useful when debugging issues with ephemeral compute nodes, like unexpected scaling behavior and node initialization failures.
+Starting with ParallelCluster 2.6.0, [CloudWatch logs integration](https://docs.aws.amazon.com/parallelcluster/latest/ug/cloudwatch-logs-v3.html) is enabled by default. This means a cluster's system, scheduler, and node daemon logs are stored in a CloudWatch log group. These logs prove particularly useful when debugging issues with ephemeral compute nodes, like unexpected scaling behavior and node initialization failures.
 
 CloudWatch Logs Insights provides one method for interacting with your cluster's log data. The [user guide](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/AnalyzingLogData.html) contains information that will enable you to query and analyze your cluster's log data from the CloudWatch console.
 
