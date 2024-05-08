@@ -48,7 +48,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Installing Alternate CUDA Versions on AWS ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/Installing-Alternate-CUDA-Versions-on-AWS-ParallelCluster)
 
 ### Known Issues 3.x 🚨
-* [(3.8.0-3.9.1) SharedStorageType: Efs not working on arm instances](https://github.com/aws/aws-parallelcluster/wiki/(3.8.0-3.9.1)-SharedStorageType:-Efs-not-working-on-arm-instances)
+* [(3.8.0-3.9.1) SharedStorageType: Efs not working on arm instances](https://github.com/aws/aws-parallelcluster/wiki/(3.8.0%E2%80%903.9.1)-SharedStorageType:-Efs-not-working-on-arm-instances)
 * [(3.3.0‐3.9.0) Potential data loss issue when removing storage with update‐cluster in AWS ParallelCluster 3.3.0‐3.9.0](https://github.com/aws/aws-parallelcluster/wiki/(3.3.0%E2%80%903.9.0)-Potential-data-loss-issue-when-removing-storage-with-update%E2%80%90cluster-in-AWS-ParallelCluster-3.3.0%E2%80%903.9.0)
 * [(3.4.0-3.9.0) Updating a cluster to include an EFS fs with encryption in transit fails](https://github.com/aws/aws-parallelcluster/wiki/(3.4.0%E2%80%903.9.0)-Updating-a-cluster-to-include-an-EFS-fs-with-encryption-in-transit-fails)
 * [(3.8.0-3.9.0) Slurmd Does not Start with EFS SharedStorageType on reboot](https://github.com/aws/aws-parallelcluster/wiki/(3.8.0‐3.9.0)-Slurmd-Does-not-Start-with-EFS-SharedStorageType-on-reboot)
