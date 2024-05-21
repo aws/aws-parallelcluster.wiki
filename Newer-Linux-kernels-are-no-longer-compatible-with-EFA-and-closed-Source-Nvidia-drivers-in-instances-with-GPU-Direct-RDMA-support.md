@@ -92,7 +92,7 @@ Build:
 DevSettings:
   Cookbook:
     ExtraChefAttributes: |
-      {"cluster": {"nvidia": {"enabled": true, "driver_version": "470.223.02", "kernel_open": true }}}
+      {"cluster": {"nvidia": {"enabled": true, "driver_version": "535.161.08", "kernel_open": false }}}
 ```
 
 If you want to use in the same cluster, instance types with [GPUDirect RDMA](https://docs.nvidia.com/cuda/gpudirect-rdma/index.html) support, like P4 and P5, you should use the official ParallelCluster AMIs for the related Compute Resources.
