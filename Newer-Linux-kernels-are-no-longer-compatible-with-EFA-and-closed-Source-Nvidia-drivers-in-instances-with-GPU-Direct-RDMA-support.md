@@ -80,7 +80,7 @@ This is useful if you want to use P3, P2, G3 or G2 instance and want to create a
 To build a custom AMI for ParallelCluster > 3.8.0, with non-OSS Nvidia drivers you can follow the [build-image](https://docs.aws.amazon.com/parallelcluster/latest/ug/pcluster.build-image-v3.html) approach:
 * use a GPU instance type for the build,
 * select the ParentImage you prefer,
-* select the Nvidia driver version you prefer and pass it as `ExtraChefAttributes` (e.g. `535.129.03`),
+* select the Nvidia driver version you prefer and pass it as `ExtraChefAttributes` (e.g. `535.183.01`),
 * Nvidia drivers, CUDA, Fabric Manager, GDRCopy and EFA will be installed by the build-image process.
 
 ```
@@ -92,7 +92,7 @@ Build:
 DevSettings:
   Cookbook:
     ExtraChefAttributes: |
-      {"cluster": {"nvidia": {"enabled": true, "driver_version": "535.161.08", "kernel_open": "false" }}}
+      {"cluster": {"nvidia": {"enabled": true, "driver_version": "535.183.01", "kernel_open": "false" }}}
 ```
 
 If you want to use in the same cluster, instance types with [GPUDirect RDMA](https://docs.nvidia.com/cuda/gpudirect-rdma/index.html) support, like P4 and P5, you should use the official ParallelCluster AMIs for the related Compute Resources.
