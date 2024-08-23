@@ -48,6 +48,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Installing Alternate CUDA Versions on AWS ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/Installing-Alternate-CUDA-Versions-on-AWS-ParallelCluster)
 
 ### Known Issues 3.x 🚨
+* [(3.9.0‐3.10.1) Cluster update intermittently fails because some compute nodes don’t execute update procedure](https://github.com/aws/aws-parallelcluster/wiki/(3.9.0%E2%80%903.10.1)-Cluster-update-intermittently-fails-because-some-compute-nodes-don%E2%80%99t-execute-update-procedure)
 * [(3.8.0 ‐ 3.9.3) ParallelCluster Build Image Failing during Installation of Minitar Ruby Gem Dependency](https://github.com/aws/aws-parallelcluster/wiki/(3.8.0-%E2%80%90-3.9.3)-ParallelCluster-Build-Image-Failing-during-Installation-of-Minitar-Ruby-Gem-Dependency)
 * [(3.10.0) Build image fails in China regions](https://github.com/aws/aws-parallelcluster/wiki/(3.10.0)-Build-image-fails-in-China-regions)
 * [(3.9.0‐3.9.1) Default ThreadsPerCore Slurm setting causes reduced CPU utilization](https://github.com/aws/aws-parallelcluster/wiki/(3.9.0%E2%80%903.9.1)-Default-ThreadsPerCore-Slurm-setting-causes-reduced-CPU-utilization)
