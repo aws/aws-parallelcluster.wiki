@@ -49,6 +49,7 @@ Welcome to the AWS ParallelCluster Wiki
 
 ### Known Issues 3.x 🚨
 * [(3.9.0‐3.10.1) Cluster update intermittently fails because some compute nodes don’t execute update procedure](https://github.com/aws/aws-parallelcluster/wiki/(3.9.0%E2%80%903.10.1)-Cluster-update-intermittently-fails-because-some-compute-nodes-don%E2%80%99t-execute-update-procedure)
+* [(3.8.0+) Newer Linux kernels are no longer compatible with EFA and closed Source Nvidia drivers in instances with GPU Direct RDMA support](https://github.com/aws/aws-parallelcluster/wiki/Newer-Linux-kernels-are-no-longer-compatible-with-EFA-and-closed-Source-Nvidia-drivers-in-instances-with-GPU-Direct-RDMA-support#mitigation-for-parallelcluster--380-not-available-yet---how-to-build-a-custom-ami-with-closed-source-nvidia-drivers-for-p3-p2-g3-and-g2)
 * [(3.8.0 ‐ 3.9.3) ParallelCluster Build Image Failing during Installation of Minitar Ruby Gem Dependency](https://github.com/aws/aws-parallelcluster/wiki/(3.8.0-%E2%80%90-3.9.3)-ParallelCluster-Build-Image-Failing-during-Installation-of-Minitar-Ruby-Gem-Dependency)
 * [(3.10.0) Build image fails in China regions](https://github.com/aws/aws-parallelcluster/wiki/(3.10.0)-Build-image-fails-in-China-regions)
 * [(3.9.0‐3.9.1) Default ThreadsPerCore Slurm setting causes reduced CPU utilization](https://github.com/aws/aws-parallelcluster/wiki/(3.9.0%E2%80%903.9.1)-Default-ThreadsPerCore-Slurm-setting-causes-reduced-CPU-utilization)
