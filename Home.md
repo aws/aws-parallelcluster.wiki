@@ -48,6 +48,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Installing Alternate CUDA Versions on AWS ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/Installing-Alternate-CUDA-Versions-on-AWS-ParallelCluster)
 
 ### Known Issues 3.x 🚨
+* [(3.11.x) Job submission failure with Amazon Linux 2023](https://github.com/aws/aws-parallelcluster/wiki/(3.11.x)-Job-submission-failure-with-Amazon-Linux-2023)
 * [(3.9.1 ‐ latest) Speculative Return Stack Overflow (SRSO) mitigations introducing potential performance impact on some AMD processors](https://github.com/aws/aws-parallelcluster/wiki/(3.9.1-%E2%80%90-latest)-Speculative-Return-Stack-Overflow-(SRSO)-mitigations-introducing-potential-performance-impact-on-some-AMD-processors)
 * [(3.11.0) Job submission failure caused by race condition in Pyxis configuration](https://github.com/aws/aws-parallelcluster/wiki/(3.11.0)-Job-submission-failure-caused-by-race-condition-in-Pyxis-configuration)
 * [(3.9.0‐current) Cluster creation fails on Rocky 9.4](https://github.com/aws/aws-parallelcluster/wiki/(3.9.0%E2%80%90current)-Cluster-creation-fails-on-Rocky-9.4)
