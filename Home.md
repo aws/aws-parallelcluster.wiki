@@ -11,6 +11,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Deprecation of SGE and Torque in ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/Deprecation-of-SGE-and-Torque-in-ParallelCluster)
 * [Transition from SGE to SLURM](https://github.com/aws/aws-parallelcluster/wiki/Transition-from-SGE-to-SLURM)
 * [How to enable slurmrestd on ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/How-to-enable-slurmrestd-on-ParallelCluster)
+* [Migrate SLURM accounting data when upgrading to a newer ParallelCluster version](https://github.com/aws/aws-parallelcluster/wiki/Migrate-SLURM-accounting-data-when-upgrading-to-a-newer-ParallelCluster-version)
 
 ### Development 👨‍💻
 * [How to setup Public Private Networking](https://github.com/aws/aws-parallelcluster/wiki/Public-Private-Networking)
