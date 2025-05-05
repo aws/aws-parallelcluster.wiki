@@ -49,6 +49,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Installing Alternate CUDA Versions on AWS ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/Installing-Alternate-CUDA-Versions-on-AWS-ParallelCluster)
 
 ### Known Issues 3.x 🚨
+* [(3.7.0 – 3.13.0) Cannot SSH into LoginNodes with a Key that differs from the HeadNode’s](https://github.com/aws/aws-parallelcluster/wiki/(3.7.0-%E2%80%93-3.13.0)-Cannot-SSH-into-LoginNodes-with-a-Key-that-differs-from-the-HeadNode%E2%80%99s)
 * [(3.6.0 ‐ latest) Prolog hangs due to long GPU health check times on certain instance types](https://github.com/aws/aws-parallelcluster/wiki/(3.6.0-%E2%80%90-latest)-Prolog-hangs-due-to-long-GPU-health-check-times-on-certain-instance-types)
 * [(3.11.x) Job submission failure with Amazon Linux 2023](https://github.com/aws/aws-parallelcluster/wiki/(3.11.x)-Job-submission-failure-with-Amazon-Linux-2023)
 * [(3.9.1 ‐ latest) Speculative Return Stack Overflow (SRSO) mitigations introducing potential performance impact on some AMD processors](https://github.com/aws/aws-parallelcluster/wiki/(3.9.1-%E2%80%90-latest)-Speculative-Return-Stack-Overflow-(SRSO)-mitigations-introducing-potential-performance-impact-on-some-AMD-processors)
