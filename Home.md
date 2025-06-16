@@ -50,6 +50,7 @@ Welcome to the AWS ParallelCluster Wiki
 
 ### Known Issues 3.x 🚨
 * [(3.8.0 ‐ 3.13.1) Update‐Cluster, Update‐Compute‐Fleet may fail when Compute Resources use an expired Capacity Reservation](https://github.com/aws/aws-parallelcluster/wiki/(3.8.0-%E2%80%90-3.13.1)-Update%E2%80%90Cluster,-Update%E2%80%90Compute%E2%80%90Fleet-may-fail-when-Compute-Resources-use-an-expired-Capacity-Reservation)
+* [(3.13.1) Build Image Fails on Rocky 9](https://github.com/aws/aws-parallelcluster/wiki/(3.13.1)-Build-Image-Fails-on-Rocky-9)
 * [(3.13.0) Build Image Fails Due to Dependency Version Incompatibility](https://github.com/aws/aws-parallelcluster/wiki/(3.13.0)-Build-Image-Fails-Due-to-Dependency-Version-Incompatibility)
 * [(3.9.0-3.13.0) Privilege escalation on Slurm accounting caused by CVE-2025-43904](https://github.com/aws/aws-parallelcluster/wiki/(3.9.0%E2%80%903.13.0)-Privilege-escalation-on-Slurm-accounting-caused-by-CVE%E2%80%902025%E2%80%9043904)
 * [(3.7.0 – 3.13.0) Cannot SSH into LoginNodes with a Key that differs from the HeadNode’s](https://github.com/aws/aws-parallelcluster/wiki/(3.7.0-%E2%80%93-3.13.0)-Cannot-SSH-into-LoginNodes-with-a-Key-that-differs-from-the-HeadNode%E2%80%99s)
