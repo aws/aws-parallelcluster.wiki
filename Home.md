@@ -49,6 +49,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Installing Alternate CUDA Versions on AWS ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/Installing-Alternate-CUDA-Versions-on-AWS-ParallelCluster)
 
 ### Known Issues 3.x 🚨
+* [(3.9.0 ‐ 3.14.0) Performance degradation on tightly coupled workloads at scale](https://github.com/aws/aws-parallelcluster/wiki/(3.9.0-%E2%80%90-3.14.0)-Performance-degradation-on-tightly-coupled-workloads-at-scale)
 * [(3.8.0 ‐ 3.13.1) Update‐Cluster, Update‐Compute‐Fleet may fail when Compute Resources use an expired Capacity Reservation](https://github.com/aws/aws-parallelcluster/wiki/(3.8.0-%E2%80%90-3.13.1)-Update%E2%80%90Cluster,-Update%E2%80%90Compute%E2%80%90Fleet-may-fail-when-Compute-Resources-use-an-expired-Capacity-Reservation)
 * [(3.13.1) Build Image Fails on Rocky 9](https://github.com/aws/aws-parallelcluster/wiki/(3.13.1)-Build-Image-Fails-on-Rocky-9)
 * [(3.13.0) Build Image Fails Due to Dependency Version Incompatibility](https://github.com/aws/aws-parallelcluster/wiki/(3.13.0)-Build-Image-Fails-Due-to-Dependency-Version-Incompatibility)
