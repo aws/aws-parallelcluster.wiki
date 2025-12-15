@@ -4,6 +4,10 @@ This guide describes how to migrate your SLURM accounting data when upgrading to
 
 This guide focuses on ParallelCluster-specific constraints and recommendations. For additional details and recommendations specific to SLURM version upgrades, please refer to the [official SLURM documentation](https://slurm.schedmd.com/documentation.html).
 
+## Version Compatibility
+
+Please refer to the [official SLURM documentation](https://slurm.schedmd.com/upgrades.html#compatibility_window) to check the compatibility window of versions.
+
 ## Procedure Overview
 
 The high-level steps to migrate the SLURM accounting database are:
