@@ -95,7 +95,7 @@ rsync -aR "${MUNGE_FILES[@]}" /opt/parallelcluster/shared/.munge/
 2. Create a custom action script and store it in S3, e.g. `s3://<BUCKET>/PatchMunge.sh`
 
 ```
-**#!/bin/bash**
+#!/bin/bash
 set -ex
 
 sudo rsync -a /opt/parallelcluster/shared/.munge/usr/ /usr/
