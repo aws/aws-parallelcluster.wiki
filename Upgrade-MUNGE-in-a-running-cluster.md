@@ -62,6 +62,9 @@ sudo systemctl status munge
 # Expected: STATUS:          Success (0)
 sudo munge -n | unmunge
 
+# Expected: libmunge.so.2.0.1
+cat "/proc/$(systemctl show munge --property=MainPID --value)/maps" | grep 'libmunge.so'
+
 # Expected: job execution succeeded
 srun hostname
 ```
@@ -139,7 +142,8 @@ pcluster describe-cluster \
 # munge-0.5.18 (2026-02-10)
 # STATUS:          Success (0)
 # hostname of your compute node
-srun -w <NEW_NODE> bash -c "munged --version ; sudo munge -n | unmunge ; hostname"
+# libmunge.so.2.0.1
+srun -w <NEW_NODE> bash -c "munged --version ; sudo munge -n | unmunge ; hostname ; cat \"/proc/\$(systemctl show munge --property=MainPID --value)/maps\" | grep 'libmunge.so'"
 ```
 
 #### OPTION 2 — Upgrade MUNGE using Custom AMI
@@ -230,7 +234,8 @@ pcluster describe-cluster \
 # munge-0.5.18 (2026-02-10)
 # STATUS:          Success (0)
 # hostname of your compute node
-srun -w <NEW_NODE> bash -c "munged --version ; sudo munge -n | unmunge ; hostname"
+# libmunge.so.2.0.1
+srun -w <NEW_NODE> bash -c "munged --version ; sudo munge -n | unmunge ; hostname ; cat \"/proc/\$(systemctl show munge --property=MainPID --value)/maps\" | grep 'libmunge.so'"
 ```
 
 ### STEP 3 — (Optional) Rotate the MUNGE key
