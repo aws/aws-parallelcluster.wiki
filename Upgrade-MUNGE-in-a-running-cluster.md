@@ -5,11 +5,11 @@ This procedure requires to stop both the compute fleet and login node fleet. Bot
 
 [MUNGE](https://github.com/dun/munge) is the service used by Slurm to authenticate cluster nodes. This guide describes how to upgrade MUNGE on your running cluster. The procedure has the following main steps:
 
-* Step 1 — Upgrade MUNGE on the Head Node
-* Step 2 — Upgrade MUNGE on Compute/Login Nodes
-* Step 3 — (Optional) Rotate the MUNGE key
+* [STEP 1 — Upgrade MUNGE on the Head Node](#step-1--upgrade-munge-on-the-head-node)
+* [STEP 2 — Upgrade MUNGE on Compute/Login Nodes](#step-2--upgrade-munge-on-computelogin-nodes)
+* [STEP 3 — (Optional) Rotate the MUNGE key](#step-3--optional-rotate-the-munge-key)
 
-### Step 1 — Upgrade MUNGE on the Head Node
+### STEP 1 — Upgrade MUNGE on the Head Node
 
 1. Keep note of the current version and backup current configuration
 
@@ -66,14 +66,14 @@ sudo munge -n | unmunge
 srun hostname
 ```
 
-### Step 2 — Upgrade MUNGE on Compute/Login Nodes
+### STEP 2 — Upgrade MUNGE on Compute/Login Nodes
 
 To upgrade MUNGE on compute and login nodes, you have the following options:
 
-1. Option 1 — Upgrade MUNGE using Custom Action
-2. Option 2 — Upgrade MUNGE using Custom AMI
+1. [OPTION 1 — Upgrade MUNGE using Custom Action](#option-1--upgrade-munge-using-custom-action)
+2. [OPTION 2 — Upgrade MUNGE using Custom AMI](#option-2--upgrade-munge-using-custom-ami)
 
-#### Option 1 — Upgrade MUNGE using Custom Action
+#### OPTION 1 — Upgrade MUNGE using Custom Action
 
 1. While on the Head Node, copy binaries and configuration to a shared folder. 
 
@@ -142,7 +142,7 @@ pcluster describe-cluster \
 srun -w <NEW_NODE> bash -c "munged --version ; sudo munge -n | unmunge ; hostname"
 ```
 
-#### Option 2 — Upgrade MUNGE using Custom AMI
+#### OPTION 2 — Upgrade MUNGE using Custom AMI
 
 1. Run an EC2 instance with the AMI you’re using in your cluster (Take the AMI ID from the cluster config)
 
@@ -233,13 +233,13 @@ pcluster describe-cluster \
 srun -w <NEW_NODE> bash -c "munged --version ; sudo munge -n | unmunge ; hostname"
 ```
 
-### Step 3 — (Optional) Rotate the MUNGE key
+### STEP 3 — (Optional) Rotate the MUNGE key
 
 Updating the MUNGE key is optional, but recommended if you think your key has been compromised.
 You have the following options:
 
-* OPTION 1 — If you are using the default MungeKey
-* OPTION 2 — If you are using a custom MUNGE key
+* [OPTION 1 — If you are using the default MungeKey](#option-1--if-you-are-using-the-default-mungekey)
+* [OPTION 2 — If you are using a custom MUNGE key](#option-2--if-you-are-using-a-custom-munge-key)
 
 ### OPTION 1 — If you are using the default MungeKey
 
