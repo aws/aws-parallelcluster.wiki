@@ -50,6 +50,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Installing Alternate CUDA Versions on AWS ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/Installing-Alternate-CUDA-Versions-on-AWS-ParallelCluster)
 
 ### Known Issues 3.x 🚨
+* [(< 3.14.0) Cluster and AMI creation will fail due to Python 3.9 Lambda runtime deprecation](https://github.com/aws/aws-parallelcluster/wiki/(3.13.2-and-earlier)-Cluster-and-AMI-creation-will-fail-due-to-Python-3.9-Lambda-runtime-deprecation)
 * [(3.x.x) Instance Bootstrap Failures and Protected Mode when Launching Large Number of Nodes](https://github.com/aws/aws-parallelcluster/wiki/(3.x.x)-Instance-Bootstrap-Failures-and-Protected-Mode-when-Launching-Large-Number-of-Nodes)
 * [(3.9.0 ‐ 3.14.0) Performance degradation on tightly coupled workloads at scale](https://github.com/aws/aws-parallelcluster/wiki/(3.9.0-%E2%80%90-3.14.0)-Performance-degradation-on-tightly-coupled-workloads-at-scale)
 * [(3.8.0 ‐ 3.13.1) Update‐Cluster, Update‐Compute‐Fleet may fail when Compute Resources use an expired Capacity Reservation](https://github.com/aws/aws-parallelcluster/wiki/(3.8.0-%E2%80%90-3.13.1)-Update%E2%80%90Cluster,-Update%E2%80%90Compute%E2%80%90Fleet-may-fail-when-Compute-Resources-use-an-expired-Capacity-Reservation)
