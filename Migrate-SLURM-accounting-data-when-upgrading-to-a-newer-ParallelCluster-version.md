@@ -101,7 +101,7 @@ mysqldump <clusterA_DatabaseName> \
 Important flags explained:
 
 * `--routines --triggers --events`: Includes stored procedures, triggers, and scheduled events
-* `--set-gtid-purged=OFF`: Prevents replication-related issues
+* `--set-gtid-purged=OFF`: Prevents replication-related issues (not required when using mysql client provided by mariadb)
 
 # Step 3: Copy data to the new database
 
