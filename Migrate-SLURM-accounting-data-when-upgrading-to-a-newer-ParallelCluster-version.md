@@ -94,15 +94,11 @@ Backup data from the accounting database:
 mysqldump <clusterA_DatabaseName> \
 -h <databaseHostname> \
 -u <databaseAdminUsername> -p \
---routines --triggers --events --set-gtid-purged=OFF --ssl > slurm_accounting_backup.sql
+--routines --triggers --events > slurm_accounting_backup.sql
 # Type the password when prompted
 ```
 
-Important flags explained:
-
-* `--routines --triggers --events`: Includes stored procedures, triggers, and scheduled events
-
-Unless you are using mariadb client, you also need to add the option `--set-gtid-purged=OFF` to prevents replication-related issues.
+If you are not using mariadb client, you probably need to add the option `--set-gtid-purged=OFF` to prevents replication-related issues.
 
 # Step 3: Copy data to the new database
 
@@ -125,9 +121,11 @@ Import data to the new database:
 mysql <clusterB_DatabaseName> \
 -h <databaseHostname> \
 -u <databaseAdminUsername> -p \
---triggers --routines --events --set-gtid-purged=OFF < slurm_accounting_backup.sql
+--triggers --routines --events < slurm_accounting_backup.sql
 # Type the password when prompted
 ```
+
+If you are not using mariadb client, you probably need to add the option `--set-gtid-purged=OFF` to prevents replication-related issues.
 
 Verify that the new database contains the expected data. 
 
