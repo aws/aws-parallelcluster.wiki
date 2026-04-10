@@ -21,9 +21,9 @@ The high-level steps to migrate the SLURM accounting database are:
 
 1. You have an existing cluster with SLURM accounting enabled
 2. You can stop the compute fleet and SLURM daemons on the current cluster.
-3. You can install MySQL client commands (mysql, mysqldump) on a host; could be whatever EC2 instance able to communicate with the database.
+3. You can install MySQL client commands (mysql, mysqldump) on a host; could be whatever EC2 instance able to communicate with the database. In this tutorial, mysql commands are based on mariadb.
 4. You have access to a database user with read/write permissions to the db cluster. 
-    This is required to create the new database and import export database dumps.
+   This is required to create the new database and import export database dumps.
 
 ## Best Practices
 
@@ -94,14 +94,15 @@ Backup data from the accounting database:
 mysqldump <clusterA_DatabaseName> \
 -h <databaseHostname> \
 -u <databaseAdminUsername> -p \
---routines --triggers --events --set-gtid-purged=OFF > slurm_accounting_backup.sql
+--routines --triggers --events --set-gtid-purged=OFF --ssl > slurm_accounting_backup.sql
 # Type the password when prompted
 ```
 
 Important flags explained:
 
 * `--routines --triggers --events`: Includes stored procedures, triggers, and scheduled events
-* `--set-gtid-purged=OFF`: Prevents replication-related issues (not required when using mysql client provided by mariadb)
+
+Unless you are using mariadb client, you also need to add the option `--set-gtid-purged=OFF` to prevents replication-related issues.
 
 # Step 3: Copy data to the new database
 
