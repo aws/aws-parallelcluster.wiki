@@ -1,4 +1,4 @@
-**WARNING: This procedure is not currently compatible with ParallelCluster v3.15.0. Support for this version is in progress.**
+**WARNING: This procedure is not compatible with ParallelCluster v3.15.0. We are actively working on making it compatible**
 
 # Introduction
 
