@@ -1,3 +1,5 @@
+**WARNING: This procedure is not currently compatible with ParallelCluster v3.15.0. Support for this version is in progress.**
+
 # Introduction
 
 This guide describes how to migrate your SLURM accounting data when upgrading to a newer version of AWS ParallelCluster. The migration process has two main steps: first, creating a new cluster with the newer version, then initializing its accounting database using data from your previous cluster. After migration, the two clusters will each point to their own independent database. Note that this process requires downtime on your current cluster to ensure data integrity.
