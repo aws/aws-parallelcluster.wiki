@@ -42,8 +42,8 @@ Stop the compute fleet:
 
 ```
 pcluster update-compute-fleet \
-    --region <region>
-    --cluster-name <clusterA_Name>
+    --region <region> \
+    --cluster-name <clusterA_Name> \
     --status STOP_REQUESTED
 ```
 
@@ -191,8 +191,8 @@ Once the cluster is created, stop the compute fleet so that the cluster can be u
 
 ```
 pcluster update-compute-fleet \
-    --region <region>
-    --cluster-name <clusterB_Name>
+    --region <region> \
+    --cluster-name <clusterB_Name> \
     --status STOP_REQUESTED
 ```
 
@@ -230,8 +230,8 @@ Once the update completes, restart the compute fleet:
 
 ```
 pcluster update-compute-fleet \
-    --region <region>
-    --cluster-name <clusterB_Name>
+    --region <region> \
+    --cluster-name <clusterB_Name> \
     --status START_REQUESTED
 ```
 
