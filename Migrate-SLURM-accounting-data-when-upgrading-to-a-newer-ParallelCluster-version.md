@@ -4,6 +4,8 @@ This guide describes how to migrate your SLURM accounting data when upgrading to
 
 This guide focuses on ParallelCluster-specific constraints and recommendations. For additional details and recommendations specific to SLURM version upgrades, please refer to the [official SLURM documentation](https://slurm.schedmd.com/documentation.html).
 
+If your cluster uses an external slurmdbd, please refer to the section [Migration with External Slurmdbd](#migration-with-external-slurmdbd) for the differences that apply to each step.
+
 ## Version Compatibility
 
 Please refer to the [official SLURM documentation](https://slurm.schedmd.com/upgrades.html#compatibility_window) to check the compatibility window of versions.
@@ -243,3 +245,50 @@ Take note of the job id and check that the accounting data for that job is visib
 ```
 sacct --format=jobid,jobname,partition,alloccpus,account,user,uid,state,exitcode --starttime now-30days
 ```
+---
+
+# Migration with External Slurmdbd
+
+This section applies when your cluster uses an external slurmdbd instance. If your cluster uses an external slurmdbd instance, follow the same migration procedure described above, with the differences noted below.
+
+## Step 1: Stop the fleet and SLURM daemons on the current cluster
+
+Same as [Step 1: Stop the fleet and SLURM daemons on the current cluster](#step-1-stop-the-fleet-and-slurm-daemons-on-the-current-cluster), but the `systemctl stop slurmdbd` command must be run on the external slurmdbd instance, rather than the head node.
+
+## Step 2: Backup data on the current cluster
+
+Same as [Step 2: Backup data on the current cluster](#step-2-backup-data-on-the-current-cluster)
+
+## Step 3: Copy data to the new database
+
+Same as [Step 3: Copy data to the new database](#step-3-copy-data-to-the-new-database)
+
+## Step 3.b: Deploy new external SlurmDBD
+
+Before creating the new cluster, you must deploy a new external slurmdbd instance **using the ParallelCluster AMI that matches the new cluster version.** This ensures the Slurm version on the external slurmdbd matches the Slurm version on the new cluster. You can follow the [external slurmdbd tutorial](https://docs.aws.amazon.com/parallelcluster/latest/ug/external-slurmdb-accounting.html) to deploy the new instance, pointing it to the database.
+
+## Step 4: Setup the new cluster
+
+Same as [Step 4: Setup the new cluster](#step-4-setup-the-new-cluster), but the cluster configuration needs the [`SlurmSettings/ExternalSlurmdbd`](https://docs.aws.amazon.com/parallelcluster/latest/ug/Scheduling-v3.html#Scheduling-v3-SlurmSettings-ExternalSlurmdbd) parameter, rather than [`SlurmSettings/Database`](https://docs.aws.amazon.com/parallelcluster/latest/ug/Scheduling-v3.html#Scheduling-v3-SlurmSettings-Database) section. Also, you need to configure the [`HeadNode/Networking/AdditionalSecurityGroups`](https://docs.aws.amazon.com/parallelcluster/latest/ug/HeadNode-v3.html#yaml-HeadNode-Networking-AdditionalSecurityGroups) with the security groups required to communicate with the external slurmdbd.
+
+```
+HeadNode:
+  Networking:
+    AdditionalSecurityGroups:
+      - <AccountingClientSecurityGroup>   # from the external slurmdbd stack
+      - <SshClientSecurityGroup>          # from the external slurmdbd stack
+Scheduling:
+  Scheduler: slurm
+  SlurmSettings:
+    ExternalSlurmdbd:
+      Host: <SlurmdbdPrivateIp>           # from ExternalSlurmDbd stack
+      Port: <SlurmdbdPort>                # from ExternalSlurmDbd stack
+      MungeKeySecretArn: <MungeKeySecretArn>  # from ExternalSlurmDbd stack
+    CustomSlurmSettings:
+      - FirstJobId: <clusterA_LastJobId + 100>
+
+```
+
+### Step 5: Point the new cluster to the existing accounting database
+
+Same as [Step 5: Point the new cluster to the existing accounting database](#step-5-point-the-new-cluster-to-the-existing-accounting-database)
