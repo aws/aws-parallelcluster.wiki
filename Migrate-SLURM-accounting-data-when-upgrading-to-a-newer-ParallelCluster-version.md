@@ -1,5 +1,3 @@
-**WARNING: This procedure is not compatible with ParallelCluster v3.15.0. We are actively working on making it compatible**
-
 # Introduction
 
 This guide describes how to migrate your SLURM accounting data when upgrading to a newer version of AWS ParallelCluster. The migration process has two main steps: first, creating a new cluster with the newer version, then initializing its accounting database using data from your previous cluster. After migration, the two clusters will each point to their own independent database. Note that this process requires downtime on your current cluster to ensure data integrity.
@@ -169,36 +167,11 @@ diff <(echo "$COUNT_A") <(echo "$COUNT_B")
 
 Please, notice that such validation is not comprehensive, however it can provide you enough confidence about the outcome of the copy.
 
-# Step 4: Setup the new cluster, without SLURM accounting
+# Step 4: Setup the new cluster
 
-Create the new cluster without SLURM accounting, but with the custom SLURM settings below to make the new cluster able to work the old data. It’s is important to create the new cluster without SLURM accounting to guarantee the success of the operation because otherwise slurmctld will fail to start due to a conflict in the cluster name.
+Create the new cluster with SLURM accounting enabled. This cluster is configured to push accounting data to the same database used by the old cluster, but using its own cluster name, so accounting data from the new and old clusters would be separated at this point. 
 
-Create the new cluster with the following custom SLURM settings:
-
-```
-Scheduling:
-  Scheduler: slurm
-  SlurmSettings:
-    CustomSlurmSettings:      
-      - ClusterName: <clusterA_Slurm_ClusterName>
-      - FirstJobId: <clusterA_LastJobId + 100>
-```
-
-* setting `ClusterName` to the old cluster name is required for SLURM to store new accounting data on the same tables where old accounting data is stored.
-* settings `FirstJobId` to a number that is greater than the last job submitted in the old cluster is required so that the new cluster will not overwrite the old accounting data. Please notice that 100 here is an arbitrary number.
-
-Once the cluster is created, stop the compute fleet so that the cluster can be updated in the next step to enable the accounting:
-
-```
-pcluster update-compute-fleet \
-    --region <region> \
-    --cluster-name <clusterB_Name> \
-    --status STOP_REQUESTED
-```
-
-# Step 5: Enable SLURM accounting in the new cluster
-
-Enable SLURM accounting in the new cluster by updating the cluster configuration:
+Create the new cluster with the following settings:
 
 ```
 HeadNode:
@@ -212,10 +185,33 @@ Scheduling:
       UserName: <databaseAdminUsername>
       PasswordSecretArn: <databasePasswordSecret>
       DatabaseName: <clusterB_DatabaseName>
-    CustomSlurmSettings:      
-      - ClusterName: <clusterA_Slurm_ClusterName>
+    CustomSlurmSettings:
       - FirstJobId: <clusterA_LastJobId + 100>
 ```
+
+Setting `FirstJobId` to a number greater than the last job submitted in the old cluster is required so that the new cluster does not overwrite the old accounting data. Note that `100` here is an arbitrary number.
+
+# Step 5: Point the new cluster to the existing accounting database
+
+In this step, we will make the new cluster point to the accounting data from the old cluster, so that accounting data will be treated as coming from the same cluster. 
+
+Log into the head node to remove the cluster name guardrail. This step is needed to signal to Slurm that pointing to the old cluster data is intentional.
+
+```
+# From within the head node 
+sudo rm /var/spool/slurm.state/clustername
+```
+
+Then, update the new cluster configuration by adding the custom SLURM setting `ClusterName` and _**leaving everything else unchanged**_:
+
+```
+Scheduling:
+  SlurmSettings:    
+    CustomSlurmSettings:      
+      - ClusterName: <clusterA_Slurm_ClusterName>
+```
+
+Setting `ClusterName` to the old cluster name is required for Slurm to store new accounting data in the same tables where the old accounting data is stored.
 
 Apply the new configuration through a cluster update:
 
@@ -224,15 +220,6 @@ pcluster update-cluster \
     --region <region> \
     --cluster-name <clusterB_Name> \
     --cluster-configuration <clusterB_Config>
-```
-
-Once the update completes, restart the compute fleet:
-
-```
-pcluster update-compute-fleet \
-    --region <region> \
-    --cluster-name <clusterB_Name> \
-    --status START_REQUESTED
 ```
 
 # Step 6: Verify old data is visible from the new cluster
