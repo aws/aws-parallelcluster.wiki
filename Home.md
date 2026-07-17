@@ -50,6 +50,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Installing Alternate CUDA Versions on AWS ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/Installing-Alternate-CUDA-Versions-on-AWS-ParallelCluster)
 
 ### Known Issues 3.x 🚨
+* [(3.7.0‐3.15.1) Cannot deploy login nodes with ParallelCluster API, UI, CloudFormation Custom Resource and Terraform](https://github.com/aws/aws-parallelcluster/wiki/(3.7.0%E2%80%903.15.1)-Cannot-deploy-login-nodes-with-ParallelCluster-API,-UI,-CloudFormation-Custom-Resource-and-Terraform)
 * [(3.8.0 ‐ 3.15.1) User‐created Slurm maintenance reservations on static nodes cause an infinite kill relaunch loop](https://github.com/aws/aws-parallelcluster/wiki/(3.8.0-%E2%80%90-3.15.1)-User%E2%80%90created-Slurm-maintenance-reservations-on-static-nodes-cause-an-infinite-kill-relaunch-loop)
 * [(< 3.14.0) Cluster and AMI creation will fail due to Python 3.9 Lambda runtime deprecation](https://github.com/aws/aws-parallelcluster/wiki/(3.13.2-and-earlier)-Cluster-and-AMI-creation-will-fail-due-to-Python-3.9-Lambda-runtime-deprecation)
 * [(3.x.x) Instance Bootstrap Failures and Protected Mode when Launching Large Number of Nodes](https://github.com/aws/aws-parallelcluster/wiki/(3.x.x)-Instance-Bootstrap-Failures-and-Protected-Mode-when-Launching-Large-Number-of-Nodes)
