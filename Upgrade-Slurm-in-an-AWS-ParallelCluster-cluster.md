@@ -30,6 +30,7 @@ $ systemctl stop slurmdbd     # Only if present
     **WARNING**: the following command includes the `etc` folder under the Slurm installation folder. Please mind this when re-extracting files from this tar onto `/opt/slurm/`. For instance, you can avoid overriding `/opt/slurm/etc` by using the `--exclude` flag of the `tar` utility.
 
 ```shell
+$ cd /opt
 $ tar czf slurm_backup_"$(date +%Y%m%d-%H%M%S)".tar.gz slurm
 ```
 
