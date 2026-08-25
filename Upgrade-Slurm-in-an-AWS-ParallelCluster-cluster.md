@@ -47,7 +47,7 @@ set -e
 SLURM_VERSION_NEW=slurm-23-02-5-1 
 
 # activate python virtual env
-source /opt/parallelcluster/pyenv/versions/cookbook_virtualenv/bin/activate 
+source /opt/parallelcluster/pyenv/versions/*/envs/cookbook_virtualenv/bin/activate
 
 # go to the Chef local cache folder
 cd /etc/chef/local-mode-cache/cache/ 
