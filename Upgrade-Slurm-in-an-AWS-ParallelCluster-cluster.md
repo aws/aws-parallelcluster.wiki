@@ -354,7 +354,7 @@ Rolling back is a restore from backups, not an uninstall. Everything it needs is
 Execute the steps below on the head node, with the compute fleet still stopped.
 
 1. **Make sure the compute fleet and daemons are stopped**, as in [Step 1](#step-1-stop-the-compute-fleet) and [Step 2](#step-2-stop-the-daemons-on-the-head-node). 
-2. **Restore** `/opt/slurm`** on the head node**.
+2. **Restore `/opt/slurm` on the head node**.
 
    ```bash
    sudo mv /opt/slurm /opt/slurm_rollback_aside
