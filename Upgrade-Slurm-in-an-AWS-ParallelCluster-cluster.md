@@ -142,6 +142,7 @@ for binary in "${PREFIX}/sbin/slurmctld" "${PREFIX}/sbin/slurmdbd"; do
         break                                                                                                                                                                                                                                               
     fi                                                                                                                                                                                                                                                      
 done
+[[ -n "${current_version}" ]] || fail "Unable to determine the installed Slurm version"
 log "Installed Slurm version: ${current_version}"
 
 # The Chef cache holds the source tree the running version was built from, and its Makefile is what can uninstall that version cleanly.
