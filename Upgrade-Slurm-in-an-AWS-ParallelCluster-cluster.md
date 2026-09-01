@@ -192,7 +192,7 @@ make -C "${current_source_dir}" uninstall
 command -v deactivate >/dev/null 2>&1 && deactivate
 ldconfig
 
-log "Installed Slurm version is now $("${PREFIX}/sbin/slurmdbd" -V)"
+log "Installed Slurm version is now $("${PREFIX}/sbin/slurmctld" -V)"
 log "Start the Slurm daemons as described in the wiki, slurmdbd first."
 ```
 
