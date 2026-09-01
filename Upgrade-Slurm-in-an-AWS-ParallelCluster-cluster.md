@@ -134,6 +134,15 @@ systemctl is-active --quiet slurmdbd.service &&
     fail "slurmdbd is still running. Stop the Slurm daemons before running this script."
 
 # The slurmdbd binary is installed whether or not accounting is enabled on this cluster, so it is a dependable place to read the installed version from.
+current_version=""                                                                                                                                                                                                                                          
+for binary in "${PREFIX}/sbin/slurmctld" "${PREFIX}/sbin/slurmdbd"; do                                                                                                                                                                                      
+    [[ -x "${binary}" ]] || continue                                                                                                                                                                                                                        
+    current_version="$("${binary}" -V 2>/dev/null |                                                                                                                                                                                                         
+        awk 'match($0, /[0-9]+\.[0-9]+\.[0-9]+/) { print substr($0, RSTART, RLENGTH); exit }' || true)"                                                                                                                                                     
+    if [[ -n "${current_version}" ]]; then                                                                                                                                                                                                                  
+        break                                                                                                                                                                                                                                               
+    fi                                                                                                                                                                                                                                                      
+done
 current_version="$("${PREFIX}/sbin/slurmdbd" -V |
     awk 'match($0, /[0-9]+\.[0-9]+\.[0-9]+/) { print substr($0, RSTART, RLENGTH); exit }')"
 [[ -n "${current_version}" ]] || fail "Unable to determine the installed Slurm version"
