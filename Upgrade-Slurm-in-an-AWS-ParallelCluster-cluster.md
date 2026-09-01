@@ -133,7 +133,6 @@ systemctl is-active --quiet slurmctld.service &&
 systemctl is-active --quiet slurmdbd.service &&
     fail "slurmdbd is still running. Stop the Slurm daemons before running this script."
 
-# The slurmdbd binary is installed whether or not accounting is enabled on this cluster, so it is a dependable place to read the installed version from.
 current_version=""                                                                                                                                                                                                                                          
 for binary in "${PREFIX}/sbin/slurmctld" "${PREFIX}/sbin/slurmdbd"; do                                                                                                                                                                                      
     [[ -x "${binary}" ]] || continue                                                                                                                                                                                                                        
