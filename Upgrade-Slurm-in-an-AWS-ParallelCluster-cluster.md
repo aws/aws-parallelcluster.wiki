@@ -333,7 +333,7 @@ The directories that the procedure and the script rely on:
 | Build toolchain | The cookbook virtual environment under `/opt/parallelcluster/pyenv` |
 | Accounting | `slurmdbd` on the head node, or a separate external Slurmdbd instance shared by several clusters |
 
-## Appendix D. Roll back the upgrade (Testing)
+## Appendix D. Roll back the upgrade
 
 Complete this appendix if the new version does not work and you want the cluster back on the version it ran before.
 
@@ -347,7 +347,7 @@ Rolling back is a restore from backups, not an uninstall. Everything it needs is
 
 Execute the steps below on the head node, with the compute fleet still stopped.
 
-1. **Make sure the compute fleet and daemons are stopped**, as in [Step ](#step-2-stop-the-daemons-on-the-head-node)1 and [Step 2](#step-2-stop-the-daemons-on-the-head-node). 
+1. **Make sure the compute fleet and daemons are stopped**, as in [Step 1](#step-2-stop-the-daemons-on-the-head-node) and [Step 2](#step-2-stop-the-daemons-on-the-head-node). 
 2. **Restore** `/opt/slurm`** on the head node**.
 
    ```bash
@@ -367,25 +367,6 @@ Execute the steps below on the head node, with the compute fleet still stopped.
 4. **Restore the accounting database** from the backup, only if you upgraded to a new major version and accounting is enabled.
 5. **Revert the plugins** you rebuilt for the new version, if any.
 6. **Start the daemons** as in [Step 5](#step-5-start-the-daemons-on-head-node), start the compute fleet as in Step 6, then **verify the cluster** as in [Step 7](#step-7-verify-the-cluster-on-head-node).
-7. **Stop the compute fleet and daemons**, as in [Step ](#step-2-stop-the-daemons-on-the-head-node)1 and [Step 2](#step-2-stop-the-daemons-on-the-head-node).
-8. **Restore** `/opt/slurm`\*\* on the head node\*\*.
-
-```bash
-sudo mv /opt/slurm /opt/slurm_rollback_aside
-sudo tar -xzf /opt/slurm_backup_<timestamp>.tar.gz -C /opt
-sudo ldconfig
-/opt/slurm/sbin/slurmdbd -V                  # the version you started from
-```
-
-1. **Restore the controller state on the head node.**
-
-   ```bash
-   sudo mv /var/spool/slurm.state /var/spool/slurm.state_rollback_aside
-   sudo tar -xzf /opt/slurm_state_backup_<timestamp>.tar.gz -C /var/spool
-   ```
-2. **Restore the accounting database** from the backup, only if you upgraded to a new major version and accounting is enabled.
-3. **Revert the plugins** you rebuilt for the new version, if any.
-4. **Start the daemons** as in [Step 5](#step-5-start-the-daemons-on-head-node), start the compute fleet as in Step 6, then **verify the cluster** as in [Step 7](#step-7-verify-the-cluster-on-head-node).
 
 ## Appendix E. Stop the login nodes (optional)
 
