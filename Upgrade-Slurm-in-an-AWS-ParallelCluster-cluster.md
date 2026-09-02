@@ -360,7 +360,7 @@ Execute the steps below on the head node, with the compute fleet still stopped.
    sudo mv /opt/slurm /opt/slurm_rollback_aside
    sudo tar -xzf /opt/slurm_backup_<timestamp>.tar.gz -C /opt
    sudo ldconfig
-   /opt/slurm/sbin/slurmdbd -V                  # the version you started from
+   /opt/slurm/sbin/slurmctld -V                  # the version you started from
    ```
 
 
