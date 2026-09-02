@@ -279,7 +279,7 @@ ParallelCluster publishes an [example template](https://github.com/aws/aws-paral
 
 1. **Record what you are about to change:** the version it runs (`sudo /opt/slurm/sbin/slurmdbd -V`) and the clusters registered against it (`sacctmgr show clusters`).
 2. **Stop every cluster that shares the instance**, as in [Step 1](#step-1-stop-the-compute-fleet) and [Step 2](#step-2-stop-the-daemons-on-the-head-node).
-3. **Stop `slurmdbd`** with `sacctmgr shutdown` or `sudo systemctl stop slurmdbd`.
+3. **Stop `slurmdbd`** with `sudo systemctl stop slurmdbd`.
 4. **Back up the accounting database**, as in [Step 3](#step-3-back-up).
 5. **Install the new Slurm version** on the instance, as in [Step 4](#step-4-install-the-new-slurm-version-on-head-node).
 6. **Start `slurmdbd`**, as in [Step 5](#step-5-start-the-daemons-on-head-node). The warning about the database conversion applies here.
