@@ -86,7 +86,7 @@ sudo systemctl stop slurmdbd         # only if accounting is enabled on the head
 
 ## Step 4. Install the new Slurm version on Head Node 
 
-Save the [script](https://raw.githubusercontent.com/aws/aws-parallelcluster/refs/heads/develop/util/slurm-upgrade/rebuild_slurm.sh) below as `rebuild_slurm.sh` on the head node and run it as root with the Slurm version you selected:
+Save the [script](https://raw.githubusercontent.com/aws/aws-parallelcluster/refs/heads/develop/util/slurm-upgrade/rebuild_slurm.sh) as `rebuild_slurm.sh` on the head node and run it as root with the Slurm version you selected:
 
 ```bash
 sudo SLURM_VERSION_NEW=slurm-25-11-8-1 ./rebuild_slurm.sh
