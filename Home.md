@@ -50,6 +50,7 @@ Welcome to the AWS ParallelCluster Wiki
 * [Installing Alternate CUDA Versions on AWS ParallelCluster](https://github.com/aws/aws-parallelcluster/wiki/Installing-Alternate-CUDA-Versions-on-AWS-ParallelCluster)
 
 ### Known Issues 3.x 🚨
+* [(3.0.0‐3.16.2) Build image stack deletion failure](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0%E2%80%903.16.2)-Build-image-stack-deletion-failure)
 * [(3.15.1+) NUMA balancing potentially degrading performance on Amazon Linux 2023](https://github.com/aws/aws-parallelcluster/wiki/(3.15.1-)-NUMA-balancing-potentially-degrading-performance-on-Amazon-Linux-2023)
 * [(3.0.0‐3.16.1) Managed FSx for Lustre file system is replaced when a cluster update swaps all queues for new ones in a different subnet](https://github.com/aws/aws-parallelcluster/wiki/(3.0.0%E2%80%903.16.1)-Managed-FSx-for-Lustre-file-system-is-replaced-when-a-cluster-update-swaps-all-queues-for-new-ones-in-a-different-subnet)
 * [(<=3.16.0) Security vulnerabilities in Slurm: CVE‐2026‐65107, CVE‐2026‐65108, CVE‐2026‐65109, CVE‐2026‐65138, CVE‐2026‐65139, CVE‐2026‐65140, CVE‐2026‐65165, CVE‐2026‐65168](https://github.com/aws/aws-parallelcluster/wiki/(3.16.0-and-earlier)-Security-vulnerabilities-in-Slurm:-CVE%E2%80%902026%E2%80%9065107,-CVE%E2%80%902026%E2%80%9065108,-CVE%E2%80%902026%E2%80%9065109,-CVE%E2%80%902026%E2%80%9065138,-CVE%E2%80%902026%E2%80%9065139,-CVE%E2%80%902026%E2%80%9065140,-CVE%E2%80%902026%E2%80%9065165,-CVE%E2%80%902026%E2%80%9065168)
