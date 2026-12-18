@@ -7,6 +7,8 @@ This page describes how to upgrade Slurm on a cluster you already created.
 > [**IMPORTANT**] The supported way to update to a newer Slurm is to create a new cluster with a ParallelCluster release that ships it. Use this procedure only when you must patch an existing cluster in place and cannot recreate it, for example due to a critical Slurm bug or security fix.
 >
 > Only the Slurm version shipped with your ParallelCluster release is validated by AWS; after you upgrade, verifying that the cluster still works is your responsibility.
+>
+> This procedure is guaranteed to work only on ParallelCluster versions covered by [support policy](https://docs.aws.amazon.com/parallelcluster/latest/ug/support-policy.html).
 
 ## Before you begin
 
